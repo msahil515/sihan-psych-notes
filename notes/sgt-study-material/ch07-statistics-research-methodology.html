@@ -86,9 +86,9 @@
 
 <h4>z-scores and standardization</h4>
 
-<p>A <b>z-score</b> restates a raw score as the number of standard deviations it lies above or below the mean: z = (score &ndash; mean) / standard deviation. Converting a whole distribution to z-scores is <b>standardization</b>; the result is the <b>standard normal distribution</b>, which has mean 0 and SD 1. Standardizing lets us compare scores from different scales (a z of +1.5 on a depression scale and +1.5 on an anxiety scale are equally extreme) and lets us look up the exact proportion of the curve beyond any point.</p>
+<p>A <b>z-score</b> restates a raw score as the number of standard deviations it lies above or below the mean: z = (score &ndash; mean) / standard deviation. Converting a whole distribution to z-scores is <b>standardization</b>; the z-scores always have mean 0 and SD 1 but keep the original shape (a skewed distribution stays skewed), so only a normal distribution becomes the <b>standard normal distribution</b>. Standardizing lets us compare scores from different scales (a z of +1.5 on a depression scale and +1.5 on an anxiety scale are equally extreme) and lets us look up the exact proportion of the curve beyond any point.</p>
 
-<div class="rule"><b>Key.</b> A z-score is a location on the curve, not a probability. Its sign gives direction (above / below the mean) and its magnitude gives how unusual the score is. z = 0 is exactly average; |z| &gt; 2 is unusual (top / bottom ~2.5% each tail).</div>
+<div class="rule"><b>Key.</b> A z-score is a location on the curve, not a probability. Its sign gives direction (above / below the mean) and its magnitude gives how unusual the score is. z = 0 is exactly average; |z| &gt; 2 is unusual (about 2.3% in each tail; exactly 2.5% lies beyond 1.96).</div>
 
 <h4>Skewness and kurtosis</h4>
 
@@ -397,7 +397,7 @@
 
 <h4>Effect size</h4>
 
-<p>A p-value tells you whether an effect is likely to be real, but not how <b>large</b> or important it is. With a huge sample, a trivial difference can be "statistically significant". <b>Effect size</b> measures the magnitude of an effect independently of sample size.</p>
+<p>A p-value tells you how surprising the data would be if there were no effect, but not whether the effect is real or how <b>large</b> or important it is. With a huge sample, a trivial difference can be "statistically significant". <b>Effect size</b> measures the magnitude of an effect independently of sample size.</p>
 
 <ul class="tight">
 <li><b>Cohen's d.</b> Devised by <b>Jacob Cohen</b>, it expresses the difference between two means in standard-deviation units. Rough conventions: 0.2 small, 0.5 medium, 0.8 large.</li>
@@ -447,7 +447,7 @@
 
 <h4>The four types of validity</h4>
 
-<p>Validity here refers to the soundness of the inferences drawn from a study, a framework crystallised by <b>Donald Thomas Campbell</b> and <b>Julian Stanley</b> in their influential 1963 monograph on experimental design.</p>
+<p>Validity here refers to the soundness of the inferences drawn from a study, a framework begun by <b>Donald Thomas Campbell</b> and <b>Julian Stanley</b> in their influential 1963 monograph on experimental design (internal and external validity only); <b>Thomas D. Cook</b> and Campbell (1979, <i>Quasi-Experimentation</i>) added construct and statistical-conclusion validity to make the four types.</p>
 
 <ul class="tight">
 <li><b>Internal validity.</b> The degree to which the study can claim that the independent variable, and nothing else, caused the change in the dependent variable. Threatened by confounds.</li>
