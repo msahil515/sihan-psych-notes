@@ -4,7 +4,7 @@
 <h3>15.1 Classical test theory, in one equation</h3>
 
 <div class="rule"><b>X = T + E</b>: every observed score (X) is the sum of a true score (T) and an error component (E). Errors are assumed to be random, to have a mean of zero across many testings, and to be uncorrelated with true scores. From this one model the whole of reliability theory follows.<br><br>
-<b>Reliability r<sub>xx</sub> = &sigma;&sup2;<sub>T</sub> / &sigma;&sup2;<sub>X</sub></b>: the proportion of observed-score variance that is true-score variance. It runs from 0 to 1, and it is a correlation, not a percentage.</div>
+<b>Reliability r<sub>xx</sub> = &sigma;&sup2;<sub>T</sub> / &sigma;&sup2;<sub>X</sub></b>: the proportion of observed-score variance that is true-score variance. It runs from 0 to 1 and, although it is computed as a correlation, it is read directly without squaring: r<sub>xx</sub> = .80 means 80% of the observed variance is true variance.</div>
 
 <h3>15.2 Reliability: the five types</h3>
 
@@ -40,7 +40,7 @@
 <h4>Standard error of measurement</h4>
 <div class="rule"><b>SEM = s&radic;(1 &minus; r<sub>xx</sub>)</b>, where s is the SD of the test and r<sub>xx</sub> its reliability. It is the standard deviation of the errors of measurement, so it tells you how much an individual's observed score would bounce around on repeated testing.<br><br>
 It is used to build a <b>confidence band</b> around a person's obtained score: <b>68%</b> band = X &plusmn; 1 SEM, <b>95%</b> band = X &plusmn; 1.96 SEM.<br><br>
-<b>Worked example:</b> WAIS-IV, SD = 15, reliability = .96. SEM = 15&radic;(1 &minus; .96) = 15(0.2) = <b>3.0</b>. An obtained IQ of 105 gives a 95% confidence band of 105 &plusmn; 5.88, that is <b>99 to 111</b>. This is the number that stops clinicians over-interpreting a 4-point difference between two testings.<br><br>
+<b>Worked example:</b> an IQ scale with SD = 15 and reliability = .96 (the WAIS-IV FSIQ itself is about .98). SEM = 15&radic;(1 &minus; .96) = 15(0.2) = <b>3.0</b>. An obtained IQ of 105 gives a 95% confidence band of 105 &plusmn; 5.88, that is <b>99 to 111</b>. This is the number that stops clinicians over-interpreting a 4-point difference between two testings.<br><br>
 Note the inverse relation: <b>as reliability rises, SEM falls</b>. Perfect reliability gives SEM = 0.</div>
 
 <h3>15.3 Validity</h3>
@@ -75,7 +75,7 @@ Note the inverse relation: <b>as reliability rises, SEM falls</b>. Perfect relia
 <circle cx="357.0" cy="59.6" r="3.4" fill="#c2701a" stroke="var(--panel)" stroke-width="0.8"/>
 <circle cx="261.4" cy="86.8" r="3.4" fill="#c2701a" stroke="var(--panel)" stroke-width="0.8"/>
 <circle cx="312.5" cy="131.3" r="3.4" fill="#c2701a" stroke="var(--panel)" stroke-width="0.8"/>
-<text x="340.0" y="206.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Valid but NOT reliable</text>
+<text x="340.0" y="206.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Unbiased but NOT reliable</text>
 <text x="340.0" y="223.0" font-size="10.8" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">centred on target, scattered</text>
 <circle cx="562" cy="105" r="72" fill="var(--accent)" fill-opacity="0.06" stroke="var(--border)" stroke-width="1"/>
 <circle cx="562" cy="105" r="50" fill="var(--accent)" fill-opacity="0.1" stroke="var(--border)" stroke-width="1"/>
@@ -108,7 +108,7 @@ Note the inverse relation: <b>as reliability rises, SEM falls</b>. Perfect relia
 <text x="784.0" y="206.0" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Reliable AND valid</text>
 <text x="784.0" y="223.0" font-size="10.8" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">tight cluster on the bullseye</text>
 <text x="450.0" y="250.0" font-size="11.5" fill="var(--text)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Reliability = consistency (how tight the cluster is). Validity = accuracy (whether it is on the bullseye). A test can be reliable without being</text>
-<text x="450.0" y="267.0" font-size="11.5" fill="var(--text)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">valid, but it CANNOT be valid without being reliable ,  reliability caps validity at &#8730;r&#8347;&#8347;.</text>
+<text x="450.0" y="267.0" font-size="11.5" fill="var(--text)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">valid, but it CANNOT be valid without being reliable ,  reliability caps validity at &#8730;r(xx).</text>
 </svg>
 <figcaption>The target analogy for reliability and validity.</figcaption></figure>
 
@@ -121,7 +121,7 @@ Note the inverse relation: <b>as reliability rises, SEM falls</b>. Perfect relia
 <tr><td><b>Content validity</b></td><td>Do the items adequately sample the whole domain?</td><td><b>Expert judgement</b> against a table of specifications or a syllabus blueprint. Central for achievement tests. Quantified by Lawshe's content validity ratio</td></tr>
 <tr><td><b>Criterion-related: concurrent</b></td><td>Does it agree with an established criterion measured <b>at the same time</b>?</td><td>Correlate with an existing accepted test or current diagnosis</td></tr>
 <tr><td><b>Criterion-related: predictive</b></td><td>Does it predict a criterion <b>in the future</b>?</td><td>Correlate with later outcome (entrance score with later course performance). The coefficient is the <b>validity coefficient</b></td></tr>
-<tr><td><b>Construct validity</b></td><td>Does it measure the theoretical construct it claims to?</td><td>The overarching type. Built from convergent and discriminant evidence, factor analysis, group differentiation, developmental change and experimental manipulation. Named by <b>Cronbach and Paul Meehl (1955)</b></td></tr>
+<tr><td><b>Construct validity</b></td><td>Does it measure the theoretical construct it claims to?</td><td>The overarching type. Built from convergent and discriminant evidence, factor analysis, group differentiation, developmental change and experimental manipulation. Term introduced in the APA's 1954 <i>Technical Recommendations</i>; classic paper by <b>Cronbach and Paul Meehl (1955)</b></td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;<b>Convergent validity</b></td><td>Does it correlate <b>highly</b> with measures of the <i>same</i> construct?</td><td>Correlate with other measures of the same thing</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;<b>Discriminant (divergent) validity</b></td><td>Does it correlate <b>weakly</b> with measures of <i>different</i> constructs?</td><td>The <b>multitrait-multimethod matrix</b> of <b>Campbell and Fiske (1959)</b> tests convergent and discriminant evidence together</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;<b>Factorial validity</b></td><td>Does its factor structure match the theory?</td><td>Exploratory and confirmatory factor analysis</td></tr>
@@ -132,7 +132,7 @@ Note the inverse relation: <b>as reliability rises, SEM falls</b>. Perfect relia
 
 <div class="rule"><b>The relationship between reliability and validity, which is asked constantly.</b> Reliability is a <b>necessary but not sufficient</b> condition for validity. A test can be perfectly reliable and completely invalid (a bathroom scale that consistently reads 10 kg too high; measuring head circumference as an index of intelligence). But a test that is unreliable cannot be valid, because it is not consistently measuring anything at all. Quantitatively, <b>reliability sets the ceiling on validity</b>: the maximum possible validity coefficient is <b>&radic;r<sub>xx</sub></b>. So a test with reliability .64 can never correlate more than .80 with any criterion.</div>
 
-<div class="trap"><b>Threats to internal and external validity</b> (Campbell and Stanley, 1963) belong to research design rather than test theory, but papers mix them in. <b>Internal validity threats:</b> history, maturation, testing, instrumentation, statistical regression to the mean (Francis Galton), selection, experimental mortality (attrition), and selection-maturation interaction. <b>External validity threats:</b> interaction of selection and treatment, interaction of setting and treatment, interaction of testing and treatment, and multiple-treatment interference. Note that <b>statistical regression</b> appears on the internal list, which links straight back to section 13.</div>
+<div class="trap"><b>Threats to internal and external validity</b> (Campbell and Stanley, 1963) belong to research design rather than test theory, but papers mix them in. <b>Internal validity threats:</b> history, maturation, testing, instrumentation, statistical regression to the mean (Francis Galton), selection, experimental mortality (attrition), and selection-maturation interaction. <b>External validity threats:</b> interaction of selection and treatment, reactive effects of experimental arrangements (e.g. the Hawthorne effect), interaction of testing and treatment, and multiple-treatment interference. Note that <b>statistical regression</b> appears on the internal list, which links straight back to section 13.</div>
 
 <h3>15.4 Item analysis</h3>
 

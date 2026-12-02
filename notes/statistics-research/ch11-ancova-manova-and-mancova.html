@@ -54,7 +54,7 @@
 
 <h4>What follows a significant MANOVA</h4>
 <ul class="tight">
-  <li><b>Separate univariate ANOVAs</b> on each DV, with a Bonferroni-adjusted &alpha; (the "protected F" approach). Simple, common, but ignores the correlations that justified MANOVA in the first place.</li>
+  <li><b>Separate univariate ANOVAs</b> on each DV, run only after a significant MANOVA (the "protected F" approach: the significant MANOVA is the protection, no &alpha; adjustment; a Bonferroni-adjusted &alpha; is a separate, stricter option). Simple, common, but ignores the correlations that justified MANOVA in the first place.</li>
   <li><b>Discriminant function analysis</b>, which describes the actual dimensions along which the groups differ and reports the structure coefficients for each DV. Statistically the more coherent follow-up.</li>
   <li><b>Roy&#8211;Bargmann stepdown analysis</b>, an ordered sequence of ANCOVAs in which each DV is tested with the preceding DVs as covariates.</li>
 </ul>

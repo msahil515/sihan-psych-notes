@@ -1,5 +1,5 @@
 <div class="nfe-article nb">
-<div class="founder"><b>Sir Francis Galton</b> invented the concept while studying heredity in the 1880s and gave us the words <i>correlation</i>, <i>regression</i> and <i>percentile</i>. His student <b>Karl Pearson</b> turned it into the product-moment formula in 1896, which is why r is Pearson's r and is sometimes written r to honour Galton's "reversion". <b>Charles Spearman</b> produced the rank-order version in 1904, in the same paper that launched factor analysis and the g factor.</div>
+<div class="founder"><b>Sir Francis Galton</b> invented the concept while studying heredity in the 1880s and gave us the words <i>correlation</i>, <i>regression</i> and <i>percentile</i>. His student <b>Karl Pearson</b> turned it into the product-moment formula in 1896, which is why r is Pearson's r and is sometimes written r to honour Galton's "reversion". <b>Charles Spearman</b> produced the rank-order version in 1904, in "The proof and measurement of association between two things"; a separate paper the same year ("General intelligence," objectively determined and measured) launched factor analysis and the g factor.</div>
 
 <h3>12.1 What a correlation is</h3>
 
@@ -316,7 +316,7 @@
 <h3>12.2 Pearson's product-moment correlation (r)</h3>
 
 <div class="rule"><b>Formulas.</b><br>
-Definitional: <b>r = &Sigma;(z<sub>X</sub> z<sub>Y</sub>) / n</b>, the average product of the paired z scores. (This is where "product-moment" comes from: a moment is a deviation from the mean.)<br>
+Definitional: <b>r = &Sigma;(z<sub>X</sub> z<sub>Y</sub>) / n</b>, the average product of the paired z scores (z computed with &sigma;, the n divisor; if z uses s, divide by n &minus; 1). (This is where "product-moment" comes from: a moment is a deviation from the mean.)<br>
 Covariance form: <b>r = cov(X,Y) / (s<sub>X</sub> s<sub>Y</sub>)</b>, where cov = &Sigma;(X&minus;M<sub>X</sub>)(Y&minus;M<sub>Y</sub>)/(n&minus;1).<br>
 Raw score: <b>r = [n&Sigma;XY &minus; &Sigma;X&Sigma;Y] / &radic;{[n&Sigma;X&sup2; &minus; (&Sigma;X)&sup2;][n&Sigma;Y&sup2; &minus; (&Sigma;Y)&sup2;]}</b><br>
 Significance: <b>t = r&radic;(n &minus; 2) / &radic;(1 &minus; r&sup2;)</b>, with <b>df = n &minus; 2</b>.</div>
@@ -324,7 +324,7 @@ Significance: <b>t = r&radic;(n &minus; 2) / &radic;(1 &minus; r&sup2;)</b>, wit
 <div class="why"><b>Why covariance alone is not enough.</b> Covariance already captures whether X and Y move together, but its size depends on the units the variables are measured in, so it cannot be compared across studies. Dividing by the two standard deviations standardises it onto a fixed &minus;1 to +1 scale. <b>A correlation is a standardised covariance.</b> That one sentence answers a whole family of questions.</div>
 
 <h4>Coefficient of determination</h4>
-<div class="rule"><b>r&sup2;</b> is the proportion of variance in one variable that is shared with (accounted for by) the other. <b>1 &minus; r&sup2;</b> is the <b>coefficient of non-determination</b> or the <b>coefficient of alienation</b> is &radic;(1 &minus; r&sup2;). So r = .60 means <b>36%</b> shared variance, not 60%. This non-linearity matters: doubling r from .30 to .60 multiplies the shared variance by four (from 9% to 36%).</div>
+<div class="rule"><b>r&sup2;</b> is the proportion of variance in one variable that is shared with (accounted for by) the other. <b>1 &minus; r&sup2;</b> (k&sup2;) is the <b>coefficient of non-determination</b>; the <b>coefficient of alienation</b> is k = &radic;(1 &minus; r&sup2;) (Guilford, Garrett; some modern sources call 1 &minus; r&sup2; itself the coefficient of alienation). So r = .60 means <b>36%</b> shared variance, not 60%. This non-linearity matters: doubling r from .30 to .60 multiplies the shared variance by four (from 9% to 36%).</div>
 
 <h4>Worked example</h4>
 <p>Five students, hours studied (X) and score (Y): (2,4), (4,6), (6,7), (8,9), (10,11). M<sub>X</sub> = 6, M<sub>Y</sub> = 7.4.<br>
@@ -611,21 +611,21 @@ Judge A: 1, 2, 3, 4, 5. Judge B: 2, 1, 4, 3, 5. D = &minus;1, +1, &minus;1, +1, 
 <text x="490.0" y="54.0" font-size="13" fill="var(--accent)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Y</text>
 <text x="422.0" y="206.0" font-size="13" fill="#0f766e" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">X&#8321;</text>
 <text x="558.0" y="206.0" font-size="13" fill="#c2701a" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">X&#8322;</text>
-<text x="490.0" y="248.0" font-size="12.5" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Partial correlation  pr (r&#7530;&#8321;.&#8322;)</text>
+<text x="490.0" y="248.0" font-size="12.5" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Partial correlation  pr (rY&#8321;.&#8322;)</text>
 <text x="490.0" y="272.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">X&#8322; removed from BOTH X&#8321; and Y.</text>
 <text x="490.0" y="289.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Denominator = only the part of Y that X&#8322; did not explain.</text>
 <text x="490.0" y="306.0" font-size="11.5" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">So |pr| &#8805; |sr| always. Partial is the bigger number.</text>
 <text x="660.0" y="44.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Green = the shared area being counted.</text>
 <text x="660.0" y="64.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Grey = variance in Y explained by X&#8322;.</text>
 <text x="660.0" y="84.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif"></text>
-<text x="660.0" y="104.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">First-order partial: one variable held constant (r&#7530;&#8321;.&#8322;).</text>
-<text x="660.0" y="124.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Second-order: two held constant (r&#7530;&#8321;.&#8322;&#8323;). Zero-order = plain r.</text>
+<text x="660.0" y="104.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">First-order partial: one variable held constant (rY&#8321;.&#8322;).</text>
+<text x="660.0" y="124.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Second-order: two held constant (rY&#8321;.&#8322;&#8323;). Zero-order = plain r.</text>
 <text x="660.0" y="144.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif"></text>
 <text x="660.0" y="164.0" font-size="11.3" fill="var(--text)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Exam line: partial answers "what is the X&#8321;&#8211;Y relation</text>
 <text x="660.0" y="184.0" font-size="11.3" fill="var(--text)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">among people equal on X&#8322;?"; semi-partial answers</text>
 <text x="660.0" y="204.0" font-size="11.3" fill="var(--text)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">"how much does X&#8321; add on top of X&#8322;?"</text>
 <text x="660.0" y="224.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif"></text>
-<text x="660.0" y="244.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Formula: r&#7530;&#8321;.&#8322; = (r&#7530;&#8321; &#8722; r&#7530;&#8322;r&#8321;&#8322;) / &#8730;[(1&#8722;r&#7530;&#8322;&#178;)(1&#8722;r&#8321;&#8322;&#178;)]</text>
+<text x="660.0" y="244.0" font-size="11.3" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Formula: rY&#8321;.&#8322; = (rY&#8321; &#8722; rY&#8322;r&#8321;&#8322;) / &#8730;[(1&#8722;rY&#8322;&#178;)(1&#8722;r&#8321;&#8322;&#178;)]</text>
 </svg>
 <figcaption>Partial versus semi-partial correlation, drawn as variance.</figcaption></figure>
 

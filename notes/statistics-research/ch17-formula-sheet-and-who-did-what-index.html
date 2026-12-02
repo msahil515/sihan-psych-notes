@@ -23,7 +23,7 @@
 <tr><td>Cohen's d</td><td>d = (M&#8321; &minus; M&#8322;)/s<sub>pooled</sub></td><td>&#8211;</td></tr>
 <tr><td>One-way ANOVA F</td><td>F = MS<sub>b</sub>/MS<sub>w</sub>; MS = SS/df</td><td>k&minus;1, N&minus;k</td></tr>
 <tr><td>Eta squared</td><td>&eta;&sup2; = SS<sub>between</sub>/SS<sub>total</sub></td><td>&#8211;</td></tr>
-<tr><td>Pearson r</td><td>r = &Sigma;z<sub>X</sub>z<sub>Y</sub>/n = cov(X,Y)/(s<sub>X</sub>s<sub>Y</sub>)</td><td>n &minus; 2</td></tr>
+<tr><td>Pearson r</td><td>r = &Sigma;z<sub>X</sub>z<sub>Y</sub>/n (z from &sigma;, divisor n; use n &minus; 1 if z uses s) = cov(X,Y)/(s<sub>X</sub>s<sub>Y</sub>)</td><td>n &minus; 2</td></tr>
 <tr><td>Spearman rho</td><td>&rho; = 1 &minus; [6&Sigma;D&sup2;/n(n&sup2; &minus; 1)]</td><td>n &minus; 2</td></tr>
 <tr><td>Partial correlation</td><td>r<sub>Y1.2</sub> = (r<sub>Y1</sub> &minus; r<sub>Y2</sub>r<sub>12</sub>)/&radic;[(1&minus;r&sup2;<sub>Y2</sub>)(1&minus;r&sup2;<sub>12</sub>)]</td><td>n &minus; 3</td></tr>
 <tr><td>Regression slope</td><td>b = r(s<sub>Y</sub>/s<sub>X</sub>); a = M<sub>Y</sub> &minus; bM<sub>X</sub></td><td>n &minus; 2</td></tr>
@@ -74,7 +74,7 @@
 <tr><td><b>John Tukey</b></td><td>Tukey's HSD post hoc test, the box plot, the stem-and-leaf plot, exploratory data analysis, the word "bit"</td></tr>
 <tr><td><b>Henry Scheff&eacute;</b></td><td>The most conservative post hoc test, allowing complex contrasts</td></tr>
 <tr><td><b>Charles Dunnett</b></td><td>Post hoc comparisons of several treatments against a single control</td></tr>
-<tr><td><b>Carlo Emilio Bonferroni</b></td><td>The &alpha;/c correction for multiple comparisons</td></tr>
+<tr><td><b>Carlo Emilio Bonferroni</b></td><td>The Bonferroni inequality (1936) behind the &alpha;/c correction; Olive Jean Dunn (1959, 1961) applied it to multiple comparisons, hence "Bonferroni-Dunn"</td></tr>
 <tr><td><b>Howard Levene</b></td><td>Test of homogeneity of variance (1960)</td></tr>
 <tr><td><b>Maurice Bartlett</b></td><td>Test of homogeneity of variance; test of sphericity in factor analysis</td></tr>
 <tr><td><b>George E. P. Box</b></td><td>Box's M test of equality of covariance matrices; "all models are wrong, some are useful"</td></tr>
