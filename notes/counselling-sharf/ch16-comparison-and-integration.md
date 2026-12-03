@@ -247,7 +247,7 @@ Consolidated A-Z glossary across all theories. One line each, with the theory/fo
 | **Cognitive triad** | Negative view of self, world, and future, in depression (Beck). |
 | **Collaborative empiricism** | Client + therapist test beliefs as hypotheses against evidence (Beck). |
 | **Collective unconscious** | Inherited layer shared by all humanity; holds the archetypes (Jung). |
-| **Common factors / Dodo-bird** | Shared ingredients (alliance, hope) drive outcome; all therapies roughly equal (Wampold). |
+| **Common factors / Dodo-bird** | Shared ingredients (alliance, hope) drive outcome; all therapies roughly equal (Rosenzweig 1936 first; Luborsky et al. 1975 popularised the Dodo-bird verdict; Wampold champions it). |
 | **Conditions of worth** | "I'm valued only if…"; the root of incongruence (Rogers). |
 | **Congruence** | Therapist genuineness; also a close real-self/ideal-self match (Rogers). |
 | **Core triad** | Congruence, unconditional positive regard, empathy (Rogers). |
