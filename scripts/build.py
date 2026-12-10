@@ -90,7 +90,10 @@ self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.ad
 const IMG='psych-notes-img';
 self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k!==IMG).map(k=>caches.delete(k)))));self.clients.claim();}});
 // Psycho Didi's diagrams load from the prep site (too big to precache): keep each one once seen, so it works offline after
-self.addEventListener('fetch',e=>{{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(res=>{{
+// look only in this app's own caches: every app on msahil515.github.io shares one CacheStorage, and a bare
+// caches.match() could return an older copy (the old icon kept coming back after a reinstall)
+const own=q=>caches.open(CACHE).then(c=>c.match(q)).then(r=>r||caches.open(IMG).then(c=>c.match(q)));
+self.addEventListener('fetch',e=>{{e.respondWith(own(e.request).then(r=>r||fetch(e.request).then(res=>{{
   if(res.ok&&e.request.destination==='image'){{const c=res.clone();caches.open(IMG).then(x=>x.put(e.request,c));}}return res;}})));}});
 """
     (DOCS / "sw.js").write_text(sw)
