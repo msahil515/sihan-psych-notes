@@ -82,13 +82,15 @@ def main():
     core = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png']
     assets = json.dumps(core + figs)
     # cache name carries the build stamp so a new deploy installs a fresh SW,
-    # which drops every old cache on activate -> the app self-updates, no reinstall needed.
+    # which drops this app's old caches on activate -> the app self-updates, no reinstall needed.
+    # Only psych-notes-* caches: every app on msahil515.github.io shares one CacheStorage,
+    # so deleting every other name wiped the Notes and Psych Arcade offline copies.
     cache_ver = "psych-notes-" + BUILD.replace(" ", "-").replace(":", "")
     sw = f"""const CACHE='{cache_ver}';
 const ASSETS={assets};
 self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting();}});
 const IMG='psych-notes-img';
-self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE&&k!==IMG).map(k=>caches.delete(k)))));self.clients.claim();}});
+self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('psych-notes-')&&k!==CACHE&&k!==IMG).map(k=>caches.delete(k)))));self.clients.claim();}});
 // Psycho Didi's diagrams load from the prep site (too big to precache): keep each one once seen, so it works offline after
 // look only in this app's own caches: every app on msahil515.github.io shares one CacheStorage, and a bare
 // caches.match() could return an older copy (the old icon kept coming back after a reinstall)
