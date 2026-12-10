@@ -6,9 +6,9 @@ Outputs:
   docs/index.html            self-contained app (notes inlined, search + nav)
   docs/manifest.webmanifest  PWA manifest (installable, standalone)
   docs/sw.js                 service worker (cache-first, full offline)
-  docs/icon-192.png/512.png  app icons
+  docs/icon-192.png/512.png  app icons (copied from scripts/icons/, drawn by sihan-met-flashcards scripts/app_icons.cjs)
 """
-import html as htmllib, json, re, time, pathlib, markdown
+import html as htmllib, json, re, shutil, time, pathlib, markdown
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BUILD = time.strftime("%Y-%m-%d %H:%M")  # stamps each deploy so the SW cache auto-busts
@@ -66,7 +66,7 @@ def main():
     (DOCS / "index.html").write_text(shell.replace("__PAYLOAD__", payload))
 
     manifest = {
-        "name": "Textbook Library", "short_name": "Textbook Library",
+        "name": "Textbooks", "short_name": "Textbooks",
         "start_url": "./index.html", "scope": "./", "display": "standalone",
         "background_color": "#f3efe6", "theme_color": "#f3efe6",
         "description": "Offline psychology textbook notes for MET 2026 Clinical Psych prep.",
@@ -100,26 +100,9 @@ self.addEventListener('fetch',e=>{{e.respondWith(caches.match(e.request).then(r=
           f"index.html {(DOCS/'index.html').stat().st_size/1048576:.1f} MB")
 
 def make_icons():
-    """Generate simple app icons (book glyph on dark bg). Uses PIL if present, else minimal PNG."""
-    try:
-        from PIL import Image, ImageDraw, ImageFont
-        for sz in (192, 512):
-            img = Image.new("RGB", (sz, sz), "#171a21")
-            d = ImageDraw.Draw(img)
-            d.rounded_rectangle([sz*0.18, sz*0.16, sz*0.82, sz*0.84], radius=sz*0.06, fill="#5b9cff")
-            d.rectangle([sz*0.49, sz*0.16, sz*0.51, sz*0.84], fill="#171a21")
-            try:
-                font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", int(sz*0.30))
-            except Exception:
-                font = ImageFont.load_default()
-            d.text((sz*0.5, sz*0.5), "ψ", fill="#fff", anchor="mm", font=font)
-            img.save(DOCS / f"icon-{sz}.png")
-    except ImportError:
-        # 1x1 fallback so manifest references resolve
-        import base64
-        png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==")
-        (DOCS / "icon-192.png").write_bytes(png)
-        (DOCS / "icon-512.png").write_bytes(png)
+    """App icons: the blue brain made of points of light (Sihan's pick, 9 Dec 2026), kept in scripts/icons/."""
+    for sz in (192, 512):
+        shutil.copyfile(ROOT / "scripts" / "icons" / f"icon-{sz}.png", DOCS / f"icon-{sz}.png")
 
 if __name__ == "__main__":
     main()

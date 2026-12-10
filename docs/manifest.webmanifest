@@ -1,6 +1,6 @@
 {
-  "name": "Textbook Library",
-  "short_name": "Textbook Library",
+  "name": "Textbooks",
+  "short_name": "Textbooks",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
