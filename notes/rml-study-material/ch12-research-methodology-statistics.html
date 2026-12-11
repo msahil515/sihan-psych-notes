@@ -82,7 +82,7 @@
 <p><b>Parametric tests</b> assume interval/ratio data, normality, and (often) homogeneity of variance.</p>
 <ul>
 <li><b>t-test</b> compares means: <b>one-sample</b> (sample vs known value), <b>independent-samples</b> (two separate groups), <b>paired/dependent</b> (same group twice or matched pairs).</li>
-<li><b>ANOVA (analysis of variance)</b> compares means of <b>three or more</b> groups using the <b>F ratio</b> (between-group variance ÷ within-group variance). <b>One-way</b> = one IV; <b>factorial</b> = two+ IVs (tests interactions); <b>repeated-measures</b> = within-subjects.</li>
+<li><b>ANOVA (analysis of variance)</b> compares means of <b>three or more</b> groups (it also works for two, where F = t squared) using the <b>F ratio</b> (between-group variance ÷ within-group variance). <b>One-way</b> = one IV; <b>factorial</b> = two+ IVs (tests interactions); <b>repeated-measures</b> = within-subjects.</li>
 <li><b>ANCOVA (analysis of covariance)</b> = ANOVA that statistically removes the effect of a continuous covariate (e.g. adjusting post-scores for pre-scores).</li>
 <li><b>Pearson's r</b>, linear correlation between two interval/ratio variables (−1 to +1). <b>Regression</b> predicts a DV from one (simple) or more (multiple) predictors, giving a line Y = a + bX.</li>
 </ul>
@@ -111,7 +111,7 @@
 </table>
 <div class="nimhans"><b>RML tilt:</b> This domain is "pure points", expect crisp definitional items. High-yield: Type I vs Type II error (with the false-positive/false-negative labels), moderator vs mediator, scale-of-measurement → permitted statistic, mean vs median under skew, and matching each parametric test to its non-parametric twin. Memorise the decision table and the NOIR mnemonic cold.</div>
 
-<div class="recap"><b>Recap:</b> Define variables and operationalise them; set H0 (no effect) vs H1 (directional = one-tailed). Choose a design (true experiment with randomization is the causal gold standard) and a sampling method (probability generalises; non-probability is convenient but biased). The measurement scale (NOIR) fixes your central-tendency and test options. Describe data with mean/median/mode + SD and read skew/kurtosis. Infer via the sampling distribution, standard error, and CIs; reject H0 when p &lt; α, guarding against Type I (false positive) and Type II (false negative) errors, and always report power and effect size (Cohen's d). Finally, pick the test from the DATA/DESIGN → TEST table, swapping in the non-parametric equivalent when parametric assumptions fail.</div>
+<div class="recap"><b>Recap:</b> Define variables and operationalise them; set H0 (no effect) vs H1 (directional = one-tailed; non-directional = two-tailed). Choose a design (true experiment with randomization is the causal gold standard) and a sampling method (probability generalises; non-probability is convenient but biased). The measurement scale (NOIR) fixes your central-tendency and test options. Describe data with mean/median/mode + SD and read skew/kurtosis. Infer via the sampling distribution, standard error, and CIs; reject H0 when p &lt; α, guarding against Type I (false positive) and Type II (false negative) errors, and always report power and effect size (Cohen's d). Finally, pick the test from the DATA/DESIGN → TEST table, swapping in the non-parametric equivalent when parametric assumptions fail.</div>
 
 
 
@@ -168,7 +168,7 @@
 
 <h4>The family of ANOVA designs</h4>
 <ul class="tight">
-<li><b>One-way ANOVA</b>: one independent variable (factor) with three or more levels.</li>
+<li><b>One-way ANOVA</b>: one independent variable (factor) with two or more levels (normally used for three or more; with only two it gives the same answer as the independent t, F = t squared).</li>
 <li><b>Two-way ANOVA</b>: two factors at once. It yields two <b>main effects</b> (the effect of each factor alone) and an <b>interaction</b> (does the effect of one factor depend on the level of the other).</li>
 <li><b>Repeated-measures ANOVA</b>: the same participants measured under every condition (the within-subjects analogue), which controls individual differences.</li>
 <li><b>ANCOVA</b> (analysis of covariance): ANOVA that statistically removes the effect of a continuous nuisance variable (a covariate) before comparing means.</li>
@@ -286,7 +286,7 @@
 <div class="rule"><b>Rule:</b> Random assignment to conditions is the single strongest defence against most internal-validity threats, because it makes the groups probabilistically equivalent on everything, measured and unmeasured, before treatment.</div>
 
 <h4>External, construct, and statistical-conclusion validity</h4>
-<p><b>External validity</b> asks whether results generalise across populations, settings, and times. Its main enemies are non-representative samples (over-reliance on undergraduates), artificial lab settings, and interaction of testing with treatment. <b>Construct validity</b> asks whether the operations actually capture the abstract concept: does your button-press "aggression" task really measure aggression, or just reaction speed? <b>Statistical-conclusion validity</b> asks whether the statistical inferences are sound: was power adequate, were assumptions met, was the effect size honestly reported, were there fishing/multiple-comparison problems?</p>
+<p><b>External validity</b> asks whether results generalise across populations, settings, and times. Its main enemies are non-representative samples (over-reliance on undergraduates), artificial lab settings, and interaction of testing with treatment. <b>Construct validity</b> asks whether the operations actually capture the abstract concept: does your button-press "aggression" task really measure aggression, or just reaction speed? <b>Statistical-conclusion validity</b> asks whether the statistical inferences are sound: was power adequate, were assumptions met, was the effect size honestly reported, were there fishing/multiple-comparison problems? Construct and statistical-conclusion validity were not on Campbell and Stanley's 1963 list (internal and external only); Thomas Cook and Donald Campbell (1979) added them, giving the four validity types.</p>
 <div class="trap"><b>Trap:</b> Internal and external validity often trade off. Tightly controlled lab studies maximise internal validity but can sacrifice external validity (real-world generalisation), and vice versa for field studies. There is rarely a design that maximises both at once.</div>
 
 
