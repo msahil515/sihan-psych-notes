@@ -6,7 +6,11 @@
 <meta name="theme-color" content="#f3efe6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<script>try{var _t=localStorage.getItem('pn-theme')||'light';document.documentElement.setAttribute('data-theme',_t);}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
+<script>
+// the M.Clin.Psy app's look (html.dash): a preview at ?look=dash until Sihan says yes. It keeps its own
+// Light / dark setting and starts dark, to match the app (12 Dec 2026).
+var _d=/[?&]look=dash(&|$)/.test(location.search);if(_d)document.documentElement.classList.add('dash');
+try{var _t=localStorage.getItem(_d?'pn-theme-dash':'pn-theme')||(_d?'dark':'light');document.documentElement.setAttribute('data-theme',_t);}catch(e){document.documentElement.setAttribute('data-theme',_d?'dark':'light');}</script>
 <style>
 *{box-sizing:border-box}
 :root{
@@ -657,9 +661,112 @@ body.reading-1up .openbook .spine,body.reading-1up .openbook .gutter-l,body.read
    controls back. */
 body.pn-immersive .bookbar,
 body.pn-immersive .readerfoot{display:none !important}
+
+/* ============================================================
+   THE M.CLIN.PSY APP'S LOOK (Sihan, 12 Dec 2026: no consistency in the design when he switches to a book).
+   Same tokens as the app (course/style.css): black, Inter, one orange, its blurred top bar and its four tabs
+   at the bottom (Home goes back to the app). Scoped to html.dash: a preview at ?look=dash until he says yes.
+   The bars and the drawer are always black; the light / dark button changes the page.
+   ============================================================ */
+@font-face{font-family:"Inter";src:url(fonts/inter-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
+.tbt,.mctab,.bb-home{display:none}
+html.dash{--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:var(--sans);
+  --tab:calc(62px + env(safe-area-inset-bottom,0px));--side-w:360px}
+html.dash[data-theme="dark"],html.dash #topbar,html.dash #side,html.dash .bookbar,html.dash .readerfoot,html.dash #toast{
+  --bg:#000;--bg2:#0b0b0c;--panel:#141416;--panel2:#1d1d20;
+  --ink:#e5e5ea;--ink2:#c7c7cc;--muted:#8e8e93;--faint:#636366;--line:#2c2c30;--line2:#3a3a3e;
+  --head:#ff7b47;--ink-strong:#fff;--input-bg:rgba(118,118,128,.24);--hover:#1d1d20;--row-alt:rgba(255,255,255,.03);
+  --toast-bg:#1c1c1e;--on-accent:#000;--accent:#ff7b47;--accent-soft:rgba(255,123,71,.14);--accent-line:rgba(255,123,71,.45);
+  --shadow:0 30px 80px rgba(0,0,0,.6);--logo-grad:linear-gradient(135deg,#ffb06b,#ff7b47 40%,#ff5f7e 75%,#c77dff);--body-grad:#000;
+  color-scheme:dark}
+html.dash[data-theme="light"]{--bg:#f7f6f2;--bg2:#efede7;--panel:#fff;--panel2:#f2f0ea;--ink:#1d1d1f;--ink2:#3a3a3c;--muted:#6e6e73;
+  --line:#e2dfd7;--line2:#d5d1c7;--head:#c2410c;--ink-strong:#000;--accent:#c2410c;--accent-soft:rgba(194,65,12,.1);
+  --accent-line:rgba(194,65,12,.35);--body-grad:#f7f6f2}
+html.dash body{letter-spacing:-.011em}
+
+/* top bar: the app's, on every screen size */
+html.dash #topbar{display:flex;gap:8px;height:calc(54px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(14px,calc((100vw - 1124px) / 2)) 0;
+  background:rgba(0,0,0,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid rgba(255,255,255,.14);color:#f5f5f7}
+html.dash #menu{border:0;background:none;color:#f5f5f7;width:38px;border-radius:999px;font-size:19px;margin-left:-6px}
+html.dash .tbt{display:block;margin-right:auto;font:600 20px/1 var(--sans);letter-spacing:-.01em;white-space:nowrap}
+html.dash #topbar .topsearch{flex:0 1 240px}
+html.dash #q2{border:0;border-radius:999px;background:rgba(118,118,128,.24);color:#f5f5f7}
+html.dash #q2::placeholder{color:#c7c7cc}
+html.dash #q2:focus{box-shadow:0 0 0 2px var(--accent-line)}
+html.dash #topbar .themebtn,html.dash #topbar .syncbtn{width:38px;border:0;background:none;color:#c7c7cc;border-radius:999px}
+
+/* the side panel is a drawer on every screen size, opened from the top bar */
+html.dash #app{display:block;height:100%}
+html.dash #side .search,html.dash #sidetoggle,html.dash #reopen{display:none !important}
+html.dash #main{height:calc(100% - 54px - env(safe-area-inset-top,0px))}
+html.dash #side{position:fixed;top:0;left:0;height:100%;width:min(88vw,var(--side-w));z-index:50;margin-left:0 !important;
+  padding-top:calc(20px + env(safe-area-inset-top,0px));background:#0b0b0c;border-right:1px solid rgba(255,255,255,.1);
+  transform:translateX(-104%);transition:transform .26s cubic-bezier(.2,.7,.2,1)}
+html.dash body.nav-open #side{transform:none}
+html.dash body:not(.nav-open) #side{box-shadow:none}
+html.dash[data-theme="light"] #topbar,html.dash[data-theme="light"] .mctab,html.dash[data-theme="light"] .bookbar,html.dash[data-theme="light"] .readerfoot{background:rgba(16,16,18,.95)}
+html.dash #overlay{display:none;position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html.dash body.nav-open #overlay{display:block}
+html.dash .brand .bn{font-size:20px;font-weight:600;letter-spacing:-.01em}
+html.dash .brand .syncbtn,html.dash .brand .themebtn{border:0;background:none}
+html.dash .pill.on{color:#fff}
+html.dash .ch{border-radius:12px}
+
+/* the app's four tabs at the bottom (not while a tablet page spread is open: its own bar has Home) */
+html.dash .mctab{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px);
+  background:rgba(14,14,16,.86);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid rgba(255,255,255,.13)}
+html.dash .mctab a{flex:1 1 0;max-width:160px;height:61px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  color:#98989d;text-decoration:none;font:600 12px/1 var(--sans);letter-spacing:0}
+html.dash .mctab svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html.dash .mctab a[aria-current="page"]{color:var(--c)}
+html.dash .mctab a[aria-current="page"] svg{filter:drop-shadow(0 0 8px var(--c))}
+html.dash body.pn-paged .mctab{display:none}
+html.dash .wrap{padding-bottom:calc(var(--tab) + 60px)}
+html.dash #toast{bottom:calc(var(--tab) + 16px)}
+html.dash body.pn-paged #toast{bottom:90px}
+
+/* screens: Inter, tight, dark tiles */
+html.dash .home .hero h1{font-size:clamp(34px,6vw,56px);font-weight:800;line-height:1.04;letter-spacing:-.04em;
+  background:linear-gradient(100deg,#ffb06b 0%,#ff7b47 35%,#ff5f7e 70%,#c77dff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+html.dash .home .hero p{font-size:17px}
+html.dash .card{border:0;border-radius:18px;background:var(--panel)}
+html.dash[data-theme="dark"] .card{background:rgba(28,28,32,.9)}
+html.dash .card:hover{transform:none;box-shadow:none;background:rgba(40,40,46,.95)}
+html.dash[data-theme="light"] .card:hover{background:var(--panel2)}
+html.dash .card .ttl{font-size:19px;font-weight:700;letter-spacing:-.02em}
+html.dash .card .ic,html.dash .bkindex .ihead .ic,html.dash .bkhead .bk-ic,html.dash .crumb .bk-ic{border:0}
+html.dash .bkindex .ihead h2{font-size:clamp(28px,4.4vw,40px);letter-spacing:-.03em}
+html.dash .icell{border:0;border-radius:16px;background:var(--panel)}
+html.dash[data-theme="dark"] .icell{background:rgba(28,28,32,.9)}
+html.dash .icell:hover{transform:none}
+html.dash .archlink{border-style:solid;border-color:rgba(127,127,127,.3)}
+html.dash #progress>i{background:linear-gradient(90deg,#ffb06b,#ff7b47,#ff5f7e)}
+
+/* reading: the same type; Night is a black page, Day stays for long chapters */
+html.dash .reader{line-height:1.7;letter-spacing:-.006em}
+html.dash .reader h1{font-weight:700;letter-spacing:-.03em;border-bottom-color:var(--line)}
+html.dash .reader h2{font-weight:700;letter-spacing:-.02em}
+html.dash .reader h3{font-weight:650}
+
+/* the tablet page spread: black bars, black page */
+html.dash .bookbar{height:calc(54px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:rgba(0,0,0,.78);
+  -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.14)}
+html.dash .bookbar button,html.dash .readerfoot .foot-nav{border:0;background:rgba(255,255,255,.08);color:#f5f5f7;border-radius:999px}
+html.dash .bookbar .fontctl button:first-child{border-radius:999px 0 0 999px}
+html.dash .bookbar .fontctl button:last-child{border-radius:0 999px 999px 0}
+html.dash .bookbar .bb-crumb .tt{font-weight:600}
+html.dash .bb-home{display:flex;flex:none;width:40px;height:38px;align-items:center;justify-content:center;border-radius:999px;color:#ff7b47}
+html.dash .bb-home svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html.dash .readerfoot{background:rgba(0,0,0,.86);border-top:1px solid rgba(255,255,255,.13)}
+html.dash .readerfoot .progbar span{background:linear-gradient(90deg,#ffb06b,#ff7b47,#ff5f7e)}
+html.dash .desk,html.dash .openbook{background:var(--bg)}
+html.dash .openbook .spine,html.dash .openbook .gutter-l,html.dash .openbook .gutter-r,html.dash .openbook .leaf-hi{opacity:.35}
+@media(max-width:420px){html.dash #topbar .topsearch{flex-basis:150px}}
 </style></head><body>
 <div id="topbar">
   <button id="menu" aria-label="Menu">☰</button>
+  <b class="tbt">Textbooks</b>
   <div class="topsearch">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8a93a6" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q2" placeholder="Search 57 chapters…" autocomplete="off" autocapitalize="off" spellcheck="false">
@@ -698,6 +805,13 @@ body.pn-immersive .readerfoot{display:none !important}
   <main id="main"><div id="progress"><i></i></div><div class="wrap" id="view"></div></main>
 </div>
 <button id="reopen" aria-label="Open sidebar" title="Open sidebar">☰</button>
+<!-- the M.Clin.Psy app's four tabs (shown only in its look): Home goes back to the app, Books is here -->
+<nav class="mctab" aria-label="M.Clin.Psy">
+  <a href="/sihan-met-flashcards/course/#/" target="_blank" rel="noopener" style="--c:#ff7b47"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg>Home</a>
+  <a href="/sihan-met-flashcards/course/#/notes" target="_blank" rel="noopener" style="--c:#ffd60a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7.5l4 4V19a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M14 3.5V8h4.5M8.5 12.5h7M8.5 16h7"/></svg>Notes</a>
+  <a href="#" id="mcBooks" aria-current="page" style="--c:#5ac8fa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2 2 0 0 1 7 3.5h12v14H7a2 2 0 0 0-2 2z"/><path d="M5 19.5a2 2 0 0 0 2 2h12v-4"/></svg>Books</a>
+  <a href="/sihan-met-flashcards/course/#/tools" target="_blank" rel="noopener" style="--c:#b98cff"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8 7h8v3H8zM8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>Tools</a>
+</nav>
 <div id="overlay"></div>
 <div id="toast"></div>
 <div id="glosspop" role="dialog" aria-modal="false" aria-label="Definition"></div>
@@ -721,6 +835,7 @@ const THEME={
 };
 const FALLBACK={c:"91,156,255",cl:"61,111,208",ic:"📘"};
 const meta=k=>THEME[k]||FALLBACK;
+const DASH=document.documentElement.classList.contains('dash');
 const curTheme=()=>document.documentElement.getAttribute('data-theme')||'light';
 function bookVars(k){const m=meta(k);const c=curTheme()==='light'?m.cl:m.c;return `--bk:rgb(${c});--bk-soft:rgba(${c},.13);--bk-line:rgba(${c},.42)`;}
 function edition(b){const m=(b.title||"").match(/\(([^)]+)\)/);return m?m[1]:"";}
@@ -736,7 +851,7 @@ const setTitle=t=>{if(tt)tt.textContent=t;};
 const ARCH=new Set(DATA.books.filter(b=>b.archive).map(b=>b.key));
 const LIVE_N=DATA.docs.filter(d=>!ARCH.has(d.book)).length;
 const inArchive=()=>activeBook==='archive'||ARCH.has(activeBook);
-q.placeholder=`Search all ${LIVE_N} chapters…`;q2.placeholder=`Search ${LIVE_N} chapters…`;
+q.placeholder=`Search all ${LIVE_N} chapters…`;q2.placeholder=DASH?'Search':`Search ${LIVE_N} chapters…`;
 const menu=document.getElementById('menu'), overlay=document.getElementById('overlay');
 let activeBook="all", current=null;
 // ---- book-reader (2-up / 1-up spread) state ----
@@ -747,14 +862,16 @@ const SPREAD_KEY='pn-spread';
 function openNav(){document.body.classList.add('nav-open');}
 function closeNav(){document.body.classList.remove('nav-open');}
 menu.onclick=()=>document.body.classList.toggle('nav-open');
+// the Books tab (the app's look) is this app: back to the shelf
+document.getElementById('mcBooks').onclick=e=>{e.preventDefault();activeBook='all';q.value='';q2.value='';buildPills();renderNav();renderHome();closeNav();};
 overlay.onclick=closeNav;
 
 // ---- theme toggle (light <-> dark) ----
 function applyTheme(t){
   document.documentElement.setAttribute('data-theme',t);
-  try{localStorage.setItem('pn-theme',t);}catch(e){}
+  try{localStorage.setItem(DASH?'pn-theme-dash':'pn-theme',t);}catch(e){}
   const mc=document.querySelector('meta[name="theme-color"]');
-  if(mc)mc.setAttribute('content',t==='light'?'#f3efe6':'#14161c');
+  if(mc)mc.setAttribute('content',DASH?'#000000':t==='light'?'#f3efe6':'#14161c');
   // re-apply theme-aware book accents without losing reading position
   buildPills();renderNav();
   if(current)view.setAttribute('style',bookVars(current.book));
@@ -927,6 +1044,7 @@ function renderBookReader(d,cols){
   view.className='pn-book';view.setAttribute('style',bookVars(d.book));
   view.innerHTML=
     '<div class="bookbar">'
+      +'<a class="bb-home" href="/sihan-met-flashcards/course/#/" target="_blank" rel="noopener" title="M.Clin.Psy app" aria-label="M.Clin.Psy app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg></a>'
       +'<button class="bb-ic" id="bookBack" title="Library" aria-label="Library">&#8592;</button>'
       +'<button class="bb-ic" id="bookToc" title="Contents" aria-label="Contents">&#9776;</button>'
       +'<div class="bb-crumb"><span>'+m.ic+'</span><span class="sub">'+escHTML(d.subject)+'</span>'
@@ -1426,13 +1544,13 @@ function runSearch(val){q.value=val;q2.value=val;renderNav();if(val.trim())openN
 q.addEventListener('input',()=>runSearch(q.value));
 q2.addEventListener('input',()=>runSearch(q2.value));
 // sync the document theme-color to the active theme on first paint
-(function(){const mc=document.querySelector('meta[name="theme-color"]');if(mc)mc.setAttribute('content',curTheme()==='light'?'#f3efe6':'#14161c');})();
+(function(){const mc=document.querySelector('meta[name="theme-color"]');if(mc)mc.setAttribute('content',DASH?'#000000':curTheme()==='light'?'#f3efe6':'#14161c');})();
 buildPills();renderNav();
 // deep link from the M.Clin.Psy app (12 Dec 2026): #book=<key> opens that book,
 // where he left off if he was last reading it, else at its first chapter
 function openFromHash(){
   const m=location.hash.match(/^#book=([\w-]+)/);if(!m)return false;
-  history.replaceState(null,'',location.pathname);
+  history.replaceState(null,'',location.pathname+location.search);
   let last=null;try{last=JSON.parse(localStorage.getItem(LAST_KEY)||'null');}catch(e){}
   if(last&&last.book===m[1]&&resumeLast())return true;
   const d=DATA.docs.find(x=>x.book===m[1]);if(!d)return false;

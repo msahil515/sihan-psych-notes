@@ -79,7 +79,7 @@ def main():
 
     # precache the real textbook figures so they work fully offline
     figs = sorted(f"./figs/{p.name}" for p in (DOCS / "figs").glob("*.jpg"))
-    core = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png']
+    core = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './fonts/inter-var.woff2']
     assets = json.dumps(core + figs)
     # cache name carries the build stamp so a new deploy installs a fresh SW,
     # which drops this app's old caches on activate -> the app self-updates, no reinstall needed.
