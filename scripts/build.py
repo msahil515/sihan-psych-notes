@@ -68,7 +68,7 @@ def main():
     manifest = {
         "name": "Textbooks", "short_name": "Textbooks",
         "start_url": "./index.html", "scope": "./", "display": "standalone",
-        "background_color": "#f3efe6", "theme_color": "#f3efe6",
+        "background_color": "#000000", "theme_color": "#000000",
         "description": "Offline psychology textbook notes for MET 2026 Clinical Psych prep.",
         "icons": [
             {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
