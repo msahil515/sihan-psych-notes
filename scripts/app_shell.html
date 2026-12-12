@@ -661,6 +661,16 @@ body.reading-1up .openbook .spine,body.reading-1up .openbook .gutter-l,body.read
    controls back. */
 body.pn-immersive .bookbar,
 body.pn-immersive .readerfoot{display:none !important}
+/* Full screen (fix, 12 Dec 2026): body.pn-fs. Only the page shows; a tap on the middle brings the bars back OVER the
+   page (so it keeps its size and you stay in full screen), the next tap hides them. Phones get the same from #fs2. */
+.fsbtn{display:none;flex:none;width:40px;height:40px;border:1px solid var(--line2);border-radius:11px;background:var(--panel2);
+  color:var(--ink2);cursor:pointer;align-items:center;justify-content:center;font-size:17px;line-height:1}
+body.pn-scrollread .fsbtn{display:flex}
+body.pn-fs.pn-paged .bookbar{position:absolute;top:0;left:0;right:0;z-index:20}
+body.pn-fs.pn-paged .readerfoot{position:absolute;left:0;right:0;bottom:0;z-index:20}
+body.pn-fs.pn-scrollread #topbar{display:flex;position:fixed;top:0;left:0;right:0;z-index:30}
+body.pn-fs.pn-scrollread #main{height:100% !important}
+body.pn-fs.pn-immersive #topbar,body.pn-fs.pn-immersive .mctab{display:none !important}
 
 /* ============================================================
    THE M.CLIN.PSY APP'S LOOK (Sihan, 12 Dec 2026: no consistency in the design when he switches to a book).
@@ -764,6 +774,141 @@ html.dash .readerfoot .progbar span{background:linear-gradient(90deg,#ffb06b,#ff
 html.dash .desk,html.dash .openbook{background:var(--bg)}
 html.dash .openbook .spine,html.dash .openbook .gutter-l,html.dash .openbook .gutter-r,html.dash .openbook .leaf-hi{opacity:.35}
 @media(max-width:420px){html.dash #topbar .topsearch{flex-basis:150px}}
+
+/* ============================================================
+   THE UPGRADE (Sihan, 12 Dec 2026: "make it even better ... the design is still kind of very basic"). Still html.dash only.
+   Home opens on a Continue reading card; books are covers with how far you got, recently opened first; chapter rows
+   show their progress and a tick when finished; in the page, traps, key points and tables are cards, headings are
+   cleaner, and a thin line at the top shows how far into the chapter you are; screens slide in. Same values as
+   Notes (notes-app/look.css), so the two read as one app.
+   ============================================================ */
+html.dash{--ok:#30d158;--fill:linear-gradient(90deg,#ffb06b,#ff7b47);--track:rgba(255,255,255,.14);--ring:rgba(255,255,255,.22);
+  --hair:rgba(255,255,255,.1);--card-k:rgba(255,255,255,.05);--card-line:transparent;--th:#1d1d20;--th-ink:#e5e5ea}
+html.dash[data-theme="light"]{--track:rgba(0,0,0,.1);--ring:rgba(0,0,0,.2);--hair:#e5e3dc;--card-k:#fff;--card-line:#e5e3dc;--th:#efede7;--th-ink:#1d1d1f}
+html.dash .pbar{display:block;height:4px;border-radius:999px;background:var(--track);overflow:hidden}
+html.dash .pbar>b{display:block;height:100%;border-radius:inherit;background:var(--fill)}
+html.dash .pbar.done>b{background:var(--ok)}
+html.dash #topbar .fsbtn{width:38px;border:0;background:none;color:#c7c7cc;border-radius:999px;font-size:18px}
+
+/* a book cover: the book's colour, its icon, its name; the bar along the foot is how far you got */
+html.dash .cv{position:relative;display:block;aspect-ratio:3/4;border-radius:6px 12px 12px 6px;
+  overflow:hidden;container-type:inline-size;color:#fff;text-align:left;
+  background:radial-gradient(130% 80% at 15% 0%,rgba(255,255,255,.3),transparent 55%),linear-gradient(165deg,var(--cv),color-mix(in srgb,var(--cv) 36%,#000));
+  box-shadow:inset 5px 0 0 rgba(0,0,0,.22),inset 6px 0 0 rgba(255,255,255,.14),0 12px 28px rgba(0,0,0,.45)}
+html.dash .cv-in{position:absolute;inset:0;display:flex;flex-direction:column;padding:11cqw 11cqw 15cqw 13cqw}
+html.dash .cv-ic{font-size:21cqw;line-height:1}
+html.dash .cv-t{margin-top:auto;font-weight:800;line-height:1.05;letter-spacing:-.03em;text-wrap:balance;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+html.dash .cv-ed{margin-top:5cqw;font-size:7.6cqw;font-weight:500;line-height:1.25;opacity:.85;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html.dash .cv .pbar{position:absolute;left:13cqw;right:11cqw;bottom:6.5cqw;height:4px;background:rgba(0,0,0,.35)}
+html.dash .tile>.cv{width:100%}
+
+/* 1. Continue reading: the whole card is one tap back to where you were */
+html.dash .cont{display:flex;gap:28px;align-items:center;width:100%;margin:4px 0 38px;padding:28px;border:0;border-radius:26px;text-align:left;
+  cursor:pointer;color:var(--ink);font:inherit;
+  background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--bk) 34%,transparent),transparent 60%),var(--panel)}
+html.dash .cont>.cv{width:150px;flex:none}
+html.dash .cont-tx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+html.dash .cont-k{font:600 13px/1 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:6px}
+html.dash .cont-t{font:700 clamp(26px,4vw,36px)/1.08 var(--sans);letter-spacing:-.03em;color:var(--ink-strong)}
+html.dash .cont-by{font-size:15px;line-height:1.35;color:var(--muted)}
+html.dash .cont-ch{margin-top:14px;font:600 19px/1.3 var(--sans);letter-spacing:-.015em;color:var(--ink-strong)}
+html.dash .cont-ch small{display:block;margin-bottom:4px;font:500 13.5px/1.2 var(--sans);letter-spacing:0;color:var(--muted)}
+html.dash .cont-tx>.pbar{width:100%;max-width:440px;height:6px;margin-top:14px}
+html.dash .cont-pg{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+html.dash .cont-go{margin-top:18px;display:inline-flex;align-items:center;height:52px;padding:0 30px;border-radius:999px;background:#ff7b47;color:#000;font:600 17px/1 var(--sans)}
+@media(max-width:600px){
+  html.dash .cont{padding:20px;gap:18px;align-items:flex-start;margin-bottom:30px}
+  html.dash .cont>.cv{width:100px}
+  html.dash .cont-ch{font-size:17px}
+  html.dash .cont-go{height:48px;padding:0 24px}
+}
+
+/* 2. the shelf: covers, recently opened first */
+html.dash .shelf-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 18px}
+html.dash .shelf-h h2{margin:0;font:700 clamp(26px,3.6vw,34px)/1.1 var(--sans);letter-spacing:-.03em;color:var(--ink-strong)}
+html.dash .shelf-h span{font-size:14px;color:var(--muted)}
+html.dash .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:28px 20px}
+@media(max-width:600px){html.dash .shelf{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 12px}}
+html.dash .tile{display:flex;flex-direction:column;gap:10px;min-width:0;border:0;padding:0;background:none;text-align:left;cursor:pointer;color:var(--ink);font:inherit}
+html.dash .tile-s{font-size:13.5px;line-height:1.2;color:var(--muted);font-variant-numeric:tabular-nums}
+html.dash .tile-s.on{color:var(--ink2)}
+html.dash .tile-s.done{color:var(--ok);font-weight:600}
+html.dash .tile-s svg,html.dash .icell .n svg{width:1.1em;height:1.1em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+html.dash .archlink{margin-top:40px}
+
+/* 3. a book's chapters: how far you got in each, a tick when it's done, and where you are */
+html.dash .bkhero{display:flex;gap:24px;align-items:flex-end;margin:6px 0 28px}
+html.dash .bkhero>.cv{width:120px;flex:none}
+html.dash .bkh-tx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+html.dash .bkh-tx h2{margin:0;font:700 clamp(28px,4.4vw,40px)/1.05 var(--sans);letter-spacing:-.03em;color:var(--ink-strong)}
+html.dash .bkh-tx .sub{font-size:15px;line-height:1.35;color:var(--muted)}
+html.dash .bkh-tx>.pbar{width:100%;max-width:360px;margin-top:12px}
+html.dash .bk-st{font-size:13.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+@media(max-width:600px){html.dash .bkhero{gap:16px}html.dash .bkhero>.cv{width:88px}}
+html.dash .ilist{grid-template-columns:1fr;gap:8px}
+html.dash[data-theme] .icell{gap:14px;padding:14px 16px;border-radius:14px;background:var(--panel);color:var(--ink-strong)}
+html.dash .icell .n{width:28px;min-width:28px;height:28px;padding:0;border:0;border-radius:50%;background:none;box-shadow:inset 0 0 0 1.5px var(--ring);
+  color:var(--ink2);font:600 12.5px/1 var(--sans)}
+html.dash .icell.done .n{background:var(--ok);box-shadow:none;color:#000}
+html.dash .icell .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px;font:500 16px/1.35 var(--sans);letter-spacing:-.01em}
+html.dash .icell .pbar{height:3px;width:100%;max-width:240px}
+html.dash .icell .chip{flex:none;padding:6px 11px;border-radius:999px;background:rgba(255,123,71,.16);color:var(--accent);font:600 12.5px/1 var(--sans)}
+html.dash .icell.here{box-shadow:inset 0 0 0 1.5px rgba(255,123,71,.55)}
+html.dash .ipart{margin-top:18px;font-size:12.5px;color:var(--accent)}
+html.dash .ch.done .nm{background:var(--ok);border-color:var(--ok);color:#000}
+
+/* 4. the page: a thin progress line at the very top (also in full screen), cleaner headings, key terms, cards */
+html.dash #progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;pointer-events:none}
+html.dash body.pn-paged #progress{display:block}
+html.dash #progress>i{background:var(--fill);transition:width .3s ease}
+html.dash .reader h2{font-size:1.5em;font-weight:700;line-height:1.2;letter-spacing:-.025em;color:var(--ink-strong);margin:1.9em 0 .55em}
+html.dash .reader h2::before{content:"";display:block;width:28px;height:3px;border-radius:2px;background:#ff7b47;margin-bottom:.6em}
+html.dash .reader h3{font-size:1.15em;font-weight:650;letter-spacing:-.015em;color:var(--ink-strong);margin:1.5em 0 .4em}
+html.dash .reader strong.gloss,html.dash .reader b.kt{background:rgba(255,123,71,.14);background-image:none;border-radius:6px;padding:0 .22em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;color:var(--ink-strong)}
+html.dash .reader strong.gloss:hover,html.dash .reader strong.gloss.on{background-color:rgba(255,123,71,.3)}
+html.dash .reader blockquote,html.dash .nb .rule,html.dash .nb .trap,html.dash .nb .why,html.dash .nb .founder,html.dash .nb .nimhans,
+html.dash .nb .recap,html.dash .nb .warn,html.dash .nb .focus,html.dash .nb .pd-figs-note,html.dash .nb .callout,html.dash .nb .dx,
+html.dash .tbk .tb-box,html.dash .tbk .tb-inthis,html.dash .tbk .px-a,html.dash .tbk .px-w{
+  --k:#ff7b47;margin:1.2em 0;padding:16px 18px;border:0;border-radius:16px;background:var(--card-k);color:var(--ink);
+  box-shadow:inset 3px 0 0 var(--k),inset 0 0 0 1px var(--card-line)}
+html.dash .reader blockquote.q-trap,html.dash .nb .trap,html.dash .nb .callout.trap,html.dash .tbk .tb-box.trap,html.dash .tbk .px-w{--k:#ff6961}
+html.dash .reader blockquote.q-key,html.dash .nb .rule,html.dash .nb .callout.key,html.dash .tbk .tb-box.key,html.dash .tbk .tb-box.india,html.dash .tbk .px-a{--k:#30d158}
+html.dash .reader blockquote.q-study,html.dash .nb .founder,html.dash .nb .focus,html.dash .nb .pd-figs-note,html.dash .nb .callout.tip,html.dash .tbk .tb-box.study{--k:#5ac8fa}
+html.dash .reader blockquote.q-def,html.dash .nb .why,html.dash .nb .warn,html.dash .nb .callout.def{--k:#ffb340}
+html.dash .reader blockquote.q-clin,html.dash .nb .nimhans,html.dash .tbk .tb-box.clin{--k:#bf5af2}
+html.dash .reader blockquote>:first-child,html.dash .nb .callout>:first-child{margin-top:0}
+html.dash .reader blockquote>:last-child,html.dash .nb .callout>:last-child{margin-bottom:0}
+html.dash .reader blockquote .bq-h,html.dash .nb .callout .co-h,html.dash .tbk .tb-bh,html.dash .tbk .px-h{display:block;margin:0 0 6px;
+  font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--k)}
+html.dash .nb :is(.rule,.trap,.why,.founder,.nimhans,.recap,.warn) b{color:var(--k)}
+html.dash[data-theme="light"] :is(.reader blockquote .bq-h,.nb .callout .co-h,.tbk .tb-bh,.tbk .px-h,.nb .rule b,.nb .trap b,.nb .why b,.nb .founder b,.nb .nimhans b,.nb .recap b,.nb .warn b){
+  color:color-mix(in srgb,var(--k) 72%,#000)}
+html.dash .reader .fig,html.dash .nb .bfig,html.dash .nb figure.dia{border:0;border-radius:16px;background:var(--card-k);box-shadow:inset 0 0 0 1px var(--card-line)}
+html.dash .reader table{border-collapse:separate;border-spacing:0;border:1px solid var(--hair);border-radius:14px;margin:1.4em 0}
+html.dash .reader th,html.dash .reader td{border:0;border-bottom:1px solid var(--hair);padding:11px 14px}
+html.dash .reader th+th,html.dash .reader td+td{border-left:1px solid var(--hair)}
+html.dash .reader tr:last-child>td{border-bottom:0}
+html.dash .reader th{background:var(--th);color:var(--th-ink);font:600 12.5px/1.35 var(--sans);text-transform:uppercase;letter-spacing:.04em}
+html.dash .reader tr:nth-child(even) td{background:none}
+html.dash .reader table>:first-child>tr:first-child>:first-child{border-top-left-radius:13px}
+html.dash .reader table>:first-child>tr:first-child>:last-child{border-top-right-radius:13px}
+html.dash .reader table>:last-child>tr:last-child>:first-child{border-bottom-left-radius:13px}
+html.dash .reader table>:last-child>tr:last-child>:last-child{border-bottom-right-radius:13px}
+
+/* 5. smoother: screens slide in, books and rows one after another, the page fades in once it is laid out */
+@media (prefers-reduced-motion:no-preference){
+  @keyframes pnIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes pnFade{from{opacity:0}to{opacity:1}}
+  html.dash .cont,html.dash .shelf-h,html.dash .bkhero,html.dash .home>.hero,html.dash .archlink,html.dash .wrap.reader>.art{
+    animation:pnIn .34s cubic-bezier(.2,.7,.2,1) backwards}
+  html.dash .tile,html.dash .icell{animation:pnIn .34s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0) * 30ms)}
+  html.dash .tile,html.dash .cont,html.dash .icell{transition:transform .15s ease}
+  html.dash .tile:active,html.dash .cont:active,html.dash .icell:active{transform:scale(.97)}
+  html.dash .openbook{opacity:0;transition:opacity .3s ease}
+  html.dash .openbook.laid{opacity:1}
+  html.dash body.pn-fs .bookbar,html.dash body.pn-fs .readerfoot,html.dash body.pn-fs.pn-scrollread #topbar,html.dash body.pn-fs .mctab{animation:pnFade .2s ease}
+}
 </style></head><body>
 <div id="topbar">
   <button id="menu" aria-label="Menu">☰</button>
@@ -772,6 +917,7 @@ html.dash .openbook .spine,html.dash .openbook .gutter-l,html.dash .openbook .gu
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8a93a6" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q2" placeholder="Search 57 chapters…" autocomplete="off" autocapitalize="off" spellcheck="false">
   </div>
+  <button id="fs2" class="fsbtn" aria-label="Full screen" title="Full screen">&#9974;</button>
   <button id="theme2" class="themebtn" aria-label="Toggle theme" title="Light / dark">
     <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
     <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -907,7 +1053,7 @@ function buildPills(){
 function renderNav(){
   const term=q.value.trim().toLowerCase();
   nav.innerHTML='';
-  let shown=0;
+  let shown=0;const P=progMap();
   DATA.books.forEach(bk=>{
     if(bk.archive && activeBook!=='archive' && activeBook!==bk.key) return;
     if(!term && activeBook!=='all' && activeBook!==bk.key && !(activeBook==='archive'&&bk.archive)) return;
@@ -923,7 +1069,7 @@ function renderNav(){
     let part=null;
     docs.forEach(d=>{
       if(d.part&&d.part!==part){part=d.part;const p=document.createElement('div');p.className='bkpart';p.textContent=part;g.appendChild(p);}
-      const a=document.createElement('a');a.className='ch'+(current&&current===d?' active':'');
+      const a=document.createElement('a');a.className='ch'+(current&&current===d?' active':'')+(chFrac(d,P)>=DONE?' done':'');
       a.innerHTML=`<span class="nm">${d.num}</span><span>${cleanTitle(d.title)}</span>`;
       a.onclick=()=>openDoc(d);
       g.appendChild(a);
@@ -939,6 +1085,7 @@ function renderHome(){
   current=null;setTitle('Textbooks');main.scrollTop=0;progress.style.width='0';
   if(activeBook==='all'||activeBook==='archive'){
     const arch=activeBook==='archive';
+    if(DASH){renderShelfDash(arch);return;}
     let cards='';
     DATA.books.forEach(b=>{
       if(!!b.archive!==arch) return;
@@ -964,6 +1111,7 @@ function renderHome(){
     const al=view.querySelector('#archLink');
     if(al)al.onclick=()=>{activeBook='archive';buildPills();renderNav();renderHome();};
   } else {
+    if(DASH){renderBookDash();return;}
     const b=DATA.books.find(x=>x.key===activeBook),m=meta(activeBook);
     const docs=DATA.docs.filter(d=>d.book===activeBook);
     let cells='';
@@ -978,6 +1126,120 @@ function renderHome(){
       const d=docs.find(x=>String(x.num)===c.dataset.num);if(d)openDoc(d);
     });
   }
+}
+
+// ---- how far he got (12 Dec 2026 upgrade) ----
+// pn-prog: the furthest point reached in each chapter (0 to 1), keyed like pn-spread ("book/num"); a chapter read to
+// its end counts as finished. pn-recent: books by when he last opened them, most recent first.
+const PROG_KEY='pn-prog',RECENT_KEY='pn-recent',DONE=.98;
+function progMap(){try{return JSON.parse(localStorage.getItem(PROG_KEY)||'{}')||{};}catch(e){return {};}}
+function chFrac(d,p){return Math.min(1,+((p||progMap())[d_key(d)]||0));}
+let _progT=null;
+// saved once the page has settled (a fresh layout can briefly count too few pages)
+function noteProg(fn){
+  const d=current;clearTimeout(_progT);
+  _progT=setTimeout(()=>{
+    if(!d||current!==d)return;
+    const f=Math.round(Math.min(1,Math.max(0,fn()))*1000)/1000,p=progMap(),k=d_key(d);
+    if(f>(p[k]||0)){p[k]=f;try{localStorage.setItem(PROG_KEY,JSON.stringify(p));}catch(e){}}
+  },700);
+}
+function bookStats(key,p){
+  const docs=DATA.docs.filter(d=>d.book===key);let sum=0,done=0,started=0;
+  docs.forEach(d=>{const f=chFrac(d,p);sum+=f;if(f>=DONE)done++;if(f>0)started++;});
+  return {n:docs.length,done,started,pct:docs.length?Math.floor(100*sum/docs.length):0};
+}
+function readLast(){try{return JSON.parse(localStorage.getItem(LAST_KEY)||'null');}catch(e){return null;}}
+function recentBooks(){
+  let r=null;try{r=JSON.parse(localStorage.getItem(RECENT_KEY)||'null');}catch(e){}
+  if(!Array.isArray(r)){   // first run: the books he had already opened, the last one first
+    r=[];const last=readLast();if(last&&last.book)r.push(last.book);
+    let sp={};try{sp=JSON.parse(localStorage.getItem(SPREAD_KEY)||'{}')||{};}catch(e){}
+    Object.keys(sp).concat(Object.keys(progMap())).forEach(k=>{const b=k.split('/')[0];if(r.indexOf(b)<0)r.push(b);});
+    try{localStorage.setItem(RECENT_KEY,JSON.stringify(r));}catch(e){}
+  }
+  return r;
+}
+function pushRecent(key){const r=recentBooks().filter(k=>k!==key);r.unshift(key);try{localStorage.setItem(RECENT_KEY,JSON.stringify(r.slice(0,30)));}catch(e){}}
+
+// ---- the M.Clin.Psy look's screens (12 Dec 2026 upgrade) ----
+const TICK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function coverHTML(b,s){
+  const m=meta(b.key),lw=Math.max(...b.subject.split(/\s+/).map(w=>w.length));
+  const bar=s&&s.started?`<span class="pbar${s.done===s.n?' done':''}"><b style="width:${Math.max(4,s.pct)}%"></b></span>`:'';
+  return `<span class="cv" style="--cv:rgb(${m.c})" aria-hidden="true"><span class="cv-in"><span class="cv-ic">${m.ic}</span>`
+    +`<span class="cv-t" style="font-size:${Math.min(15,124/Math.max(lw,1)).toFixed(1)}cqw">${escHTML(b.subject)}</span>`
+    +`<span class="cv-ed">${escHTML(edition(b))}</span></span>${bar}</span>`;
+}
+function continueHTML(p){
+  const last=readLast();
+  let d=last&&DATA.docs.find(x=>x.book===last.book&&String(x.num)===String(last.num));
+  const isLast=!!d;
+  if(!d)d=DATA.docs.find(x=>!ARCH.has(x.book));
+  const b=DATA.books.find(x=>x.key===d.book),sib=DATA.docs.filter(x=>x.book===d.book),s=bookStats(d.book,p);
+  const cf=Math.floor(100*chFrac(d,p));
+  return `<button class="cont" id="contCard" style="${bookVars(d.book)}">${coverHTML(b,s)}<span class="cont-tx">`
+    +`<span class="cont-k">${isLast?'Continue reading':'Start here'}</span>`
+    +`<span class="cont-t">${escHTML(b.subject)}</span><span class="cont-by">${escHTML(edition(b))}</span>`
+    +`<span class="cont-ch"><small>Chapter ${sib.indexOf(d)+1} of ${sib.length}</small>${escHTML(cleanTitle(d.title))}</span>`
+    +(isLast?`<span class="pbar"><b style="width:${s.pct}%"></b></span><span class="cont-pg">${cf?cf+'% of this chapter, ':''}${s.pct}% of the book</span>`
+      :`<span class="cont-pg">${sib.length} chapters</span>`)
+    +`<span class="cont-go">${isLast?'Resume':'Start reading'}</span></span></button>`;
+}
+function renderShelfDash(arch){
+  const p=progMap(),rec=recentBooks(),rank=k=>{const i=rec.indexOf(k);return i<0?1e4:i;};
+  const books=DATA.books.map((b,i)=>({b,i})).filter(x=>!!x.b.archive===arch)
+    .sort((x,y)=>rank(x.b.key)-rank(y.b.key)||x.i-y.i).map(x=>x.b);
+  let h=arch?`<div class="hero"><h1>Archive: old versions.</h1>
+      <p>The notes these books had before their full-depth rewrite in November 2026, kept so nothing is lost. The main shelf has the new versions. Search skips the archive unless you are in it.</p></div>`
+    :continueHTML(p);
+  h+=`<div class="shelf-h"><h2>${arch?'Old versions':'Your books'}</h2>${arch?'':'<span>Recently opened first</span>'}</div><div class="shelf">`;
+  books.forEach((b,i)=>{
+    const s=bookStats(b.key,p),fin=s.n&&s.done===s.n;
+    const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'% read':'Started'):'New';
+    h+=`<button class="tile" data-book="${b.key}" style="--i:${Math.min(i,12)}" aria-label="${escHTML(b.subject)}">${coverHTML(b,s)}`
+      +`<span class="tile-s${fin?' done':s.started?' on':''}">${lab}</span></button>`;
+  });
+  h+='</div>'+(!arch&&ARCH.size?`<button class="archlink" id="archLink">🗄️ Archive: old versions of ${ARCH.size} replaced books</button>`:'');
+  view.className='wrap home';view.removeAttribute('style');view.innerHTML=h;
+  view.querySelectorAll('.tile').forEach(c=>c.onclick=()=>{activeBook=c.dataset.book;buildPills();renderNav();renderHome();});
+  const al=view.querySelector('#archLink');
+  if(al)al.onclick=()=>{activeBook='archive';buildPills();renderNav();renderHome();};
+  const ct=view.querySelector('#contCard');
+  if(ct)ct.onclick=()=>{if(!resumeLast()){const d=DATA.docs.find(x=>!ARCH.has(x.book));if(d)openDoc(d);}};
+}
+function renderBookDash(){
+  const b=DATA.books.find(x=>x.key===activeBook),docs=DATA.docs.filter(d=>d.book===activeBook),p=progMap(),s=bookStats(activeBook,p),last=readLast();
+  let cells='',part=null;
+  docs.forEach((d,i)=>{
+    if(d.part&&d.part!==part){part=d.part;cells+=`<div class="ipart">${part}</div>`;}
+    const f=chFrac(d,p),done=f>=DONE,here=!!last&&last.book===d.book&&String(last.num)===String(d.num);
+    cells+=`<div class="icell${done?' done':''}${here?' here':''}" data-num="${d.num}" style="--i:${Math.min(i,14)}"><span class="n">${done?TICK:d.num}</span>`
+      +`<span class="t">${cleanTitle(d.title)}${f>0?`<span class="pbar${done?' done':''}"><b style="width:${Math.max(3,Math.round(f*100))}%"></b></span>`:''}</span>`
+      +(here?'<span class="chip">You are here</span>':'')+'</div>';
+  });
+  view.className='wrap';view.setAttribute('style',bookVars(activeBook));
+  view.innerHTML=`<div class="bkindex"><div class="bkhero">${coverHTML(b,s)}<div class="bkh-tx"><span class="cont-k">${docs.length} chapters</span>`
+    +`<h2>${escHTML(b.subject)}</h2><div class="sub">${escHTML(b.title)}</div>`
+    +`<span class="pbar${s.n&&s.done===s.n?' done':''}"><b style="width:${s.pct}%"></b></span>`
+    +`<span class="bk-st">${s.done} of ${s.n} chapters finished, ${s.pct}% of the book</span></div></div><div class="ilist">${cells}</div></div>`;
+  view.querySelectorAll('.icell').forEach(c=>c.onclick=()=>{
+    if(c.classList.contains('here')&&resumeLast())return;   // back to the exact place, not the top of the chapter
+    const d=docs.find(x=>String(x.num)===c.dataset.num);if(d)openDoc(d);
+  });
+}
+// the page's callouts as cards: a quote that opens on a bold label ("Trap.", "Key Point:") gets that label as its
+// header and the colour of its kind
+function decorateCards(){
+  if(!DASH)return;
+  view.querySelectorAll('.art blockquote').forEach(bq=>{
+    const s=bq.querySelector(':scope>p:first-child>strong:first-child');
+    const lab=s&&!s.previousSibling?s.textContent.trim():'';
+    const isLab=/[.:]$/.test(lab)&&lab.length<=40,t=isLab?lab.toLowerCase():'';
+    bq.classList.add(/^(trap|caution)/.test(t)?'q-trap':/^(key point|high-yield|mcq)/.test(t)?'q-key'
+      :/^(key study|classic|background|highlights|research|check it out|an illustration)/.test(t)?'q-study':/^(dsm|icd|clinical)/.test(t)?'q-clin':'q');
+    if(isLab){s.classList.add('bq-h');s.textContent=lab.replace(/[.:]$/,'');}
+  });
 }
 
 // ---- reader ------------------------------------------------------------
@@ -1000,9 +1262,10 @@ function colsForViewport(){
   if(w>=680) return 1;
   return 0;
 }
-function clearReaderMode(){
-  document.body.classList.remove('pn-paged','reading-1up','reading-2up','nav-open','pn-immersive');
-  exitFs();   // never strand the user in fullscreen when they leave the reader
+function clearReaderMode(keepFs){
+  document.body.classList.remove('pn-paged','reading-1up','reading-2up','nav-open','pn-scrollread');
+  // never strand the user in fullscreen when they leave the reader (the next chapter keeps it)
+  if(!keepFs){document.body.classList.remove('pn-immersive','pn-fs');exitFs();}
   PAGED=false;
 }
 
@@ -1014,12 +1277,12 @@ function openDoc(d){
   else renderScrollReader(d);
   setTitle(cleanTitle(d.title));
   renderNav();closeNav();
-  saveLast();
+  saveLast();pushRecent(d.book);
 }
 
 // ---- scroll reader (phone) — the original presentation, untouched -------
 function renderScrollReader(d){
-  clearReaderMode();
+  clearReaderMode(true);document.body.classList.add('pn-scrollread');
   const m=meta(d.book);const {sib,prev,next}=siblings(d);
   const pn=(item,cls,lab)=>item
     ? `<a class="${cls}" data-num="${item.num}"><span class="lab">${lab}</span><span class="pt">${cleanTitle(item.title)}</span></a>`
@@ -1033,15 +1296,18 @@ function renderScrollReader(d){
     const t=sib.find(x=>String(x.num)===a.dataset.num);if(t)openDoc(t);
   });
   buildTOC();
+  decorateCards();
   decorateGlossary();
   main.scrollTop=0;progress.style.width='0';
+  noteProg(scrollFrac);   // a chapter that fits on one screen is read once it is open
 }
+function scrollFrac(){const mx=main.scrollHeight-main.clientHeight;return mx>0?main.scrollTop/mx:1;}
 
 // ---- book reader (tablet / desktop): 2-up spread or 1-up page -----------
 function renderBookReader(d,cols){
   const m=meta(d.book);const {prev,next}=siblings(d);
   document.body.classList.add('pn-paged');
-  document.body.classList.remove('nav-open');
+  document.body.classList.remove('nav-open','pn-scrollread');
   view.className='pn-book';view.setAttribute('style',bookVars(d.book));
   view.innerHTML=
     '<div class="bookbar">'
@@ -1080,6 +1346,7 @@ function renderBookReader(d,cols){
   if(fsBtn){ if(!fsSupported()) fsBtn.style.display='none'; else { fsBtn.onclick=toggleReaderFullscreen; syncFsBtn(); } }
 
   applyBookFont();
+  decorateCards();
   decorateGlossary();
   const desk=document.getElementById('desk');
   attachGestures(desk,window,clientX=>{const r=desk.getBoundingClientRect();return (clientX-r.left)/(r.width||1);});
@@ -1136,6 +1403,7 @@ function layoutPaged(cols){
   CUR=Math.min(NSPREADS-1,Math.max(0,want));
   requestAnimationFrame(()=>{try{art.style.transition='';}catch(e){}});
   applyPaged();
+  frame.classList.add('laid');   // the page fades in now that it is laid out
   scheduleRemeasurePaged();
 }
 
@@ -1175,8 +1443,10 @@ function applyPaged(){
   const lab=document.getElementById('pageLabel');
   if(lab&&NCOLS===1) lab.textContent=NSPREADS>1?('Page '+leftPg+' of '+totalP):' ';
   else if(lab) lab.textContent=NSPREADS>1?('Pages '+leftPg+'–'+(leftPg+1)+' of '+totalP):' ';
-  const bar=document.getElementById('progBar');
-  if(bar)bar.style.width=Math.round(Math.min(1,Math.max(0,(CUR+1)/NSPREADS))*100)+'%';
+  const bar=document.getElementById('progBar'),frac=Math.min(1,Math.max(0,(CUR+1)/NSPREADS));
+  if(bar)bar.style.width=Math.round(frac*100)+'%';
+  progress.style.width=(frac*100)+'%';
+  noteProg(()=>(CUR+1)/NSPREADS);
   hideGloss();
   persistSpread();
 }
@@ -1231,12 +1501,17 @@ function exitFs(){
   if(!x)return;try{const p=x.call(document);if(p&&p.catch)p.catch(()=>{});}catch(err){}
 }
 function readerImmersive(){return document.body.classList.contains('pn-immersive');}
-function setImmersive(on){
+// the bars hidden (pn-immersive) is separate from full screen (pn-fs): in full screen the bars float over the page,
+// so showing or hiding them leaves the page as it is (relayout=false)
+function setImmersive(on,relayout){
   on=!!on;
   if(readerImmersive()===on)return;
   document.body.classList.toggle('pn-immersive',on);
   syncFsBtn();
-  // chrome appearing/disappearing changes the usable page height -> re-lay the spread
+  if(relayout!==false)relayoutSpread();
+}
+// chrome appearing/disappearing changes the usable page height -> re-lay the spread
+function relayoutSpread(){
   if(current && document.body.classList.contains('pn-paged')){
     const cols=colsForViewport();
     if(cols>=1){
@@ -1245,15 +1520,23 @@ function setImmersive(on){
     }
   }
 }
+// Fix, 12 Dec 2026 (Sihan: "When I try to full screen, it doesn't full screen. There are still bars at the top and
+// bottom"): the middle tap used to run this same toggle, so bringing the bars back also dropped you out of full
+// screen, and phones had no full screen at all. Now the button (or a middle tap on the page spread) goes full screen
+// with only the page showing; in full screen a middle tap shows or hides the bars and you stay in full screen.
+function inFs(){return document.body.classList.contains('pn-fs');}
 function toggleReaderFullscreen(){
-  const on=!readerImmersive();
-  setImmersive(on);
+  const on=!inFs();
+  document.body.classList.toggle('pn-fs',on);
+  setImmersive(on,false);
+  relayoutSpread();
   if(on)enterFs();else exitFs();
 }
+function tapMiddle(){if(inFs())setImmersive(!readerImmersive(),false);else if(PAGED)toggleReaderFullscreen();}
 function syncFsBtn(){
-  const on=readerImmersive();
-  document.querySelectorAll('#bookFs').forEach(b=>{
-    b.innerHTML=on?'&#10005;':'&#9974;';                 // ✕ when immersive, ⛶ otherwise
+  const on=inFs();
+  document.querySelectorAll('#bookFs,#fs2').forEach(b=>{
+    b.innerHTML=on?'&#10005;':'&#9974;';                 // ✕ in full screen, ⛶ otherwise
     b.title=on?'Exit full screen':'Full screen';
     b.setAttribute('aria-label',b.title);
   });
@@ -1261,8 +1544,10 @@ function syncFsBtn(){
 // if the user drops native fullscreen (Esc / Android back), bring the chrome
 // back too so they're never stranded with the controls hidden; otherwise just
 // keep the glyph + spread in sync when the usable height changes.
+let FS_NATIVE=false;
 ['fullscreenchange','webkitfullscreenchange'].forEach(ev=>document.addEventListener(ev,()=>{
-  if(!fsElement() && readerImmersive()){setImmersive(false);return;}
+  if(fsElement())FS_NATIVE=true;
+  else if(FS_NATIVE){FS_NATIVE=false;if(inFs()){document.body.classList.remove('pn-fs');setImmersive(false,false);}}
   syncFsBtn();
   if(!current)return;
   const cols=colsForViewport();
@@ -1330,7 +1615,7 @@ function attachGestures(target,win,fracFn){
       const f=fracFn(t.clientX);
       if(f<EDGE){gestureTurn(-1);dismissTurnHint();}
       else if(f>1-EDGE){gestureTurn(1);dismissTurnHint();}
-      else{_lastGestureTurn=Date.now();toggleReaderFullscreen();dismissTurnHint();}   // middle tap -> distraction-free
+      else{_lastGestureTurn=Date.now();tapMiddle();dismissTurnHint();}   // middle tap: full screen, then the bars
     }
   },{passive:true});
   target.addEventListener('click',ev=>{
@@ -1341,7 +1626,7 @@ function attachGestures(target,win,fracFn){
     const f=fracFn(ev.clientX);
     if(f<EDGE){gestureTurn(-1);dismissTurnHint();}
     else if(f>1-EDGE){gestureTurn(1);dismissTurnHint();}
-    else{toggleReaderFullscreen();dismissTurnHint();}   // middle click -> distraction-free
+    else{tapMiddle();dismissTurnHint();}   // middle click: full screen, then the bars
   });
 }
 
@@ -1438,7 +1723,7 @@ function decorateGlossary(){
   if(!Object.keys(GLOSS).length) return;
   const root=view.querySelector('.art');if(!root) return;
   root.querySelectorAll('strong').forEach(s=>{
-    if(s.classList.contains('gloss')) return;
+    if(s.classList.contains('gloss')||s.classList.contains('bq-h')) return;
     const raw=s.textContent;
     if(glossSkipShape(raw)) return;
     const hit=glossLookup(raw);
@@ -1539,7 +1824,15 @@ main.addEventListener('scroll',()=>{
   progress.style.width=(max>0?Math.min(100,main.scrollTop/max*100):0)+'%';
   syncTOC();
   saveLastThrottled();
+  if(!PAGED)noteProg(scrollFrac);
 });
+// the scroll reader (phones): in full screen a tap on the page shows or hides the bars
+main.addEventListener('click',e=>{
+  if(PAGED||!current||!inFs())return;
+  if(isInteractive(e.target)||hasSelection(window))return;
+  setImmersive(!readerImmersive(),false);
+});
+document.getElementById('fs2').onclick=toggleReaderFullscreen;
 
 function runSearch(val){q.value=val;q2.value=val;renderNav();if(val.trim())openNav();}
 q.addEventListener('input',()=>runSearch(q.value));
@@ -1558,7 +1851,8 @@ function openFromHash(){
   openDoc(d);return true;
 }
 window.addEventListener('hashchange',openFromHash);
-if(!openFromHash()&&!resumeLast())renderHome();
+// the M.Clin.Psy look opens on Home, whose Continue reading card is one tap back to the page
+if(!openFromHash()&&(DASH||!resumeLast()))renderHome();
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 
 // ---- toast ----
