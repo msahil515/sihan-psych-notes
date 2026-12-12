@@ -177,6 +177,7 @@ body{background:var(--body-grad)}
 .reader a{color:var(--bk)}
 .reader code{font-family:var(--mono);background:var(--panel2);border:1px solid var(--line2);padding:1px 6px;border-radius:6px;font-size:14px}
 .reader table{border-collapse:collapse;width:100%;margin:20px 0;font-size:15px;display:block;overflow-x:auto}
+@media (max-width:600px){.reader td,.reader th{overflow-wrap:anywhere}} /* long words (depersonalisation-derealisation) must not push a table past a phone screen */
 .reader th,.reader td{border:1px solid var(--line2);padding:10px 13px;text-align:left;vertical-align:top}
 .reader th{font-family:var(--sans);background:var(--panel2);color:var(--ink-strong);font-weight:700;position:sticky;top:0}
 .reader tr:nth-child(even) td{background:var(--row-alt)}
@@ -704,6 +705,7 @@ body.pn-immersive .readerfoot{display:none !important}
 const DATA = __PAYLOAD__;
 // ---- per-book visual identity (keyed by book.key); c=dark accent, cl=light accent ----
 const THEME={
+  "fish-psychopathology":{c:"56,189,248",cl:"3,105,161",ic:"🔎"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
