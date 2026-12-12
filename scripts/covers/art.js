@@ -1,0 +1,543 @@
+/* Book covers for the Textbooks shelf. Sihan, 12 Dec 2026: "Can you generate a proper cover for each of the
+   textbooks more like an original textbook cover kind of a thing, graphic-wise."
+   Each book gets its own drawn art, its own colours and a publisher-style layout (title, authors, edition
+   roundel, spine edge). Original designs: none copies a publisher's real cover.
+   Runs in a browser page: Covers.draw(canvas, key) paints one 800x1200 (2:3) cover. Pinel's brain needs
+   brain.js (sihan-met-flashcards) loaded first. Driven by render.cjs. */
+(function () {
+  "use strict";
+  var W = 800, H = 1200, X0 = 92, X1 = 736; // text column: right of the spine hinge to the right margin
+
+  function rng(seed) {
+    return function () {
+      seed = (seed + 0x6d2b79f5) | 0;
+      var t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function seedOf(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; }
+  function hex(c, a) {
+    var n = parseInt(c.slice(1), 16);
+    return "rgba(" + (n >> 16) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + (a == null ? 1 : a) + ")";
+  }
+  function mix(c1, c2, t) {
+    var a = parseInt(c1.slice(1), 16), b = parseInt(c2.slice(1), 16);
+    var r = Math.round((a >> 16) + ((b >> 16) - (a >> 16)) * t), g = Math.round(((a >> 8) & 255) + (((b >> 8) & 255) - ((a >> 8) & 255)) * t),
+      bl = Math.round((a & 255) + ((b & 255) - (a & 255)) * t);
+    return "#" + ((1 << 24) | (r << 16) | (g << 8) | bl).toString(16).slice(1);
+  }
+
+  // ---------- type ----------
+  function setFont(ctx, weight, size, family, style) { ctx.font = (style || "") + " " + weight + " " + size + "px " + family; }
+  function wrap(ctx, text, maxW) {
+    var words = text.split(" "), lines = [], cur = "";
+    words.forEach(function (w) {
+      var t = cur ? cur + " " + w : w;
+      if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t;
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  // biggest size (<= max) at which the text wraps into at most maxLines lines inside maxW; returns {size, lines}
+  function fit(ctx, text, o) {
+    for (var s = o.max; s >= (o.min || 20); s -= 2) {
+      setFont(ctx, o.weight, s, o.family, o.style);
+      ctx.letterSpacing = (o.track || 0) * s + "px";
+      var forced = o.breaks ? text.split("\n") : [text], lines = [];
+      forced.forEach(function (part) { lines = lines.concat(wrap(ctx, part, o.w)); });
+      var widest = Math.max.apply(null, lines.map(function (l) { return ctx.measureText(l).width; }));
+      if (lines.length <= (o.lines || 3) && widest <= o.w) return { size: s, lines: lines };
+    }
+    return { size: o.min || 20, lines: wrap(ctx, text, o.w) };
+  }
+  // draws a text block; returns the y just below it
+  function text(ctx, str, o) {
+    var f = fit(ctx, str, o), lh = f.size * (o.lh || 1.08), y = o.y;
+    setFont(ctx, o.weight, f.size, o.family, o.style);
+    ctx.letterSpacing = (o.track || 0) * f.size + "px";
+    ctx.fillStyle = o.color; ctx.textBaseline = "alphabetic"; ctx.textAlign = o.align || "left";
+    var x = o.align === "center" ? (o.x + o.w / 2) : o.align === "right" ? o.x + o.w : o.x;
+    if (o.up) y -= lh * (f.lines.length - 1); // anchor the LAST line's baseline at o.y
+    f.lines.forEach(function (l, i) {
+      if (o.shadow) { ctx.save(); ctx.shadowColor = o.shadow; ctx.shadowBlur = 24; ctx.fillText(l, x, y + i * lh); ctx.restore(); }
+      else ctx.fillText(l, x, y + i * lh);
+    });
+    ctx.letterSpacing = "0px"; ctx.textAlign = "left";
+    return y + (f.lines.length - 1) * lh + f.size * 0.35;
+  }
+  function caps(ctx, str, o) { return text(ctx, str.toUpperCase(), Object.assign({ track: 0.16, lines: 2, lh: 1.35 }, o)); }
+
+  // ---------- the physical book ----------
+  function spine(ctx) {
+    var g = ctx.createLinearGradient(0, 0, 70, 0);
+    g.addColorStop(0, "rgba(0,0,0,.42)"); g.addColorStop(0.32, "rgba(0,0,0,.14)"); g.addColorStop(0.42, "rgba(255,255,255,.16)");
+    g.addColorStop(0.5, "rgba(0,0,0,.18)"); g.addColorStop(0.62, "rgba(255,255,255,.06)"); g.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, 70, H);
+  }
+  function grain(ctx, seed, a) {
+    var R = rng(seed), img = ctx.getImageData(0, 0, W, H), d = img.data;
+    for (var i = 0; i < d.length; i += 4) { var n = (R() - 0.5) * 255 * (a || 0.05); d[i] += n; d[i + 1] += n; d[i + 2] += n; }
+    ctx.putImageData(img, 0, 0);
+  }
+  function sheen(ctx) {
+    var g = ctx.createLinearGradient(W, 0, 0, H);
+    g.addColorStop(0, "rgba(255,255,255,.10)"); g.addColorStop(0.35, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(0,0,0,.12)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  function roundel(ctx, x, y, r, ord, bg, fg, ring) {
+    ctx.save();
+    ctx.shadowColor = "rgba(0,0,0,.35)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6;
+    ctx.fillStyle = bg; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.restore();
+    if (ring) { ctx.strokeStyle = ring; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, r - 8, 0, 7); ctx.stroke(); }
+    ctx.fillStyle = fg; ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
+    var m = ord.match(/^(\d+)(\D+)$/);
+    setFont(ctx, 800, r * 0.78, "'Avenir Next'"); ctx.letterSpacing = "-1px";
+    var wn = ctx.measureText(m[1]).width; setFont(ctx, 700, r * 0.34, "'Avenir Next'"); var ws = ctx.measureText(m[2]).width;
+    setFont(ctx, 800, r * 0.78, "'Avenir Next'"); ctx.textAlign = "left"; ctx.fillText(m[1], x - (wn + ws) / 2, y + r * 0.16);
+    setFont(ctx, 700, r * 0.34, "'Avenir Next'"); ctx.fillText(m[2], x - (wn + ws) / 2 + wn + 2, y - r * 0.16);
+    ctx.letterSpacing = r * 0.03 + "px"; ctx.textAlign = "center"; setFont(ctx, 700, r * 0.2, "'Avenir Next'");
+    ctx.fillText("EDITION", x, y + r * 0.52); ctx.letterSpacing = "0px"; ctx.textAlign = "left";
+  }
+  // the imprint: the Textbooks app's mark (a few points of light) and its name
+  function imprint(ctx, x, y, color, align) {
+    setFont(ctx, 700, 17, "'Avenir Next'"); ctx.letterSpacing = "4px";
+    var label = "TEXTBOOKS", w = ctx.measureText(label).width + 34, x0 = align === "right" ? x - w : x;
+    var R = rng(7), pts = [[0, 0], [9, -6], [16, 1], [7, 8], [14, 11], [3, 13], [20, -5], [22, 9]];
+    ctx.fillStyle = color;
+    pts.forEach(function (p, i) { ctx.globalAlpha = 0.55 + R() * 0.45; ctx.beginPath(); ctx.arc(x0 + p[0] + 2, y - 8 + p[1] * 0.75, i % 3 ? 2 : 2.8, 0, 7); ctx.fill(); });
+    ctx.globalAlpha = 1; ctx.fillText(label, x0 + 34, y); ctx.letterSpacing = "0px";
+  }
+  function rule(ctx, x, y, w, color, lw) { ctx.fillStyle = color; ctx.fillRect(x, y, w, lw || 3); }
+
+  // ---------- shapes ----------
+  function catmull(pts, steps, closed) {
+    var out = [], n = pts.length;
+    for (var i = 0; i < (closed ? n : n - 1); i++) {
+      var p0 = pts[(i - 1 + n) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
+      if (!closed) { if (i === 0) p0 = p1; if (i + 2 >= n) p3 = p2; }
+      for (var s = 0; s < steps; s++) {
+        var t = s / steps, t2 = t * t, t3 = t2 * t;
+        out.push([0, 1].map(function (k) {
+          return 0.5 * (2 * p1[k] + (-p0[k] + p2[k]) * t + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * t2 + (-p0[k] + 3 * p1[k] - 3 * p2[k] + p3[k]) * t3);
+        }));
+      }
+    }
+    if (!closed) out.push(pts[n - 1]);
+    return out;
+  }
+  // a human head in profile, facing right, in a 1 x 1.3 box (neck runs off the bottom)
+  var PROFILE = [[0.36, 1.3], [0.35, 1.12], [0.31, 0.99], [0.19, 0.9], [0.1, 0.75], [0.065, 0.56], [0.095, 0.37], [0.19, 0.19],
+    [0.35, 0.075], [0.54, 0.05], [0.69, 0.1], [0.785, 0.21], [0.825, 0.33], [0.835, 0.41], [0.815, 0.465], [0.865, 0.545],
+    [0.925, 0.625], [0.915, 0.655], [0.86, 0.668], [0.858, 0.7], [0.882, 0.722], [0.857, 0.745], [0.872, 0.772], [0.85, 0.8],
+    [0.838, 0.83], [0.858, 0.872], [0.846, 0.912], [0.795, 0.94], [0.7, 0.962], [0.635, 1.0], [0.622, 1.1], [0.63, 1.3]];
+  function head(x, y, s, flip) {
+    return catmull(PROFILE, 10, false).map(function (p) { return [x + (flip ? 1 - p[0] : p[0]) * s, y + p[1] * s]; });
+  }
+  function poly(ctx, pts, close) {
+    ctx.beginPath(); pts.forEach(function (p, i) { i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); if (close) ctx.closePath();
+  }
+  function fillBg(ctx, c1, c2, cx, cy) {
+    var g = ctx.createRadialGradient(cx || W * 0.6, cy || H * 0.35, 40, cx || W * 0.6, cy || H * 0.35, H * 0.95);
+    g.addColorStop(0, c1); g.addColorStop(1, c2); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  function glowDot(ctx, x, y, r, color, a) {
+    var g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, hex(color, a)); g.addColorStop(1, hex(color, 0)); ctx.fillStyle = g; ctx.fillRect(x - r, y - r, 2 * r, 2 * r);
+  }
+
+  // ---------- the books ----------
+  var B = {};
+
+  // Fish: psychopathology as a mind's contour map, the outer lines breaking up
+  B["fish-psychopathology"] = function (ctx, R) {
+    var top = "#0e3a44", deep = "#06191e", coral = "#ff8a5c", cream = "#fbe8cc", panel = "#f4ecdd", ink = "#0b2a31";
+    fillBg(ctx, top, deep, 520, 300);
+    var cx = 395, cy = 380, sc = 600;
+    for (var k = 0; k < 30; k++) {
+      var f = 1 - k * 0.031, t = k / 29, pts = head(cx - sc * 0.5, cy - sc * 0.62, sc, false);
+      var amp = (1 - t) * 16;
+      pts = pts.map(function (p, i) {
+        var dx = p[0] - cx, dy = p[1] - cy, n = Math.sin(i * 0.21 + k * 1.7) * Math.cos(i * 0.057 + k) * amp;
+        return [cx + dx * f + n, cy + dy * f + n * 0.6];
+      });
+      ctx.strokeStyle = hex(mix(coral, cream, t), 0.35 + 0.6 * t); ctx.lineWidth = k % 5 === 0 ? 3 : 1.6;
+      poly(ctx, pts, false); ctx.stroke();
+    }
+    glowDot(ctx, cx + 70, cy - 10, 120, cream, 0.35);
+    // the panel: cream, like a hardback's printed board
+    ctx.fillStyle = panel; ctx.fillRect(0, 760, W, H - 760);
+    rule(ctx, 0, 760, W, coral, 10);
+    caps(ctx, "Fish's", { x: X0, y: 836, w: 400, weight: 700, max: 26, family: "'Avenir Next'", color: "#d0532b", track: 0.3 });
+    var y = text(ctx, "Clinical Psychopathology", { x: X0, y: 910, w: X1 - X0 - 20, weight: 700, max: 78, family: "Baskerville", color: ink, lines: 2, lh: 1.02 });
+    y = text(ctx, "Signs and Symptoms in Psychiatry", { x: X0, y: y + 44, w: X1 - X0, weight: 400, max: 32, family: "Baskerville", style: "italic", color: "#3a5960", lines: 1 });
+    caps(ctx, "Patricia Casey  ·  Brendan Kelly", { x: X0, y: 1140, w: 560, weight: 600, max: 20, family: "'Avenir Next'", color: ink, track: 0.14 });
+    roundel(ctx, 664, 760, 64, "5th", coral, "#fff", "rgba(255,255,255,.5)");
+    imprint(ctx, X1, 1140, "#8aa0a3", "right");
+  };
+
+  // Sims: an iris, looking in
+  B["sims-symptoms"] = function (ctx, R) {
+    var gold = "#f6c76e", rose = "#d6557c", cream = "#fcefdc";
+    fillBg(ctx, "#4a1238", "#12030e", 420, 720);
+    var cx = 420, cy = 700;
+    for (var e = 0; e < 9; e++) { ctx.strokeStyle = hex(rose, 0.16 - e * 0.015); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(cx, cy, 330 + e * 34, 0, 7); ctx.stroke(); }
+    ctx.fillStyle = "#1a0614"; ctx.beginPath(); ctx.arc(cx, cy, 300, 0, 7); ctx.fill();
+    for (var i = 0; i < 1100; i++) {
+      var a = R() * Math.PI * 2, r0 = 74 + R() * 30, r1 = 180 + R() * 118, bend = (R() - 0.5) * 0.18, t = R();
+      ctx.strokeStyle = hex(mix(gold, rose, Math.min(1, (r1 - 180) / 118 * 0.8 + t * 0.3)), 0.22 + R() * 0.35);
+      ctx.lineWidth = 0.8 + R() * 1.6; ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(a) * r0, cy + Math.sin(a) * r0);
+      ctx.quadraticCurveTo(cx + Math.cos(a + bend) * (r0 + r1) / 2, cy + Math.sin(a + bend) * (r0 + r1) / 2, cx + Math.cos(a + bend * 1.6) * r1, cy + Math.sin(a + bend * 1.6) * r1);
+      ctx.stroke();
+    }
+    ctx.strokeStyle = hex(gold, 0.75); ctx.lineWidth = 3;
+    ctx.beginPath(); for (var j = 0; j <= 160; j++) { var aa = j / 160 * Math.PI * 2, rr = 140 + Math.sin(aa * 14) * 9; ctx[j ? "lineTo" : "moveTo"](cx + Math.cos(aa) * rr, cy + Math.sin(aa) * rr); } ctx.stroke();
+    ctx.strokeStyle = "rgba(10,0,8,.9)"; ctx.lineWidth = 22; ctx.beginPath(); ctx.arc(cx, cy, 300, 0, 7); ctx.stroke();
+    var pg = ctx.createRadialGradient(cx, cy, 40, cx, cy, 82); pg.addColorStop(0, "#000"); pg.addColorStop(0.85, "#050003"); pg.addColorStop(1, "rgba(5,0,3,0)");
+    ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(cx, cy, 82, 0, 7); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath(); ctx.ellipse(cx + 34, cy - 40, 20, 13, -0.6, 0, 7); ctx.fill();
+    ctx.fillStyle = "rgba(255,255,255,.35)"; ctx.beginPath(); ctx.arc(cx - 30, cy + 34, 6, 0, 7); ctx.fill();
+    caps(ctx, "Sims'", { x: X0, y: 120, w: 300, weight: 700, max: 28, family: "'Avenir Next'", color: gold, track: 0.34 });
+    var y = text(ctx, "Symptoms in the Mind", { x: X0, y: 214, w: X1 - X0, weight: 400, max: 94, family: "Didot", color: cream, lines: 2, lh: 0.98 });
+    text(ctx, "Textbook of Descriptive Psychopathology", { x: X0, y: y + 42, w: X1 - X0, weight: 400, max: 30, family: "Didot", style: "italic", color: hex(cream, 0.8), lines: 1 });
+    caps(ctx, "Femi Oyebode", { x: X0, y: 1118, w: 420, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.24 });
+    imprint(ctx, X0, 1160, hex(cream, 0.55));
+    roundel(ctx, 652, 1092, 62, "7th", gold, "#2a0820");
+  };
+
+  // Schultz: three people in one head, overlapping
+  B["schultz-personality"] = function (ctx, R) {
+    var paper = "#efe5d0", ink = "#1b1712";
+    ctx.fillStyle = paper; ctx.fillRect(0, 0, W, H);
+    ctx.save(); ctx.globalCompositeOperation = "multiply";
+    [["#e2483d", 150, 520, false], ["#2f6fd6", 300, 560, true], ["#f2b21b", 250, 470, false]].forEach(function (h) {
+      ctx.fillStyle = h[0]; ctx.globalAlpha = 0.92;
+      poly(ctx, head(h[1] - 40, h[2], 470, h[3]).concat([[h[3] ? h[1] + 470 - 0.36 * 470 - 40 : h[1] + 0.36 * 470 - 40, 1300]]), true); ctx.fill();
+    });
+    ctx.restore();
+    ctx.strokeStyle = ink; ctx.lineWidth = 3; poly(ctx, head(210, 500, 470, false), false); ctx.stroke();
+    caps(ctx, "Duane P. Schultz  ·  Sydney Ellen Schultz", { x: X0, y: 112, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: ink, track: 0.16, lines: 1 });
+    rule(ctx, X0, 140, X1 - X0, ink, 3);
+    text(ctx, "Theories of\nPersonality", { x: X0, y: 250, w: X1 - X0, weight: 700, max: 104, family: "Futura", color: ink, lines: 2, lh: 0.98, breaks: true, track: -0.02 });
+    roundel(ctx, 664, 1100, 60, "11th", ink, paper);
+    imprint(ctx, X0, 1150, ink);
+  };
+
+  // Baron & Branscombe: people as points, pulled into groups
+  B["baron-social-psychology"] = function (ctx, R) {
+    var navy = "#0f1f47", amber = "#f6a623", ink = "#13213f", sky = "#9cc3ff";
+    fillBg(ctx, "#18306a", "#070f26", 420, 360);
+    var hubs = [[250, 300], [560, 230], [470, 560], [180, 600]], nodes = [];
+    for (var i = 0; i < 170; i++) {
+      var h = hubs[Math.floor(R() * hubs.length)], spread = R() < 0.25 ? 300 : 105, a = R() * 7, r = Math.sqrt(R()) * spread;
+      var x = h[0] + Math.cos(a) * r, y = h[1] + Math.sin(a) * r * 0.85;
+      if (x > 40 && x < 780 && y > 40 && y < 740) nodes.push([x, y, R()]);
+    }
+    ctx.lineWidth = 1.2;
+    nodes.forEach(function (n) {
+      nodes.map(function (m) { return [m, Math.hypot(m[0] - n[0], m[1] - n[1])]; }).sort(function (a, b) { return a[1] - b[1]; })
+        .slice(1, 4).forEach(function (e) { ctx.strokeStyle = hex(sky, Math.max(0.08, 0.42 - e[1] / 500)); ctx.beginPath(); ctx.moveTo(n[0], n[1]); ctx.lineTo(e[0][0], e[0][1]); ctx.stroke(); });
+    });
+    hubs.forEach(function (h) { glowDot(ctx, h[0], h[1], 150, amber, 0.22); });
+    nodes.forEach(function (n) {
+      var hot = n[2] > 0.82; ctx.fillStyle = hot ? amber : "#ffffff"; ctx.globalAlpha = hot ? 1 : 0.85;
+      ctx.beginPath(); ctx.arc(n[0], n[1], hot ? 7 : 3 + n[2] * 3, 0, 7); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = amber; ctx.fillRect(0, 780, W, H - 780);
+    var y = text(ctx, "Social Psychology", { x: X0, y: 900, w: X1 - X0 - 130, weight: 800, max: 86, family: "'Avenir Next'", color: ink, lines: 2, lh: 0.98, track: -0.03 });
+    caps(ctx, "Robert A. Baron  ·  Nyla R. Branscombe", { x: X0, y: 1110, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: ink, lines: 1 });
+    roundel(ctx, 664, 780, 62, "13th", navy, "#fff", "rgba(255,255,255,.35)");
+    imprint(ctx, X0, 1158, hex(ink, 0.7));
+  };
+
+  // Pinel & Barnes: the brain made of points of light (the same brain as the app icons)
+  B["pinel-biopsychology"] = function (ctx, R) {
+    var blue = [92, 156, 255], cream = "#eaf2ff";
+    fillBg(ctx, "#0d2350", "#02050d", 400, 660);
+    var cv = document.getElementById("brain");   // a 1600 px canvas in the page (brain.js sizes itself from the DOM)
+    if (window.Brain && cv) {
+      var Bn = window.Brain.create(cv); Bn.view(-0.12, 0.1); Bn.focus(null, 0); Bn.set({ cx: 0.5, cy: 0.5, scale: 0.5 }); Bn.draw();
+      var S = cv.width, d = cv.getContext("2d").getImageData(0, 0, S, S).data, x0 = S, x1 = 0, y0 = S, y1 = 0;
+      for (var yy = 0; yy < S; yy += 2) for (var xx = 0; xx < S; xx += 2) if (d[(yy * S + xx) * 4 + 3] > 12) {
+        if (xx < x0) x0 = xx; if (xx > x1) x1 = xx; if (yy < y0) y0 = yy; if (yy > y1) y1 = yy; }
+      var bw = x1 - x0, bh = y1 - y0, dw = 640, dh = dw * bh / bw, dx = 400 - dw / 2, dy = 660 - dh / 2;
+      function layer(col) { var c = document.createElement("canvas"); c.width = bw; c.height = bh; var t = c.getContext("2d");
+        t.drawImage(cv, x0, y0, bw, bh, 0, 0, bw, bh); t.globalCompositeOperation = "source-in"; t.fillStyle = col; t.fillRect(0, 0, bw, bh); return c; }
+      var tint = layer("rgb(" + blue.join(",") + ")"), hot = layer("#ffffff");
+      ctx.save(); ctx.filter = "blur(16px)"; ctx.globalAlpha = 0.85; ctx.drawImage(tint, dx, dy, dw, dh); ctx.restore();
+      ctx.drawImage(tint, dx, dy, dw, dh); ctx.globalAlpha = 0.4; ctx.drawImage(hot, dx, dy, dw, dh); ctx.globalAlpha = 1;
+    }
+    caps(ctx, "Pinel  &  Barnes", { x: X0, y: 116, w: 400, weight: 700, max: 26, family: "'Avenir Next'", color: "rgb(" + blue.join(",") + ")", track: 0.34 });
+    text(ctx, "Biopsychology", { x: X0, y: 214, w: X1 - X0, weight: 800, max: 104, family: "'Avenir Next'", color: cream, lines: 1, track: -0.035 });
+    caps(ctx, "John P. J. Pinel  ·  Steven J. Barnes", { x: X0, y: 1118, w: 470, weight: 600, max: 21, min: 12, family: "'Avenir Next'", color: cream, lines: 1, track: 0.1 });
+    imprint(ctx, X0, 1162, hex(cream, 0.5));
+    roundel(ctx, 664, 1092, 60, "11th", "rgb(" + blue.join(",") + ")", "#04112b");
+  };
+
+  // Key Acts: the court's columns, in gold on oxblood
+  B["key-acts-law"] = function (ctx, R) {
+    var ox = "#5a0f1e", gold = "#d9b35f", cream = "#f6e9cf";
+    fillBg(ctx, "#76182a", "#2a050d", 400, 760);
+    ctx.strokeStyle = gold; ctx.fillStyle = gold; ctx.lineWidth = 4;
+    var L = 150, Rr = 650, base = 1010, top = 640;
+    ctx.beginPath(); ctx.moveTo(L - 40, top); ctx.lineTo(400, top - 150); ctx.lineTo(Rr + 40, top); ctx.closePath(); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(L + 10, top - 18); ctx.lineTo(400, top - 128); ctx.lineTo(Rr - 10, top - 18); ctx.closePath(); ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.lineWidth = 4; ctx.strokeRect(L - 40, top, Rr - L + 80, 34);
+    for (var c = 0; c < 5; c++) {
+      var x = L + c * (Rr - L) / 4;
+      ctx.strokeRect(x - 26, top + 34, 52, 16); ctx.strokeRect(x - 20, top + 50, 40, base - top - 84); ctx.strokeRect(x - 26, base - 34, 52, 16);
+      ctx.lineWidth = 1.4; for (var f = -12; f <= 12; f += 8) { ctx.beginPath(); ctx.moveTo(x + f, top + 56); ctx.lineTo(x + f, base - 40); ctx.stroke(); } ctx.lineWidth = 4;
+    }
+    for (var s = 0; s < 3; s++) ctx.strokeRect(L - 60 - s * 20, base - 18 + s * 22, Rr - L + 120 + s * 40, 22);
+    glowDot(ctx, 400, top - 70, 70, gold, 0.35);
+    caps(ctx, "India", { x: X0, y: 116, w: 300, weight: 700, max: 26, family: "'Avenir Next'", color: gold, track: 0.4 });
+    var y = text(ctx, "Key Acts & Law", { x: X0, y: 214, w: X1 - X0, weight: 700, max: 96, family: "Baskerville", color: cream, lines: 2, lh: 1 });
+    text(ctx, "Mental health law and the bodies that run it", { x: X0, y: y + 44, w: X1 - X0, weight: 400, max: 30, family: "Baskerville", style: "italic", color: hex(cream, 0.8), lines: 2, lh: 1.2 });
+    rule(ctx, X0, 1100, X1 - X0, hex(gold, 0.6), 2);
+    caps(ctx, "MHCA 2017  ·  RPwD 2016  ·  RCI Act", { x: X0, y: 1146, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: gold, lines: 1 });
+  };
+
+  // Eysenck & Keane: the mind as a maze of paths
+  B["cognitive-eysenck-keane"] = function (ctx, R) {
+    var mint = "#86ecc0", deep = "#062a20", panel = "#e9f3ee", ink = "#08352a";
+    fillBg(ctx, "#0f4a39", deep, 400, 380);
+    var cx = 400, cy = 390, rings = 11, step = 30;
+    ctx.lineCap = "round"; ctx.strokeStyle = mint;
+    for (var k = 1; k <= rings; k++) {
+      var r = 26 + k * step, segs = 4 + k * 2, gapAt = Math.floor(R() * segs);
+      ctx.lineWidth = 5; ctx.globalAlpha = 0.35 + 0.65 * (1 - k / rings * 0.7);
+      for (var s = 0; s < segs; s++) {
+        if (s === gapAt || R() < 0.12) continue;
+        var a0 = s / segs * Math.PI * 2 + k * 0.3, a1 = (s + 1) / segs * Math.PI * 2 + k * 0.3 - 0.02;
+        ctx.beginPath(); ctx.arc(cx, cy, r, a0, a1); ctx.stroke();
+      }
+      for (var w = 0; w < segs; w++) if (R() < 0.38) {
+        var a = (w + 0.5) / segs * Math.PI * 2 + k * 0.3; ctx.beginPath();
+        ctx.moveTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); ctx.lineTo(cx + Math.cos(a) * (r + step), cy + Math.sin(a) * (r + step)); ctx.stroke();
+      }
+    }
+    ctx.globalAlpha = 1; glowDot(ctx, cx, cy, 90, mint, 0.75); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(cx, cy, 9, 0, 7); ctx.fill();
+    ctx.fillStyle = panel; ctx.fillRect(0, 780, W, H - 780); rule(ctx, 0, 780, W, mint, 10);
+    var y = text(ctx, "Cognitive Psychology", { x: X0, y: 890, w: X1 - X0 - 110, weight: 700, max: 80, family: "'Gill Sans'", color: ink, lines: 2, lh: 0.98 });
+    text(ctx, "A Student's Handbook", { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 32, family: "'Gill Sans'", style: "italic", color: "#3c6b5d", lines: 1 });
+    caps(ctx, "Michael W. Eysenck  ·  Mark T. Keane", { x: X0, y: 1130, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: ink, lines: 1 });
+    roundel(ctx, 664, 780, 62, "7th", ink, "#fff", hex(mint, 0.6));
+    imprint(ctx, X0, 1170, hex(ink, 0.6));
+  };
+
+  // A.K. Singh: graph paper, a normal curve and a measuring rule
+  B["singh-research-methods"] = function (ctx, R) {
+    var sand = "#ecdfc2", ink = "#2a1b0b", terra = "#c4552b", gridc = "#cdb88e";
+    ctx.fillStyle = sand; ctx.fillRect(0, 0, W, H);
+    for (var gx = 40; gx < W; gx += 20) { ctx.fillStyle = hex(gridc, gx % 100 === 0 ? 0.9 : 0.4); ctx.fillRect(gx, 480, 1, 560); }
+    for (var gy = 480; gy <= 1040; gy += 20) { ctx.fillStyle = hex(gridc, gy % 100 === 80 ? 0.9 : 0.4); ctx.fillRect(40, gy, W - 80, 1); }
+    var mu = 410, sd = 105, base = 960, peak = 380, f = function (x) { return base - peak * Math.exp(-Math.pow((x - mu) / sd, 2) / 2); };
+    ctx.fillStyle = hex(terra, 0.28); ctx.beginPath(); ctx.moveTo(mu - sd, base);
+    for (var x = mu - sd; x <= mu + sd; x += 2) ctx.lineTo(x, f(x)); ctx.lineTo(mu + sd, base); ctx.fill();
+    ctx.strokeStyle = ink; ctx.lineWidth = 6; ctx.beginPath(); for (x = 70; x <= 750; x += 2) ctx[x === 70 ? "moveTo" : "lineTo"](x, f(x)); ctx.stroke();
+    ctx.lineWidth = 2; [-2, -1, 0, 1, 2].forEach(function (z) { ctx.setLineDash(z ? [8, 8] : []); ctx.beginPath(); ctx.moveTo(mu + z * sd, base); ctx.lineTo(mu + z * sd, f(mu + z * sd)); ctx.stroke(); });
+    ctx.setLineDash([]);
+    ctx.fillStyle = ink; ctx.fillRect(70, base, 680, 5);
+    for (var t = 0; t <= 68; t++) ctx.fillRect(70 + t * 10, base + 5, 2, t % 10 === 0 ? 28 : t % 5 === 0 ? 18 : 10);
+    for (var i = 0; i < 26; i++) { var px = 120 + R() * 560, py = 560 + R() * 120; ctx.beginPath(); ctx.arc(px, py - (px - 120) * 0.12, 5, 0, 7); ctx.fillStyle = hex(terra, 0.85); ctx.fill(); }
+    ctx.strokeStyle = terra; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(110, 690); ctx.lineTo(700, 600); ctx.stroke();
+    var y = text(ctx, "Tests, Measurements and Research Methods", { x: X0, y: 150, w: X1 - X0, weight: 700, max: 66, family: "Baskerville", color: ink, lines: 3, lh: 1.02 });
+    text(ctx, "in Behavioural Sciences", { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 34, family: "Baskerville", style: "italic", color: hex(ink, 0.75), lines: 1 });
+    ctx.fillStyle = terra; ctx.fillRect(0, 1070, W, 130);
+    caps(ctx, "Arun Kumar Singh", { x: X0, y: 1132, w: 440, weight: 700, max: 24, family: "'Avenir Next'", color: "#fff", track: 0.22, lines: 1 });
+    imprint(ctx, X1, 1132, "rgba(255,255,255,.75)", "right");
+  };
+
+  // Sharf: two people, two circles, and the space where they meet
+  B["counselling-sharf"] = function (ctx, R) {
+    var green = "#123f2c", cream = "#f7ecd8", peach = "#ffb27a";
+    fillBg(ctx, "#1d5c41", "#07190f", 400, 700);
+    var a = [300, 720], b = [500, 720], r = 220;
+    [[a, cream], [b, peach]].forEach(function (c) {
+      for (var k = 0; k < 9; k++) { ctx.strokeStyle = hex(c[1], 0.12 + 0.09 * (8 - k) / 8); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(c[0][0], c[0][1], r + k * 26, 0, 7); ctx.stroke(); }
+    });
+    ctx.save(); ctx.beginPath(); ctx.arc(a[0], a[1], r, 0, 7); ctx.clip();
+    var lg = ctx.createRadialGradient(400, 720, 10, 400, 720, 200); lg.addColorStop(0, "#fff4df"); lg.addColorStop(1, peach);
+    ctx.fillStyle = lg; ctx.beginPath(); ctx.arc(b[0], b[1], r, 0, 7); ctx.fill(); ctx.restore();
+    ctx.lineWidth = 5; ctx.strokeStyle = cream; ctx.beginPath(); ctx.arc(a[0], a[1], r, 0, 7); ctx.stroke();
+    ctx.strokeStyle = peach; ctx.beginPath(); ctx.arc(b[0], b[1], r, 0, 7); ctx.stroke();
+    var y = text(ctx, "Theories of Psychotherapy & Counseling", { x: X0, y: 140, w: X1 - X0, weight: 700, max: 72, family: "Optima", color: cream, lines: 3, lh: 1.02 });
+    text(ctx, "Concepts and Cases", { x: X0, y: y + 42, w: X1 - X0, weight: 400, max: 32, family: "Optima", style: "italic", color: hex(cream, 0.78), lines: 1 });
+    caps(ctx, "Richard S. Sharf", { x: X0, y: 1118, w: 400, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.24, lines: 1 });
+    imprint(ctx, X0, 1160, hex(cream, 0.5));
+    roundel(ctx, 664, 1092, 60, "6th", peach, green);
+  };
+
+  // Barlow & Durand: steady waves that come apart, the normal-to-abnormal continuum
+  B["barlow-durand-abnormal"] = function (ctx, R) {
+    var bg1 = "#2c1150", bg2 = "#0c0418", teal = "#4fd8c8", pink = "#ff4f9e", panel = "#c2185b";
+    fillBg(ctx, bg1, bg2, 500, 360);
+    var g = ctx.createLinearGradient(60, 0, 760, 0); g.addColorStop(0, teal); g.addColorStop(0.55, "#a77bff"); g.addColorStop(1, pink);
+    ctx.strokeStyle = g; ctx.lineWidth = 2.4;
+    for (var k = 0; k < 30; k++) {
+      var yb = 90 + k * 22, ph = R() * 6;
+      ctx.globalAlpha = 0.45 + 0.55 * Math.sin(k / 29 * Math.PI);
+      ctx.beginPath();
+      for (var x = 60; x <= 760; x += 3) {
+        var t = (x - 60) / 700, env = Math.pow(t, 2.2) * 34 * Math.sin(k / 29 * Math.PI + 0.3),
+          y = yb + Math.sin(x * 0.045 + ph) * 7 * (1 - t * 0.5) + (Math.sin(x * 0.19 + k) + Math.sin(x * 0.083 + ph * 2)) * env;
+        ctx[x === 60 ? "moveTo" : "lineTo"](x, y);
+      }
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = panel; ctx.fillRect(0, 790, W, H - 790);
+    var y = text(ctx, "Abnormal Psychology", { x: X0, y: 896, w: X1 - X0, weight: 800, max: 80, family: "'Avenir Next'", color: "#fff", lines: 2, lh: 0.98, track: -0.03 });
+    text(ctx, "An Integrative Approach", { x: X0, y: y + 38, w: X1 - X0, weight: 500, max: 32, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
+    caps(ctx, "David H. Barlow  ·  V. Mark Durand", { x: X0, y: 1126, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: "#fff", lines: 1 });
+    imprint(ctx, X0, 1168, "rgba(255,255,255,.6)");
+  };
+
+  // DSM-5-TR exam cut: 81 disorders as a 9 x 9 grid, coloured by family
+  B["dsm5tr-exam-cut"] = function (ctx, R) {
+    var hues = ["#ff6b5b", "#ff9f43", "#ffd24d", "#8be36b", "#3fd6b4", "#4cb8ff", "#7d8cff", "#c07bff", "#ff6fb5"];
+    fillBg(ctx, "#1d2230", "#08090d", 400, 640);
+    var s = 62, gap = 10, x0 = 400 - (9 * s + 8 * gap) / 2, y0 = 360;
+    for (var r = 0; r < 9; r++) for (var c = 0; c < 9; c++) {
+      var lit = R() < 0.2, x = x0 + c * (s + gap), y = y0 + r * (s + gap);
+      if (lit) glowDot(ctx, x + s / 2, y + s / 2, 70, hues[r], 0.35);
+      ctx.fillStyle = hex(hues[r], lit ? 1 : 0.22 + R() * 0.3);
+      ctx.beginPath(); ctx.roundRect(x, y, s, s, 12); ctx.fill();
+    }
+    text(ctx, "DSM-5-TR", { x: X0, y: 196, w: X1 - X0, weight: 800, max: 120, family: "'Avenir Next'", color: "#fff", lines: 1, track: -0.03 });
+    caps(ctx, "The Exam Cut", { x: X0, y: 262, w: X1 - X0, weight: 700, max: 30, family: "'Avenir Next'", color: "#ff7b47", track: 0.3, lines: 1 });
+    text(ctx, "81 disorders, the parts that get asked", { x: X0, y: 1080, w: X1 - X0, weight: 500, max: 30, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
+    imprint(ctx, X0, 1150, "rgba(255,255,255,.5)");
+  };
+
+  // Statistics: a histogram under its curve
+  B["statistics-research"] = function (ctx, R) {
+    var slate = "#1e2b47", cream = "#f2ead9", orange = "#ff8a4c";
+    fillBg(ctx, "#2a3c63", "#0b1222", 400, 700);
+    var mu = 400, sd = 120, base = 1000, pk = 430, f = function (x) { return base - pk * Math.exp(-Math.pow((x - mu) / sd, 2) / 2); };
+    for (var b = 0; b < 15; b++) {
+      var x = 85 + b * 42, h = (base - f(x + 21)) * (0.82 + R() * 0.3);
+      ctx.fillStyle = hex(cream, 0.18 + 0.5 * h / pk); ctx.fillRect(x + 3, base - h, 36, h);
+    }
+    ctx.strokeStyle = orange; ctx.lineWidth = 6; ctx.beginPath();
+    for (x = 70; x <= 730; x += 2) ctx[x === 70 ? "moveTo" : "lineTo"](x, f(x)); ctx.stroke();
+    ctx.fillStyle = cream; ctx.fillRect(70, base, 660, 4);
+    var y = text(ctx, "Statistics and Research Methods", { x: X0, y: 160, w: X1 - X0, weight: 700, max: 84, family: "Futura", color: cream, lines: 3, lh: 1 });
+    caps(ctx, "27 sections, worked examples", { x: X0, y: y + 46, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: orange, lines: 1 });
+    imprint(ctx, X0, 1120, hex(cream, 0.55));
+  };
+
+  // Amity entrance: on target
+  B["amity"] = function (ctx, R) {
+    var gold = "#f3c35b", cream = "#fbf0d6";
+    fillBg(ctx, "#8a5410", "#2a1603", 420, 720);
+    var cx = 420, cy = 730;
+    for (var k = 8; k >= 1; k--) { ctx.fillStyle = k % 2 ? hex(gold, 0.18 + k * 0.02) : "rgba(0,0,0,.18)"; ctx.beginPath(); ctx.arc(cx, cy, k * 40, 0, 7); ctx.fill(); }
+    ctx.strokeStyle = hex(cream, 0.7); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(cx - 360, cy); ctx.lineTo(cx + 360, cy); ctx.moveTo(cx, cy - 360); ctx.lineTo(cx, cy + 360); ctx.stroke();
+    for (var t = 0; t < 72; t++) { var a = t / 72 * Math.PI * 2, l = t % 6 ? 10 : 24; ctx.beginPath(); ctx.moveTo(cx + Math.cos(a) * 340, cy + Math.sin(a) * 340); ctx.lineTo(cx + Math.cos(a) * (340 - l), cy + Math.sin(a) * (340 - l)); ctx.stroke(); }
+    glowDot(ctx, cx, cy, 60, "#ffffff", 0.9);
+    var y = text(ctx, "Amity Entrance", { x: X0, y: 200, w: X1 - X0, weight: 700, max: 96, family: "Baskerville", color: cream, lines: 2, lh: 1 });
+    caps(ctx, "Master syllabus  ·  RCI / NIMHANS pattern", { x: X0, y: y + 50, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: gold, lines: 1 });
+    imprint(ctx, X0, 1150, hex(cream, 0.6));
+  };
+
+  // RML CET-166: the clinic's traces
+  B["rml-study-material"] = function (ctx, R) {
+    var red = "#4a0e14", rose = "#ff9aa2", cream = "#f8ece6", panel = "#f3e6df", ink = "#3a0b10";
+    fillBg(ctx, "#6b1520", "#1c0508", 400, 380);
+    for (var c = 0; c < 11; c++) {
+      var yb = 90 + c * 62, fr = 0.03 + R() * 0.12, ph = R() * 6, spike = R() < 0.35;
+      ctx.strokeStyle = hex(c % 3 ? rose : cream, 0.75); ctx.lineWidth = 2; ctx.beginPath();
+      for (var x = 60; x <= 760; x += 2) {
+        var y = yb + Math.sin(x * fr + ph) * 10 + Math.sin(x * fr * 3.1 + ph) * 5 + (R() - 0.5) * 4;
+        if (spike && Math.abs(x - 300 - c * 30) < 10) y -= (10 - Math.abs(x - 300 - c * 30)) * 4;
+        ctx[x === 60 ? "moveTo" : "lineTo"](x, y);
+      }
+      ctx.stroke();
+    }
+    ctx.fillStyle = panel; ctx.fillRect(0, 790, W, H - 790); rule(ctx, 0, 790, W, rose, 10);
+    var yy = text(ctx, "RML Clinical Psychology", { x: X0, y: 896, w: X1 - X0, weight: 700, max: 76, family: "'Gill Sans'", color: ink, lines: 2, lh: 0.98 });
+    caps(ctx, "CET-166  ·  study material", { x: X0, y: yy + 46, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: "#a3293a", lines: 1 });
+    imprint(ctx, X0, 1160, hex(ink, 0.6));
+  };
+
+  // SGT entrance: the climb
+  B["sgt-study-material"] = function (ctx, R) {
+    var cream = "#efeaff", ink = "#1b1745";
+    fillBg(ctx, "#3a2f8f", "#0e0b2a", 560, 260);
+    glowDot(ctx, 560, 250, 160, "#ffc46b", 0.65); ctx.fillStyle = "#ffd28a"; ctx.beginPath(); ctx.arc(560, 250, 48, 0, 7); ctx.fill();
+    ["#5b4fd1", "#4337a8", "#2f2680", "#1f185c"].forEach(function (col, i) {
+      ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(0, 790);
+      for (var x = 0; x <= W; x += 20) ctx.lineTo(x, 380 + i * 90 + Math.sin(x * 0.011 + i * 2) * 60 + Math.sin(x * 0.031 + i) * 22 - (i === 0 ? Math.max(0, 140 - Math.abs(x - 470) * 0.8) : 0));
+      ctx.lineTo(W, 790); ctx.closePath(); ctx.fill();
+    });
+    ctx.fillStyle = "#f1edff"; ctx.fillRect(0, 790, W, H - 790); rule(ctx, 0, 790, W, "#ffc46b", 10);
+    var yy = text(ctx, "SGT M.A. Clinical Psychology", { x: X0, y: 896, w: X1 - X0, weight: 700, max: 74, family: "Futura", color: ink, lines: 2, lh: 1 });
+    caps(ctx, "Entrance  ·  study material", { x: X0, y: yy + 46, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: "#5b4fd1", lines: 1 });
+    imprint(ctx, X0, 1160, hex(ink, 0.6));
+  };
+
+  // The Final Exam Textbook: nine subjects, nine marks
+  B["final-textbook"] = function (ctx, R) {
+    var orange = "#ff7b47", cream = "#f5efe6";
+    fillBg(ctx, "#241a14", "#050403", 400, 700);
+    var s = 170, gap = 22, x0 = 400 - (3 * s + 2 * gap) / 2, y0 = 440;
+    for (var i = 0; i < 9; i++) {
+      var x = x0 + (i % 3) * (s + gap), y = y0 + Math.floor(i / 3) * (s + gap), cx = x + s / 2, cy = y + s / 2, hot = i === 4;
+      ctx.fillStyle = hot ? orange : "rgba(255,255,255,.06)"; ctx.beginPath(); ctx.roundRect(x, y, s, s, 22); ctx.fill();
+      ctx.strokeStyle = hot ? "#1a0d05" : hex(i % 2 ? orange : cream, 0.85); ctx.fillStyle = ctx.strokeStyle; ctx.lineWidth = 6; ctx.lineCap = "round"; ctx.beginPath();
+      if (i === 0) ctx.arc(cx, cy, 44, 0, 7);
+      else if (i === 1) { ctx.moveTo(cx - 48, cy + 40); ctx.lineTo(cx, cy - 44); ctx.lineTo(cx + 48, cy + 40); ctx.closePath(); }
+      else if (i === 2) for (var x2 = -54; x2 <= 54; x2 += 3) ctx[x2 === -54 ? "moveTo" : "lineTo"](cx + x2, cy + Math.sin(x2 * 0.12) * 24);
+      else if (i === 3) [-36, -12, 12, 36].forEach(function (b, j) { ctx.moveTo(cx + b, cy + 44); ctx.lineTo(cx + b, cy + 44 - [30, 70, 88, 50][j]); });
+      else if (i === 4) { for (var a = 0; a < 6; a += 0.05) ctx[a ? "lineTo" : "moveTo"](cx + Math.cos(a * 2.2) * a * 8, cy + Math.sin(a * 2.2) * a * 8); }
+      else if (i === 5) { ctx.ellipse(cx, cy, 56, 30, 0, 0, 7); ctx.moveTo(cx + 16, cy); ctx.arc(cx, cy, 16, 0, 7); }
+      else if (i === 6) { ctx.moveTo(cx - 50, cy - 20); ctx.lineTo(cx + 50, cy - 20); ctx.moveTo(cx, cy - 44); ctx.lineTo(cx, cy + 44); ctx.moveTo(cx - 34, cy + 44); ctx.lineTo(cx + 34, cy + 44); ctx.moveTo(cx - 50, cy - 20); ctx.lineTo(cx - 62, cy + 16); ctx.lineTo(cx - 38, cy + 16); ctx.closePath(); ctx.moveTo(cx + 50, cy - 20); ctx.lineTo(cx + 38, cy + 16); ctx.lineTo(cx + 62, cy + 16); ctx.closePath(); }
+      else if (i === 7) { for (var d = 0; d < 9; d++) { ctx.moveTo(cx + ((d % 3) - 1) * 34 + 6, cy + (Math.floor(d / 3) - 1) * 34); ctx.arc(cx + ((d % 3) - 1) * 34, cy + (Math.floor(d / 3) - 1) * 34, 6, 0, 7); } }
+      else { ctx.moveTo(cx - 44, cy + 30); ctx.lineTo(cx - 14, cy - 4); ctx.lineTo(cx + 10, cy + 16); ctx.lineTo(cx + 46, cy - 34); }
+      ctx.stroke();
+    }
+    caps(ctx, "Short edition", { x: X0, y: 116, w: 400, weight: 700, max: 24, family: "'Avenir Next'", color: orange, track: 0.32, lines: 1 });
+    var y = text(ctx, "The Final Exam Textbook", { x: X0, y: 206, w: X1 - X0, weight: 800, max: 88, family: "'Avenir Next'", color: cream, lines: 2, lh: 0.98, track: -0.03 });
+    text(ctx, "All 9 JSS subjects in one book", { x: X0, y: 1130, w: X1 - X0, weight: 500, max: 28, family: "'Avenir Next'", color: hex(cream, 0.75), lines: 1 });
+    imprint(ctx, X0, 1170, hex(cream, 0.45));
+  };
+
+  // Psycho Didi: her notebook, with doodles
+  B["psycho-didi"] = function (ctx, R) {
+    var paper = "#fbf6e8", blueLine = "#9cc0e6", red = "#e06666", pen = "#1f3a8a";
+    ctx.fillStyle = paper; ctx.fillRect(0, 0, W, H);
+    for (var y = 120; y < H; y += 44) { ctx.fillStyle = hex(blueLine, 0.6); ctx.fillRect(0, y, W, 2); }
+    ctx.fillStyle = hex(red, 0.7); ctx.fillRect(150, 0, 3, H);
+    function sketch(fn) { for (var p = 0; p < 2; p++) { ctx.save(); ctx.translate((R() - 0.5) * 3, (R() - 0.5) * 3); ctx.beginPath(); fn(); ctx.stroke(); ctx.restore(); } }
+    ctx.strokeStyle = pen; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round";
+    var cx = 440, cy = 640;
+    sketch(function () { ctx.arc(cx, cy, 150, Math.PI * 0.78, Math.PI * 2.22); ctx.lineTo(cx + 62, cy + 190); ctx.lineTo(cx - 62, cy + 190); ctx.closePath(); });
+    sketch(function () { for (var k = 0; k < 3; k++) { ctx.moveTo(cx - 60, cy + 212 + k * 20); ctx.lineTo(cx + 60, cy + 212 + k * 20); } });
+    sketch(function () { ctx.moveTo(cx - 60, cy - 20); ctx.bezierCurveTo(cx - 90, cy - 110, cx - 10, cy - 130, cx, cy - 70); ctx.bezierCurveTo(cx + 10, cy - 130, cx + 90, cy - 110, cx + 60, cy - 20);
+      ctx.bezierCurveTo(cx + 100, cy + 30, cx + 30, cy + 70, cx, cy + 30); ctx.bezierCurveTo(cx - 30, cy + 70, cx - 100, cy + 30, cx - 60, cy - 20); ctx.moveTo(cx, cy - 70); ctx.lineTo(cx, cy + 30); });
+    for (var r = 0; r < 9; r++) { var a = Math.PI * (1.05 + r * 0.1125); sketch(function () { ctx.moveTo(cx + Math.cos(a) * 185, cy + Math.sin(a) * 185); ctx.lineTo(cx + Math.cos(a) * 225, cy + Math.sin(a) * 225); }); }
+    ctx.fillStyle = "#ffe066"; ctx.save(); ctx.translate(590, 980); ctx.rotate(0.06); ctx.shadowColor = "rgba(0,0,0,.18)"; ctx.shadowBlur = 12; ctx.shadowOffsetY = 5;
+    ctx.fillRect(-110, -70, 220, 140); ctx.restore();
+    ctx.save(); ctx.translate(590, 980); ctx.rotate(0.06); ctx.fillStyle = pen; ctx.textAlign = "center";
+    setFont(ctx, 700, 40, "'Marker Felt'"); ctx.fillText("12", 0, -6); setFont(ctx, 400, 26, "'Marker Felt'"); ctx.fillText("subjects", 0, 32); ctx.restore();
+    sketch(function () { ctx.moveTo(250, 980); ctx.quadraticCurveTo(330, 1040, 450, 990); ctx.moveTo(430, 975); ctx.lineTo(452, 990); ctx.lineTo(432, 1008); });
+    text(ctx, "Psycho Didi", { x: 180, y: 190, w: 560, weight: 700, max: 104, family: "'Marker Felt'", color: pen, lines: 1 });
+    text(ctx, "Notes", { x: 180, y: 300, w: 560, weight: 400, max: 84, family: "'Marker Felt'", color: red, lines: 1 });
+    text(ctx, "with her diagrams", { x: 180, y: 380, w: 560, weight: 400, max: 34, family: "Noteworthy", color: hex(pen, 0.85), lines: 1 });
+    imprint(ctx, 180, 1160, hex(pen, 0.6));
+  };
+
+  window.Covers = {
+    keys: Object.keys(B),
+    draw: function (canvas, key) {
+      canvas.width = W; canvas.height = H;
+      var ctx = canvas.getContext("2d"), R = rng(seedOf(key));
+      ctx.save(); B[key](ctx, R); ctx.restore();
+      grain(ctx, seedOf(key) ^ 99, 0.045); sheen(ctx); spine(ctx);
+    }
+  };
+})();

@@ -1012,6 +1012,9 @@ html.up .cv-ed{margin-top:4cqw;font-size:7.6cqw;opacity:.76}
 html.up .cv-s{margin-top:7cqw;padding-top:6cqw;border-top:1px solid rgba(255,255,255,.24);font-size:6.6cqw;font-weight:600;line-height:1;opacity:.72}
 html.up .cv .pbar{left:0;right:0;bottom:0;height:3.4cqw;min-height:3px;border-radius:0;background:rgba(0,0,0,.4)}
 html.up .cv .pbar>b{border-radius:0;background:#fff}
+html.up .cv.art{background:var(--cv)}
+html.up .cv.art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+html.up .cv.art::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);pointer-events:none}
 html.up .cv .pbar.done>b{background:var(--ok)}
 
 /* the shelf: Continue reading, then one clean row per shelf */
@@ -1358,6 +1361,8 @@ const COVER={"barlow-durand-abnormal":"142,68,173","cognitive-eysenck-keane":"29
 function coverHTML(b,s){
   const m=meta(b.key),lw=Math.max(...b.subject.split(/\s+/).map(w=>w.length));
   const bar=s&&s.started?`<span class="pbar${s.done===s.n?' done':''}"><b style="width:${Math.max(4,s.pct)}%"></b></span>`:'';
+  // a drawn, printed-book cover (Sihan, 12 Dec 2026: "a proper cover for each of the textbooks"); the colour cover stays as the fallback
+  if(b.cover)return `<span class="cv art" style="--cv:rgb(${COVER[b.key]||m.cl})" aria-hidden="true"><img src="${b.cover}" alt="" decoding="async">${bar}</span>`;
   const n=s?s.n:DATA.docs.filter(d=>d.book===b.key).length;
   return `<span class="cv" style="--cv:rgb(${COVER[b.key]||m.cl})" aria-hidden="true"><span class="cv-in"><span class="cv-k">${escHTML(shelfOf(b.key))}</span>`
     +`<span class="cv-t" style="font-size:${Math.min(16,118/Math.max(lw,1)).toFixed(1)}cqw">${escHTML(b.subject)}</span>`
