@@ -1425,7 +1425,18 @@ q2.addEventListener('input',()=>runSearch(q2.value));
 // sync the document theme-color to the active theme on first paint
 (function(){const mc=document.querySelector('meta[name="theme-color"]');if(mc)mc.setAttribute('content',curTheme()==='light'?'#f3efe6':'#14161c');})();
 buildPills();renderNav();
-if(!resumeLast())renderHome();
+// deep link from the M.Clin.Psy app (12 Dec 2026): #book=<key> opens that book,
+// where he left off if he was last reading it, else at its first chapter
+function openFromHash(){
+  const m=location.hash.match(/^#book=([\w-]+)/);if(!m)return false;
+  history.replaceState(null,'',location.pathname);
+  let last=null;try{last=JSON.parse(localStorage.getItem(LAST_KEY)||'null');}catch(e){}
+  if(last&&last.book===m[1]&&resumeLast())return true;
+  const d=DATA.docs.find(x=>x.book===m[1]);if(!d)return false;
+  openDoc(d);return true;
+}
+window.addEventListener('hashchange',openFromHash);
+if(!openFromHash()&&!resumeLast())renderHome();
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 
 // ---- toast ----
