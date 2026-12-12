@@ -711,6 +711,1113 @@
       }
     ]
   },
+  "sims-symptoms": {
+    "title": "Sims' Symptoms in the Mind (Oyebode, 7th ed.)",
+    "file": "Sims' Symptoms in the Mind 7e (2023).pdf",
+    "subject": "Descriptive Psychopathology",
+    "pages": 338,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Ch 1: Fundamental Concepts of Descriptive Psychopathology",
+        "slug": "ch01-fundamental-concepts-of-descriptive-psychopathol",
+        "start": 3,
+        "end": 18,
+        "sections": [
+          {
+            "level": 2,
+            "title": "1.1 What Is Psychopathology?",
+            "page": 3
+          },
+          {
+            "level": 2,
+            "title": "1.2 Phenomenology and Psychopathology",
+            "page": 6
+          },
+          {
+            "level": 2,
+            "title": "1.3 Concepts",
+            "page": 8
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 8
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 8
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 8
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Ch 2: Eliciting the Symptoms of Mental Illness",
+        "slug": "ch02-eliciting-the-symptoms-of-mental-illness",
+        "start": 19,
+        "end": 28,
+        "sections": [
+          {
+            "level": 2,
+            "title": "2.1 Introduction: What Eliciting Symptoms Involves",
+            "page": 19
+          },
+          {
+            "level": 2,
+            "title": "2.2 Diagnosis and Labelling",
+            "page": 21
+          },
+          {
+            "level": 2,
+            "title": "2.3 The Psychiatric History",
+            "page": 22
+          },
+          {
+            "level": 2,
+            "title": "2.4 Premorbid, Previous or Usual Personality",
+            "page": 23
+          },
+          {
+            "level": 2,
+            "title": "2.5 Differentiation of Personality Disorder",
+            "page": 24
+          },
+          {
+            "level": 2,
+            "title": "2.6 The Mental State Examination",
+            "page": 25
+          },
+          {
+            "level": 2,
+            "title": "2.7 Systematic Enquiry",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 26
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Ch 3: Consciousness and Disturbed Consciousness",
+        "slug": "ch03-consciousness-and-disturbed-consciousness",
+        "start": 31,
+        "end": 42,
+        "sections": [
+          {
+            "level": 2,
+            "title": "3.1 What Consciousness Is (the Chapter's Opening Discussion)",
+            "page": 32
+          },
+          {
+            "level": 2,
+            "title": "3.2 Disorders of Consciousness",
+            "page": 33
+          },
+          {
+            "level": 2,
+            "title": "3.3 Dimensional Changes in Levels of Consciousness",
+            "page": 33
+          },
+          {
+            "level": 2,
+            "title": "3.4 Qualitative Changes of Consciousness",
+            "page": 37
+          },
+          {
+            "level": 2,
+            "title": "3.5 Other Terms",
+            "page": 39
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 39
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 39
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 39
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Ch 4: Attention, Concentration, Orientation and Sleep",
+        "slug": "ch04-attention-concentration-orientation-and-sleep",
+        "start": 43,
+        "end": 56,
+        "sections": [
+          {
+            "level": 2,
+            "title": "4.1 Attention, Awareness and Concentration",
+            "page": 44
+          },
+          {
+            "level": 2,
+            "title": "4.2 Orientation",
+            "page": 49
+          },
+          {
+            "level": 2,
+            "title": "4.3 Sleep Disorders",
+            "page": 50
+          },
+          {
+            "level": 2,
+            "title": "4.4 Dreams",
+            "page": 53
+          },
+          {
+            "level": 2,
+            "title": "4.5 Hypnosis",
+            "page": 54
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 54
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 54
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 54
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "title": "Ch 5: Disturbance of Memory",
+        "slug": "ch05-disturbance-of-memory",
+        "start": 57,
+        "end": 70,
+        "sections": [
+          {
+            "level": 2,
+            "title": "5.1 Mechanisms of Memory",
+            "page": 58
+          },
+          {
+            "level": 2,
+            "title": "5.2 Organic Impairment of Memory",
+            "page": 59
+          },
+          {
+            "level": 2,
+            "title": "5.3 Disturbances of Memory",
+            "page": 60
+          },
+          {
+            "level": 2,
+            "title": "5.4 Affective Disorder of Memory",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 66
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Ch 6: Disorder of Time",
+        "slug": "ch06-disorder-of-time",
+        "start": 73,
+        "end": 84,
+        "sections": [
+          {
+            "level": 2,
+            "title": "6.1 Introduction: Time, the Self and a Classification",
+            "page": 73
+          },
+          {
+            "level": 2,
+            "title": "6.2 Disorder of Objective Time",
+            "page": 75
+          },
+          {
+            "level": 2,
+            "title": "6.3 Disorder of Subjective (Personal) Time",
+            "page": 76
+          },
+          {
+            "level": 2,
+            "title": "6.4 Biological Rhythms and Their Relation to Psychiatry",
+            "page": 79
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 79
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 79
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 79
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "title": "Ch 7: Pathology of Perception",
+        "slug": "ch07-pathology-of-perception",
+        "start": 85,
+        "end": 110,
+        "sections": [
+          {
+            "level": 2,
+            "title": "7.1 Sensation and Perception",
+            "page": 86
+          },
+          {
+            "level": 2,
+            "title": "7.2 Abnormal Perception",
+            "page": 89
+          },
+          {
+            "level": 2,
+            "title": "7.3 Hallucination",
+            "page": 94
+          },
+          {
+            "level": 2,
+            "title": "7.4 Pseudohallucinations",
+            "page": 103
+          },
+          {
+            "level": 2,
+            "title": "7.5 Other Abnormalities of Perception",
+            "page": 104
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 104
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 104
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 104
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "title": "Ch 8: Delusions and Other Erroneous Ideas",
+        "slug": "ch08-delusions-and-other-erroneous-ideas",
+        "start": 111,
+        "end": 136,
+        "sections": [
+          {
+            "level": 2,
+            "title": "8.1 Ideas, Beliefs and Delusions",
+            "page": 112
+          },
+          {
+            "level": 2,
+            "title": "8.2 Primary and Secondary Delusions",
+            "page": 114
+          },
+          {
+            "level": 2,
+            "title": "8.3 Types of Primary Delusion",
+            "page": 115
+          },
+          {
+            "level": 2,
+            "title": "8.4 The Origins of Delusion",
+            "page": 119
+          },
+          {
+            "level": 2,
+            "title": "8.5 Content of Delusions",
+            "page": 122
+          },
+          {
+            "level": 2,
+            "title": "8.6 The Reality of Delusions",
+            "page": 130
+          },
+          {
+            "level": 2,
+            "title": "8.7 Erroneous Ideation",
+            "page": 131
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 131
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 131
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 131
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "title": "Ch 9: Disorder of the Thinking Process",
+        "slug": "ch09-disorder-of-the-thinking-process",
+        "start": 137,
+        "end": 156,
+        "sections": [
+          {
+            "level": 2,
+            "title": "9.1 Types of Thinking",
+            "page": 137
+          },
+          {
+            "level": 2,
+            "title": "9.2 The Processes of Disordered Thinking",
+            "page": 140
+          },
+          {
+            "level": 2,
+            "title": "9.3 Disturbance of Judgement",
+            "page": 146
+          },
+          {
+            "level": 2,
+            "title": "9.4 Disorder of Control of Thinking",
+            "page": 149
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 149
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 149
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 149
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "title": "Ch 10: Disorder of Speech and Language",
+        "slug": "ch10-disorder-of-speech-and-language",
+        "start": 157,
+        "end": 168,
+        "sections": [
+          {
+            "level": 2,
+            "title": "10.1 Thinking, Language and Speech",
+            "page": 157
+          },
+          {
+            "level": 2,
+            "title": "10.2 Speech Disturbances",
+            "page": 159
+          },
+          {
+            "level": 2,
+            "title": "10.3 Organic Disorders of Language",
+            "page": 160
+          },
+          {
+            "level": 2,
+            "title": "10.4 Schizophrenic Language Disorder",
+            "page": 162
+          },
+          {
+            "level": 2,
+            "title": "10.5 Clinical Description and Thought Disorder",
+            "page": 162
+          },
+          {
+            "level": 2,
+            "title": "10.6 Psychogenic Abnormalities",
+            "page": 166
+          },
+          {
+            "level": 2,
+            "title": "10.7 Statistical Model of Language",
+            "page": 166
+          },
+          {
+            "level": 2,
+            "title": "10.8 Linguistic Approaches to Schizophrenia",
+            "page": 167
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 167
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 167
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 167
+          }
+        ]
+      },
+      {
+        "num": 11,
+        "title": "Ch 11: Insight",
+        "slug": "ch11-insight",
+        "start": 169,
+        "end": 178,
+        "sections": [
+          {
+            "level": 2,
+            "title": "11.1 Self-Awareness and the Wider Meaning of Insight",
+            "page": 170
+          },
+          {
+            "level": 2,
+            "title": "11.2 Insight in Clinical Practice",
+            "page": 170
+          },
+          {
+            "level": 2,
+            "title": "11.3 Overview of the Concept",
+            "page": 171
+          },
+          {
+            "level": 2,
+            "title": "11.4 Insight and Cognitive Impairment",
+            "page": 174
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 174
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 174
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 174
+          }
+        ]
+      },
+      {
+        "num": 12,
+        "title": "Ch 12: The Disordered Self",
+        "slug": "ch12-the-disordered-self",
+        "start": 181,
+        "end": 196,
+        "sections": [
+          {
+            "level": 2,
+            "title": "12.1 Ego and Self",
+            "page": 182
+          },
+          {
+            "level": 2,
+            "title": "12.2 Embodiment and the Self",
+            "page": 182
+          },
+          {
+            "level": 2,
+            "title": "12.3 Self-Concept and Body Image",
+            "page": 183
+          },
+          {
+            "level": 2,
+            "title": "12.4 Self-Image and Nonverbal Communication",
+            "page": 184
+          },
+          {
+            "level": 2,
+            "title": "12.5 Awareness of the Body",
+            "page": 185
+          },
+          {
+            "level": 2,
+            "title": "12.6 Disorders of Self",
+            "page": 186
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 186
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 186
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 186
+          }
+        ]
+      },
+      {
+        "num": 13,
+        "title": "Ch 13: Depersonalization",
+        "slug": "ch13-depersonalization",
+        "start": 197,
+        "end": 206,
+        "sections": [
+          {
+            "level": 2,
+            "title": "13.1 Definitions and Descriptions",
+            "page": 198
+          },
+          {
+            "level": 2,
+            "title": "13.2 Organic and Psychological Theories",
+            "page": 202
+          },
+          {
+            "level": 2,
+            "title": "13.3 Depersonalization: Further Considerations",
+            "page": 203
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 203
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 203
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 203
+          }
+        ]
+      },
+      {
+        "num": 14,
+        "title": "Ch 14: Disorder of the Awareness of the Body",
+        "slug": "ch14-disorder-of-the-awareness-of-the-body",
+        "start": 207,
+        "end": 230,
+        "sections": [
+          {
+            "level": 2,
+            "title": "14.1 The Body in Psychopathology",
+            "page": 208
+          },
+          {
+            "level": 2,
+            "title": "14.2 Classification",
+            "page": 209
+          },
+          {
+            "level": 2,
+            "title": "14.3 Disorders of Bodily Function: Conversion and Dissociation",
+            "page": 214
+          },
+          {
+            "level": 2,
+            "title": "14.4 Disorders of the Physical Characteristics and Emotional Value of the Body (Dislike of the Body)",
+            "page": 216
+          },
+          {
+            "level": 2,
+            "title": "14.5 Disorders of the Physical Characteristics of the Body",
+            "page": 217
+          },
+          {
+            "level": 2,
+            "title": "14.6 Disorders of the Sensory Awareness of the Body (Organic Changes in Body Image)",
+            "page": 223
+          },
+          {
+            "level": 2,
+            "title": "14.7 Culture-Bound Disorders of Body Image",
+            "page": 226
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 226
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 226
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 226
+          }
+        ]
+      },
+      {
+        "num": 15,
+        "title": "Ch 15: The Psychopathology of Pain",
+        "slug": "ch15-the-psychopathology-of-pain",
+        "start": 231,
+        "end": 240,
+        "sections": [
+          {
+            "level": 2,
+            "title": "15.1 Pain as a State of Mind",
+            "page": 231
+          },
+          {
+            "level": 2,
+            "title": "15.2 Organic or Psychogenic Pain?",
+            "page": 232
+          },
+          {
+            "level": 2,
+            "title": "15.3 Pain and Heightened Sensation",
+            "page": 233
+          },
+          {
+            "level": 2,
+            "title": "15.4 Diminished Pain Sensation and Pain Craving",
+            "page": 234
+          },
+          {
+            "level": 2,
+            "title": "15.5 Pain Without Organic Cause",
+            "page": 234
+          },
+          {
+            "level": 2,
+            "title": "15.6 Pain and Suffering",
+            "page": 238
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 238
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 238
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 238
+          }
+        ]
+      },
+      {
+        "num": 16,
+        "title": "Ch 16: Affect and Emotional Disorders",
+        "slug": "ch16-affect-and-emotional-disorders",
+        "start": 243,
+        "end": 264,
+        "sections": [
+          {
+            "level": 2,
+            "title": "16.1 Affect, Feeling, Mood and Emotion: Getting the Terms Straight",
+            "page": 243
+          },
+          {
+            "level": 2,
+            "title": "16.2 Theories of Emotion",
+            "page": 244
+          },
+          {
+            "level": 2,
+            "title": "16.3 Basic Emotions",
+            "page": 245
+          },
+          {
+            "level": 2,
+            "title": "16.4 Communication of Mood",
+            "page": 245
+          },
+          {
+            "level": 2,
+            "title": "16.5 Classification of Pathology of Emotions",
+            "page": 246
+          },
+          {
+            "level": 2,
+            "title": "16.6 Pathologic Changes in Basic Emotions",
+            "page": 246
+          },
+          {
+            "level": 2,
+            "title": "16.7 Abnormality of Experience and Physiologic Activity",
+            "page": 253
+          },
+          {
+            "level": 2,
+            "title": "16.8 Abnormalities of Evaluation",
+            "page": 254
+          },
+          {
+            "level": 2,
+            "title": "16.9 Abnormality of Mood in Bipolar Disorder",
+            "page": 255
+          },
+          {
+            "level": 2,
+            "title": "16.10 Depression of Mood",
+            "page": 255
+          },
+          {
+            "level": 2,
+            "title": "16.11 Mania",
+            "page": 261
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 261
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 261
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 261
+          }
+        ]
+      },
+      {
+        "num": 17,
+        "title": "Ch 17: Anxiety, Panic, Irritability, Phobia and Obsession",
+        "slug": "ch17-anxiety-panic-irritability-phobia-and-obsession",
+        "start": 265,
+        "end": 278,
+        "sections": [
+          {
+            "level": 2,
+            "title": "17.1 Stress, the Alarm Reaction and the Line Between Normal and Abnormal",
+            "page": 266
+          },
+          {
+            "level": 2,
+            "title": "17.2 Anxiety",
+            "page": 266
+          },
+          {
+            "level": 2,
+            "title": "17.3 Irritability",
+            "page": 271
+          },
+          {
+            "level": 2,
+            "title": "17.4 Obsessions and Compulsions",
+            "page": 272
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 272
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 272
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 272
+          }
+        ]
+      },
+      {
+        "num": 18,
+        "title": "Ch 18: Disorders of Volition and Execution",
+        "slug": "ch18-disorders-of-volition-and-execution",
+        "start": 279,
+        "end": 300,
+        "sections": [
+          {
+            "level": 2,
+            "title": "18.1 Urge, Drive and Will and Their Disturbance",
+            "page": 280
+          },
+          {
+            "level": 2,
+            "title": "18.2 Abnormalities of Need, Instinct, Motivation and Will",
+            "page": 282
+          },
+          {
+            "level": 2,
+            "title": "18.3 Impulsive and Aggressive Acts",
+            "page": 285
+          },
+          {
+            "level": 2,
+            "title": "18.4 Disturbance of Movement and Gesture",
+            "page": 287
+          },
+          {
+            "level": 2,
+            "title": "18.5 Disorder of Movement in Schizophrenia",
+            "page": 290
+          },
+          {
+            "level": 2,
+            "title": "18.6 Motor Disorder in Brain Disease",
+            "page": 293
+          },
+          {
+            "level": 2,
+            "title": "18.7 Disturbance of Behaviour",
+            "page": 295
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 295
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 295
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 295
+          }
+        ]
+      },
+      {
+        "num": 19,
+        "title": "Ch 19: Disorder of Aesthetic Perception and Praxis",
+        "slug": "ch19-disorder-of-aesthetic-perception-and-praxis",
+        "start": 301,
+        "end": 312,
+        "sections": [
+          {
+            "level": 2,
+            "title": "19.1 Introduction: What Aesthetics Is and Why Beauty Has a Scientific Basis",
+            "page": 302
+          },
+          {
+            "level": 2,
+            "title": "19.2 Abnormal Aesthetic Perceptions: Form Perception",
+            "page": 304
+          },
+          {
+            "level": 2,
+            "title": "19.3 Aesthetic Adaptations",
+            "page": 306
+          },
+          {
+            "level": 2,
+            "title": "19.4 Abnormal Aesthetic Praxis",
+            "page": 308
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 308
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 308
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 308
+          }
+        ]
+      },
+      {
+        "num": 20,
+        "title": "Ch 20: The Expression of Disordered Personality",
+        "slug": "ch20-the-expression-of-disordered-personality",
+        "start": 315,
+        "end": 326,
+        "sections": [
+          {
+            "level": 2,
+            "title": "20.1 Personality, Personality Disorder and Their Classification",
+            "page": 315
+          },
+          {
+            "level": 2,
+            "title": "20.2 Paranoid Personality Disorder",
+            "page": 319
+          },
+          {
+            "level": 2,
+            "title": "20.3 Schizoid Personality Disorder",
+            "page": 319
+          },
+          {
+            "level": 2,
+            "title": "20.4 Dissocial Personality Disorder",
+            "page": 320
+          },
+          {
+            "level": 2,
+            "title": "20.5 Emotionally Unstable Personality Disorder",
+            "page": 321
+          },
+          {
+            "level": 2,
+            "title": "20.6 Histrionic Personality Disorder",
+            "page": 322
+          },
+          {
+            "level": 2,
+            "title": "20.7 Anankastic Personality Disorder",
+            "page": 322
+          },
+          {
+            "level": 2,
+            "title": "20.8 Anxious (Avoidant) Personality Disorder",
+            "page": 323
+          },
+          {
+            "level": 2,
+            "title": "20.9 Dependent Personality Disorder",
+            "page": 324
+          },
+          {
+            "level": 2,
+            "title": "20.10 Persistent Mood Disorders",
+            "page": 324
+          },
+          {
+            "level": 2,
+            "title": "20.11 Other Personality Disorders",
+            "page": 325
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 325
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 325
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 325
+          }
+        ]
+      },
+      {
+        "num": 21,
+        "title": "Ch 21: Psychopathology and Diagnosis",
+        "slug": "ch21-psychopathology-and-diagnosis",
+        "start": 329,
+        "end": 338,
+        "sections": [
+          {
+            "level": 2,
+            "title": "21.1 Introduction: Why Diagnosis Matters",
+            "page": 329
+          },
+          {
+            "level": 2,
+            "title": "21.2 Concepts of Health and Psychopathology",
+            "page": 330
+          },
+          {
+            "level": 2,
+            "title": "21.3 Use of Symptoms to Form Diagnostic Categories",
+            "page": 332
+          },
+          {
+            "level": 2,
+            "title": "21.4 Postscript",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 334
+          }
+        ]
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",
