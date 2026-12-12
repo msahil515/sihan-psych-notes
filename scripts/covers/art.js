@@ -7,6 +7,7 @@
 (function () {
   "use strict";
   var W = 800, H = 1200, X0 = 92, X1 = 736; // text column: right of the spine hinge to the right margin
+  var LABEL = "TEXTBOOKS"; // the imprint's name; the Notes app's covers (sihan-met-flashcards notes-app/covers) set "NOTES"
 
   function rng(seed) {
     return function () {
@@ -102,7 +103,7 @@
   // the imprint: the Textbooks app's mark (a few points of light) and its name
   function imprint(ctx, x, y, color, align) {
     setFont(ctx, 700, 17, "'Avenir Next'"); ctx.letterSpacing = "4px";
-    var label = "TEXTBOOKS", w = ctx.measureText(label).width + 34, x0 = align === "right" ? x - w : x;
+    var label = LABEL, w = ctx.measureText(label).width + 34, x0 = align === "right" ? x - w : x;
     var R = rng(7), pts = [[0, 0], [9, -6], [16, 1], [7, 8], [14, 11], [3, 13], [20, -5], [22, 9]];
     ctx.fillStyle = color;
     pts.forEach(function (p, i) { ctx.globalAlpha = 0.55 + R() * 0.45; ctx.beginPath(); ctx.arc(x0 + p[0] + 2, y - 8 + p[1] * 0.75, i % 3 ? 2 : 2.8, 0, 7); ctx.fill(); });
@@ -533,6 +534,11 @@
 
   window.Covers = {
     keys: Object.keys(B),
+    // for the Notes app's covers, drawn with the same kit: its own books, its own imprint
+    add: function (key, fn) { B[key] = fn; },
+    label: function (s) { LABEL = s; },
+    lib: { W: W, H: H, X0: X0, X1: X1, rng: rng, seedOf: seedOf, hex: hex, mix: mix, setFont: setFont, wrap: wrap, fit: fit, text: text,
+      caps: caps, roundel: roundel, imprint: imprint, rule: rule, catmull: catmull, head: head, poly: poly, fillBg: fillBg, glowDot: glowDot, B: B },
     draw: function (canvas, key) {
       canvas.width = W; canvas.height = H;
       var ctx = canvas.getContext("2d"), R = rng(seedOf(key));
