@@ -8,10 +8,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <script>
 // the M.Clin.Psy app's look (html.dash), live since Sihan said yes (12 Dec 2026). It keeps its own Light / dark
-// setting and starts dark, to match the app. The design upgrade on top of it (html.up) is a preview at ?look=dash
-// until he says yes to it.
-var _d=true;document.documentElement.classList.add('dash');
-if(/[?&]look=dash(&|$)/.test(location.search))document.documentElement.classList.add('up');
+// setting and starts dark, to match the app. The redo on top of it (html.up: menus, shelf, reading page, drawn
+// covers) is live too since his yes for Textbooks (12 Dec 2026, 11:08 EST).
+var _d=true;document.documentElement.classList.add('dash','up');
+// opened from the M.Clin.Psy app (its book links end in #book=, or the app was the page before): the top bar gets
+// a back button to it for the rest of the visit
+try{if(/^#book=/.test(location.hash)||/\/sihan-met-flashcards\/course\//.test(document.referrer))sessionStorage.setItem('pn-fromapp','1');
+if(sessionStorage.getItem('pn-fromapp'))document.documentElement.classList.add('fromapp');}catch(e){}
 try{var _t=localStorage.getItem(_d?'pn-theme-dash':'pn-theme')||(_d?'dark':'light');document.documentElement.setAttribute('data-theme',_t);}catch(e){document.documentElement.setAttribute('data-theme',_d?'dark':'light');}</script>
 <style>
 *{box-sizing:border-box}
@@ -1047,8 +1050,26 @@ html.up .reader blockquote .bq-h,html.up .nb .callout .co-h,html.up .tbk .tb-bh,
 html.up .reader blockquote,html.up .nb .callout{margin:1.5em 0;padding:17px 19px;line-height:1.6}
 html.up .reader th{text-transform:none;letter-spacing:0;font-size:13.5px}
 html.up .reader table{font-size:15px;line-height:1.5}
+
+/* ---- the jump in from the M.Clin.Psy app (Sihan, 12 Dec 2026: "the opening to the textbooks transition is still
+   shitty ... the interface is entirely different when I open the textbooks"): the app's top bar and tabs stay put while
+   the page changes under them (a cross-page view transition; the app opts in too), a back button to the app, and a
+   quiet boot screen with the book's cover while the library loads ---- */
+@view-transition{navigation:auto}
+html.up #topbar{view-transition-name:mtop}
+html.up .mctab{view-transition-name:mctab}
+.toapp{display:none}
+html.up.fromapp .toapp{display:flex;flex:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0 -8px 0 -10px;border-radius:999px;color:#f5f5f7}
+html.up .toapp svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html.up .toapp:active{background:rgba(255,255,255,.1)}
+html.up .boot{min-height:calc(100vh - 220px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;color:#8e8e93;font:500 15px/1.3 var(--sans)}
+html.up .boot-cv img{display:block;width:150px;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;box-shadow:0 18px 44px rgba(0,0,0,.65)}
+html.up .boot-t{animation:pnPulse 1s ease-in-out infinite alternate}
+@keyframes pnPulse{from{opacity:.3}to{opacity:1}}
+html.up .bk-go{border:0;cursor:pointer;margin-top:16px}
 </style></head><body>
 <div id="topbar">
+  <a id="toApp" class="toapp" href="/sihan-met-flashcards/course/#/books" aria-label="Back to the M.Clin.Psy app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
   <button id="menu" aria-label="Menu">☰</button>
   <b class="tbt">Textbooks</b>
   <div class="topsearch">
@@ -1087,15 +1108,17 @@ html.up .reader table{font-size:15px;line-height:1.5}
     <div class="pills" id="pills"></div>
     <div id="nav"></div>
   </aside>
-  <main id="main"><div id="progress"><i></i></div><div class="wrap" id="view"></div></main>
+  <main id="main"><div id="progress"><i></i></div><div class="wrap" id="view"><div class="boot" id="boot"><span class="boot-cv"></span><span class="boot-t">Opening Textbooks</span></div></div></main>
+<script>(function(){var m=location.hash.match(/^#book=([\w-]+)/),b=document.getElementById('boot');if(!m||!b)return;
+b.firstChild.innerHTML='<img src="covers/'+m[1]+'.webp" alt="" onerror="this.remove()">';b.lastChild.textContent='Opening the book';})();</script>
 </div>
 <button id="reopen" aria-label="Open sidebar" title="Open sidebar">☰</button>
 <!-- the M.Clin.Psy app's four tabs (shown only in its look): Home goes back to the app, Books is here -->
 <nav class="mctab" aria-label="M.Clin.Psy">
-  <a href="/sihan-met-flashcards/course/#/" target="_blank" rel="noopener" style="--c:#ff7b47"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg>Home</a>
-  <a href="/sihan-met-flashcards/course/#/notes" target="_blank" rel="noopener" style="--c:#ffd60a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7.5l4 4V19a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M14 3.5V8h4.5M8.5 12.5h7M8.5 16h7"/></svg>Notes</a>
+  <a href="/sihan-met-flashcards/course/#/" style="--c:#ff7b47"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h4.5v-5.5h3V20H18V9.5"/></svg>Home</a>
+  <a href="/sihan-met-flashcards/course/#/notes" style="--c:#ffd60a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7.5l4 4V19a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M14 3.5V8h4.5M8.5 12.5h7M8.5 16h7"/></svg>Notes</a>
   <a href="#" id="mcBooks" aria-current="page" style="--c:#5ac8fa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A2 2 0 0 1 7 3.5h12v14H7a2 2 0 0 0-2 2z"/><path d="M5 19.5a2 2 0 0 0 2 2h12v-4"/></svg>Books</a>
-  <a href="/sihan-met-flashcards/course/#/tools" target="_blank" rel="noopener" style="--c:#b98cff"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8 7h8v3H8zM8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>Tools</a>
+  <a href="/sihan-met-flashcards/course/#/tools" style="--c:#b98cff"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8 7h8v3H8zM8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>Tools</a>
 </nav>
 <div id="overlay"></div>
 <div id="toast"></div>
@@ -1422,6 +1445,10 @@ function renderShelfDash(arch){
 }
 function renderBookDash(){
   const b=DATA.books.find(x=>x.key===activeBook),docs=DATA.docs.filter(d=>d.book===activeBook),p=progMap(),s=bookStats(activeBook,p),last=readLast();
+  // the big button: back to the exact place if this is the book he was last reading, else the first unfinished chapter
+  const lastHere=!!last&&last.book===activeBook&&docs.some(d=>String(d.num)===String(last.num));
+  const goDoc=docs.find(d=>chFrac(d,p)<DONE)||docs[0];
+  const goLab=lastHere?'Continue reading':s.n&&s.done===s.n?'Read it again':s.started?`Next: chapter ${docs.indexOf(goDoc)+1}`:'Start reading';
   let cells='',part=null;
   docs.forEach((d,i)=>{
     if(d.part&&d.part!==part){part=d.part;cells+=`<div class="ipart">${part}</div>`;}
@@ -1434,7 +1461,9 @@ function renderBookDash(){
   view.innerHTML=`<div class="bkindex"><div class="bkhero">${coverHTML(b,s)}<div class="bkh-tx"><span class="cont-k">${docs.length} chapters</span>`
     +`<h2>${escHTML(b.subject)}</h2><div class="sub">${escHTML(b.title)}</div>`
     +`<span class="pbar${s.n&&s.done===s.n?' done':''}"><b style="width:${s.pct}%"></b></span>`
-    +`<span class="bk-st">${s.done} of ${s.n} chapters finished, ${s.pct}% of the book</span></div></div><div class="ilist">${cells}</div></div>`;
+    +`<span class="bk-st">${s.done} of ${s.n} chapters finished, ${s.pct}% of the book</span>`
+    +`<button class="cont-go bk-go" id="bkGo" type="button">${goLab}</button></div></div><div class="ilist">${cells}</div></div>`;
+  view.querySelector('#bkGo').onclick=()=>{if(lastHere&&resumeLast())return;openDoc(goDoc);};
   view.querySelectorAll('.icell').forEach(c=>c.onclick=()=>{
     if(c.classList.contains('here')&&resumeLast())return;   // back to the exact place, not the top of the chapter
     const d=docs.find(x=>String(x.num)===c.dataset.num);if(d)openDoc(d);
@@ -2064,6 +2093,9 @@ buildPills();renderNav();
 function openFromHash(){
   const m=location.hash.match(/^#book=([\w-]+)/);if(!m)return false;
   history.replaceState(null,'',location.pathname+location.search);
+  // the redo lands on the book's own page, in the same bars as the M.Clin.Psy app (Sihan, 12 Dec 2026: "the interface
+  // is entirely different when I open the textbooks"); its Continue button is one tap back to the page
+  if(UP&&DATA.books.some(b=>b.key===m[1])){activeBook=m[1];NAV_ALL=false;buildPills();renderNav();renderHome();return true;}
   let last=null;try{last=JSON.parse(localStorage.getItem(LAST_KEY)||'null');}catch(e){}
   if(last&&last.book===m[1]&&resumeLast())return true;
   const d=DATA.docs.find(x=>x.book===m[1]);if(!d)return false;
@@ -2072,6 +2104,12 @@ function openFromHash(){
 window.addEventListener('hashchange',openFromHash);
 // the upgrade opens on Home, whose Continue reading card is one tap back to the page
 if(!openFromHash()&&(UP||!resumeLast()))renderHome();
+// the books fade in over the boot screen instead of popping in
+if(UP&&view.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)view.animate([{opacity:0},{opacity:1}],{duration:240,easing:'ease-out'});
+// back to the app: the page he came from, so it opens where he was (else the app's Books tab)
+document.getElementById('toApp').onclick=e=>{
+  if(/\/sihan-met-flashcards\/course\//.test(document.referrer)&&history.length>1){e.preventDefault();history.back();}
+};
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 
 // ---- toast ----
