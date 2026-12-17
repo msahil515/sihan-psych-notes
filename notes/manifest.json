@@ -2736,6 +2736,1203 @@
             "page": 427
           }
         ]
+      },
+      {
+        "num": 13,
+        "title": "Ch 13: Disorders of Bodily Distress or Bodily Experience",
+        "slug": "ch13-disorders-of-bodily-distress-or-bodily-experienc",
+        "start": 429,
+        "end": 440,
+        "sections": [
+          {
+            "level": 2,
+            "title": "13.1 About This Grouping",
+            "page": 429
+          },
+          {
+            "level": 2,
+            "title": "13.2 6C20 Bodily distress disorder",
+            "page": 429
+          },
+          {
+            "level": 2,
+            "title": "13.3 6C21 Body integrity dysphoria",
+            "page": 435
+          },
+          {
+            "level": 2,
+            "title": "13.4 6C2Y Other specified and 6C2Z unspecified disorder of bodily distress or bodily experience",
+            "page": 439
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 439
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 439
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 439
+          }
+        ]
+      },
+      {
+        "num": 14,
+        "title": "Ch 14: Disorders Due to Substance Use I: Substance Classes, Harmful Use and Dependence",
+        "slug": "ch14-disorders-due-to-substance-use-i-substance-class",
+        "start": 441,
+        "end": 468,
+        "sections": [
+          {
+            "level": 2,
+            "title": "14.1 About This Grouping",
+            "page": 441
+          },
+          {
+            "level": 2,
+            "title": "14.2 Substance Classes: How the Codes Are Built",
+            "page": 442
+          },
+          {
+            "level": 2,
+            "title": "14.3 6C40 Disorders due to use of alcohol",
+            "page": 442
+          },
+          {
+            "level": 2,
+            "title": "14.4 6C41 Disorders due to use of cannabis",
+            "page": 443
+          },
+          {
+            "level": 2,
+            "title": "14.5 6C42 Disorders due to use of synthetic cannabinoids",
+            "page": 443
+          },
+          {
+            "level": 2,
+            "title": "14.6 6C43 Disorders due to use of opioids",
+            "page": 444
+          },
+          {
+            "level": 2,
+            "title": "14.7 6C44 Disorders due to use of sedatives, hypnotics or anxiolytics",
+            "page": 444
+          },
+          {
+            "level": 2,
+            "title": "14.8 6C45 Disorders due to use of cocaine",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "14.9 6C46 Disorders due to use of stimulants, including amfetamines, methamfetamine and methcathinone",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "14.10 6C47 Disorders due to use of synthetic cathinones",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "14.11 6C48 Disorders due to use of caffeine",
+            "page": 446
+          },
+          {
+            "level": 2,
+            "title": "14.12 6C49 Disorders due to use of hallucinogens",
+            "page": 446
+          },
+          {
+            "level": 2,
+            "title": "14.13 6C4A Disorders due to use of nicotine",
+            "page": 446
+          },
+          {
+            "level": 2,
+            "title": "14.14 6C4B Disorders due to use of volatile inhalants",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "14.15 6C4C Disorders due to use of MDMA or related drugs, including MDA",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "14.16 6C4D Disorders due to use of dissociative drugs, including ketamine and phencyclidine (PCP)",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "14.17 6C4E Disorders due to use of other specified psychoactive substances, including medications",
+            "page": 448
+          },
+          {
+            "level": 2,
+            "title": "14.18 6C4F Disorders due to use of multiple specified psychoactive substances, including medications",
+            "page": 448
+          },
+          {
+            "level": 2,
+            "title": "14.19 6C4G Disorders due to use of unknown or unspecified psychoactive substances",
+            "page": 448
+          },
+          {
+            "level": 2,
+            "title": "14.20 6C4H Disorders due to use of non-psychoactive substances; 6C4Z Disorders due to substance use, unspecified",
+            "page": 448
+          },
+          {
+            "level": 2,
+            "title": "14.21 Diagnostic Categories That Apply to the Substance Classes",
+            "page": 449
+          },
+          {
+            "level": 2,
+            "title": "14.22 Episode of Harmful Psychoactive Substance Use",
+            "page": 455
+          },
+          {
+            "level": 2,
+            "title": "14.23 Harmful Pattern of Psychoactive Substance Use",
+            "page": 458
+          },
+          {
+            "level": 2,
+            "title": "14.24 Substance Dependence",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 463
+          }
+        ]
+      },
+      {
+        "num": 15,
+        "title": "Ch 15: Disorders Due to Substance Use II: Intoxication, Withdrawal and Substance-Induced Disorders",
+        "slug": "ch15-disorders-due-to-substance-use-ii-intoxication-w",
+        "start": 469,
+        "end": 504,
+        "sections": [
+          {
+            "level": 2,
+            "title": "15.1 About This Part",
+            "page": 469
+          },
+          {
+            "level": 2,
+            "title": "15.2 Substance Intoxication",
+            "page": 469
+          },
+          {
+            "level": 2,
+            "title": "15.3 Substance Withdrawal",
+            "page": 479
+          },
+          {
+            "level": 2,
+            "title": "15.4 Substance-Induced Mental Disorders: Overview",
+            "page": 488
+          },
+          {
+            "level": 2,
+            "title": "15.5 Substance-Induced Delirium",
+            "page": 489
+          },
+          {
+            "level": 2,
+            "title": "15.6 Substance-Induced Psychotic Disorders",
+            "page": 489
+          },
+          {
+            "level": 2,
+            "title": "15.7 Substance-Induced Mood Disorders",
+            "page": 491
+          },
+          {
+            "level": 2,
+            "title": "15.8 Substance-Induced Anxiety Disorders",
+            "page": 493
+          },
+          {
+            "level": 2,
+            "title": "15.9 Substance-Induced Obsessive-Compulsive and Related Disorders",
+            "page": 494
+          },
+          {
+            "level": 2,
+            "title": "15.10 Substance-Induced Impulse Control Disorders",
+            "page": 495
+          },
+          {
+            "level": 2,
+            "title": "15.11 Features Shared by All Substance-Induced Mental Disorders",
+            "page": 496
+          },
+          {
+            "level": 2,
+            "title": "15.12 Substance-Induced Mental Disorders Listed in Other Groupings",
+            "page": 498
+          },
+          {
+            "level": 2,
+            "title": "15.13 Other Specified and Unspecified Disorders Due to Psychoactive Substance Use",
+            "page": 498
+          },
+          {
+            "level": 2,
+            "title": "15.14 6C4H Disorders Due to Use of Non-Psychoactive Substances",
+            "page": 500
+          },
+          {
+            "level": 2,
+            "title": "15.15 6C4H.0 Episode of Harmful Use of Non-Psychoactive Substances",
+            "page": 500
+          },
+          {
+            "level": 2,
+            "title": "15.16 6C4H.1 Harmful Pattern of Use of Non-Psychoactive Substances",
+            "page": 502
+          },
+          {
+            "level": 2,
+            "title": "15.17 6C4Z Disorders Due to Substance Use, Unspecified",
+            "page": 504
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 504
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 504
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 504
+          }
+        ]
+      },
+      {
+        "num": 16,
+        "title": "Ch 16: Hazardous Substance Use and Disorders Due to Addictive Behaviours",
+        "slug": "ch16-hazardous-substance-use-and-disorders-due-to-add",
+        "start": 505,
+        "end": 517,
+        "sections": [
+          {
+            "level": 2,
+            "title": "16.1 Hazardous Substance Use: QE10, QE11 and QE12",
+            "page": 505
+          },
+          {
+            "level": 2,
+            "title": "16.2 About This Grouping: Disorders Due to Addictive Behaviours",
+            "page": 506
+          },
+          {
+            "level": 2,
+            "title": "16.3 6C50 Gambling disorder",
+            "page": 507
+          },
+          {
+            "level": 2,
+            "title": "16.4 6C51 Gaming disorder",
+            "page": 511
+          },
+          {
+            "level": 2,
+            "title": "16.5 6C5Y Other specified and 6C5Z unspecified disorder due to addictive behaviours",
+            "page": 515
+          },
+          {
+            "level": 2,
+            "title": "16.6 QE21 Hazardous gambling or betting and QE22 Hazardous gaming",
+            "page": 516
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 516
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 516
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 516
+          }
+        ]
+      },
+      {
+        "num": 17,
+        "title": "Ch 17: Impulse Control Disorders and Disruptive Behaviour and Dissocial Disorders",
+        "slug": "ch17-impulse-control-disorders-and-disruptive-behavio",
+        "start": 519,
+        "end": 551,
+        "sections": [
+          {
+            "level": 2,
+            "title": "17.1 About This Grouping: Impulse Control Disorders",
+            "page": 519
+          },
+          {
+            "level": 2,
+            "title": "17.2 6C70 Pyromania",
+            "page": 520
+          },
+          {
+            "level": 2,
+            "title": "17.3 6C71 Kleptomania",
+            "page": 523
+          },
+          {
+            "level": 2,
+            "title": "17.4 6C72 Compulsive sexual behaviour disorder",
+            "page": 526
+          },
+          {
+            "level": 2,
+            "title": "17.5 6C73 Intermittent explosive disorder",
+            "page": 530
+          },
+          {
+            "level": 2,
+            "title": "17.6 6C7Y Other specified impulse control disorder; 6C7Z Impulse control disorder, unspecified",
+            "page": 535
+          },
+          {
+            "level": 2,
+            "title": "17.7 About This Grouping: Disruptive Behaviour and Dissocial Disorders",
+            "page": 537
+          },
+          {
+            "level": 2,
+            "title": "17.8 6C90 Oppositional defiant disorder",
+            "page": 538
+          },
+          {
+            "level": 2,
+            "title": "17.9 6C91 Conduct-dissocial disorder",
+            "page": 544
+          },
+          {
+            "level": 2,
+            "title": "17.10 6C9x.y0, 6C9x.y1, 6C9x.yZ Specifier for oppositional defiant disorder and conduct-dissocial disorder: limited or typical prosocial emotions",
+            "page": 548
+          },
+          {
+            "level": 2,
+            "title": "17.11 6C9Y Other specified disruptive behaviour or dissocial disorder, and 6C9Z Disruptive behaviour or dissocial disorder, unspecified",
+            "page": 550
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 550
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 550
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 550
+          }
+        ]
+      },
+      {
+        "num": 18,
+        "title": "Ch 18: Personality Disorders and Related Traits",
+        "slug": "ch18-personality-disorders-and-related-traits",
+        "start": 553,
+        "end": 570,
+        "sections": [
+          {
+            "level": 2,
+            "title": "18.1 About This Grouping",
+            "page": 553
+          },
+          {
+            "level": 2,
+            "title": "18.2 General Diagnostic Requirements for Personality Disorder",
+            "page": 554
+          },
+          {
+            "level": 2,
+            "title": "18.3 6D10.0 Mild Personality Disorder",
+            "page": 556
+          },
+          {
+            "level": 2,
+            "title": "18.4 6D10.1 Moderate Personality Disorder",
+            "page": 557
+          },
+          {
+            "level": 2,
+            "title": "18.5 6D10.2 Severe Personality Disorder",
+            "page": 558
+          },
+          {
+            "level": 2,
+            "title": "18.6 6D10.Z Personality Disorder, Severity Unspecified",
+            "page": 558
+          },
+          {
+            "level": 2,
+            "title": "18.7 QE50.7 Personality Difficulty",
+            "page": 559
+          },
+          {
+            "level": 2,
+            "title": "18.8 6D11 Specifiers for Prominent Trait Domains",
+            "page": 559
+          },
+          {
+            "level": 2,
+            "title": "18.9 6D11.0 Negative Affectivity",
+            "page": 559
+          },
+          {
+            "level": 2,
+            "title": "18.10 6D11.1 Detachment",
+            "page": 561
+          },
+          {
+            "level": 2,
+            "title": "18.11 6D11.2 Dissociality",
+            "page": 561
+          },
+          {
+            "level": 2,
+            "title": "18.12 6D11.3 Disinhibition",
+            "page": 562
+          },
+          {
+            "level": 2,
+            "title": "18.13 6D11.4 Anankastia",
+            "page": 563
+          },
+          {
+            "level": 2,
+            "title": "18.14 6D11.5 Borderline Pattern",
+            "page": 563
+          },
+          {
+            "level": 2,
+            "title": "18.15 Further Clinical Description of Personality Disorder",
+            "page": 564
+          },
+          {
+            "level": 2,
+            "title": "18.16 Boundaries with Other Disorders and Conditions (Differential Diagnosis)",
+            "page": 568
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 568
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 568
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 568
+          }
+        ]
+      },
+      {
+        "num": 19,
+        "title": "Ch 19: Paraphilic Disorders and Factitious Disorders",
+        "slug": "ch19-paraphilic-disorders-and-factitious-disorders",
+        "start": 571,
+        "end": 598,
+        "sections": [
+          {
+            "level": 2,
+            "title": "19.1 About This Grouping: Paraphilic Disorders",
+            "page": 571
+          },
+          {
+            "level": 2,
+            "title": "19.2 6D30 Exhibitionistic disorder",
+            "page": 572
+          },
+          {
+            "level": 2,
+            "title": "19.3 6D31 Voyeuristic disorder",
+            "page": 575
+          },
+          {
+            "level": 2,
+            "title": "19.4 6D32 Paedophilic disorder",
+            "page": 577
+          },
+          {
+            "level": 2,
+            "title": "19.5 6D33 Coercive sexual sadism disorder",
+            "page": 580
+          },
+          {
+            "level": 2,
+            "title": "19.6 6D34 Frotteuristic disorder",
+            "page": 583
+          },
+          {
+            "level": 2,
+            "title": "19.7 6D35 Other paraphilic disorder involving non-consenting individuals",
+            "page": 585
+          },
+          {
+            "level": 2,
+            "title": "19.8 6D36 Paraphilic disorder involving solitary behaviour or consenting individuals",
+            "page": 588
+          },
+          {
+            "level": 2,
+            "title": "19.9 6D3Z Paraphilic disorder, unspecified",
+            "page": 591
+          },
+          {
+            "level": 2,
+            "title": "19.10 About This Grouping: Factitious Disorders",
+            "page": 593
+          },
+          {
+            "level": 2,
+            "title": "19.11 6D50 Factitious disorder imposed on self",
+            "page": 593
+          },
+          {
+            "level": 2,
+            "title": "19.12 6D51 Factitious disorder imposed on another",
+            "page": 596
+          },
+          {
+            "level": 2,
+            "title": "19.13 6D5Z Factitious disorder, unspecified",
+            "page": 597
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 597
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 597
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 597
+          }
+        ]
+      },
+      {
+        "num": 20,
+        "title": "Ch 20: Neurocognitive Disorders",
+        "slug": "ch20-neurocognitive-disorders",
+        "start": 599,
+        "end": 638,
+        "sections": [
+          {
+            "level": 2,
+            "title": "20.1 About This Grouping",
+            "page": 599
+          },
+          {
+            "level": 2,
+            "title": "20.2 6D70 Delirium",
+            "page": 602
+          },
+          {
+            "level": 2,
+            "title": "20.3 6D70.0 to 6D70.Z Delirium by Cause",
+            "page": 605
+          },
+          {
+            "level": 2,
+            "title": "20.4 6D71 Mild neurocognitive disorder",
+            "page": 608
+          },
+          {
+            "level": 2,
+            "title": "20.5 6D72 Amnestic disorder",
+            "page": 612
+          },
+          {
+            "level": 2,
+            "title": "20.6 6D72.0 to 6D72.Z Amnestic Disorder by Cause",
+            "page": 615
+          },
+          {
+            "level": 2,
+            "title": "20.7 Dementia: Overview and General Diagnostic Requirements",
+            "page": 617
+          },
+          {
+            "level": 2,
+            "title": "20.8 6D80 Dementia due to Alzheimer disease",
+            "page": 621
+          },
+          {
+            "level": 2,
+            "title": "20.9 6D81 Dementia due to cerebrovascular disease",
+            "page": 623
+          },
+          {
+            "level": 2,
+            "title": "20.10 6D82 Dementia due to Lewy body disease",
+            "page": 624
+          },
+          {
+            "level": 2,
+            "title": "20.11 6D83 Frontotemporal dementia",
+            "page": 625
+          },
+          {
+            "level": 2,
+            "title": "20.12 6D84 Dementia due to psychoactive substances, including medications",
+            "page": 626
+          },
+          {
+            "level": 2,
+            "title": "20.13 6D85 Dementia due to diseases classified elsewhere",
+            "page": 626
+          },
+          {
+            "level": 2,
+            "title": "20.14 6D8Y Dementia, other specified cause; 6D8Z Dementia, unknown or unspecified cause",
+            "page": 633
+          },
+          {
+            "level": 2,
+            "title": "20.15 Specifier for Dementia Severity: XS5W Mild, XS0T Moderate, XS25 Severe",
+            "page": 618
+          },
+          {
+            "level": 2,
+            "title": "20.16 Specifiers for Behavioural or Psychological Disturbances in Dementia: 6D86.0 to 6D86.Z",
+            "page": 618
+          },
+          {
+            "level": 2,
+            "title": "20.17 6E0Y Other specified neurocognitive disorder; 6E0Z Neurocognitive disorder, unspecified",
+            "page": 637
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 637
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 637
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 637
+          }
+        ]
+      },
+      {
+        "num": 21,
+        "title": "Ch 21: Disorders Associated with Pregnancy, Childbirth or the Puerperium, and Psychological Factors Affecting Other Conditions",
+        "slug": "ch21-disorders-associated-with-pregnancy-childbirth-o",
+        "start": 639,
+        "end": 650,
+        "sections": [
+          {
+            "level": 2,
+            "title": "21.1 About This Grouping: Mental and Behavioural Disorders Associated with Pregnancy, Childbirth or the Puerperium",
+            "page": 639
+          },
+          {
+            "level": 2,
+            "title": "21.2 6E20 Mental and Behavioural Disorders Associated with Pregnancy, Childbirth or the Puerperium, without Psychotic Symptoms",
+            "page": 640
+          },
+          {
+            "level": 2,
+            "title": "21.3 6E21 Mental and Behavioural Disorders Associated with Pregnancy, Childbirth or the Puerperium, with Psychotic Symptoms",
+            "page": 642
+          },
+          {
+            "level": 2,
+            "title": "21.4 6E2Z Mental and Behavioural Disorders Associated with Pregnancy, Childbirth or the Puerperium, Unspecified",
+            "page": 643
+          },
+          {
+            "level": 2,
+            "title": "21.5 About This Grouping: Psychological or Behavioural Factors Affecting Disorders and Diseases Classified Elsewhere",
+            "page": 645
+          },
+          {
+            "level": 2,
+            "title": "21.6 6E40 Psychological or Behavioural Factors Affecting Disorders and Diseases Classified Elsewhere",
+            "page": 645
+          },
+          {
+            "level": 2,
+            "title": "21.7 6E40.0 to 6E40.Z Categories Describing Specific Types of Factors",
+            "page": 646
+          },
+          {
+            "level": 2,
+            "title": "21.8 6E40 (All Types): Additional Clinical Features, Developmental Presentations and Culture-Related Features",
+            "page": 647
+          },
+          {
+            "level": 2,
+            "title": "21.9 6E40 (All Types): Boundaries with Other Disorders and Conditions",
+            "page": 648
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 648
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 648
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 648
+          }
+        ]
+      },
+      {
+        "num": 22,
+        "title": "Ch 22: Secondary Mental or Behavioural Syndromes",
+        "slug": "ch22-secondary-mental-or-behavioural-syndromes",
+        "start": 651,
+        "end": 676,
+        "sections": [
+          {
+            "level": 2,
+            "title": "22.1 About This Grouping",
+            "page": 651
+          },
+          {
+            "level": 2,
+            "title": "22.2 6E60 Secondary Neurodevelopmental Syndrome",
+            "page": 652
+          },
+          {
+            "level": 2,
+            "title": "22.3 6E60.0 Secondary Speech or Language Syndrome",
+            "page": 652
+          },
+          {
+            "level": 2,
+            "title": "22.4 6E60.Y Other Specified Secondary Neurodevelopmental Syndrome and 6E60.Z Unspecified",
+            "page": 654
+          },
+          {
+            "level": 2,
+            "title": "22.5 6E61 Secondary Psychotic Syndrome",
+            "page": 656
+          },
+          {
+            "level": 2,
+            "title": "22.6 6E62 Secondary Mood Syndrome",
+            "page": 659
+          },
+          {
+            "level": 2,
+            "title": "22.7 6E63 Secondary Anxiety Syndrome",
+            "page": 663
+          },
+          {
+            "level": 2,
+            "title": "22.8 6E64 Secondary Obsessive-Compulsive or Related Syndrome",
+            "page": 665
+          },
+          {
+            "level": 2,
+            "title": "22.9 6E65 Secondary Dissociative Syndrome",
+            "page": 667
+          },
+          {
+            "level": 2,
+            "title": "22.10 6E66 Secondary Impulse Control Syndrome",
+            "page": 668
+          },
+          {
+            "level": 2,
+            "title": "22.11 6E67 Secondary Neurocognitive Syndrome",
+            "page": 670
+          },
+          {
+            "level": 2,
+            "title": "22.12 6E68 Secondary Personality Change",
+            "page": 672
+          },
+          {
+            "level": 2,
+            "title": "22.13 6E69 Secondary Catatonia Syndrome",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "22.14 6E6Y Other Specified Secondary Mental or Behavioural Syndrome and 6E6Z Unspecified",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 674
+          }
+        ]
+      },
+      {
+        "num": 23,
+        "title": "Ch 23: Mental or Behavioural Symptoms, Signs or Clinical Findings",
+        "slug": "ch23-mental-or-behavioural-symptoms-signs-or-clinical",
+        "start": 677,
+        "end": 706,
+        "sections": [
+          {
+            "level": 2,
+            "title": "23.1 About This Grouping",
+            "page": 677
+          },
+          {
+            "level": 2,
+            "title": "23.2 MB20 Symptoms, signs or clinical findings involving consciousness",
+            "page": 678
+          },
+          {
+            "level": 2,
+            "title": "23.3 MB21 Symptoms, signs or clinical findings involving cognition",
+            "page": 679
+          },
+          {
+            "level": 2,
+            "title": "23.4 MB22 Symptoms or signs involving motivation or energy",
+            "page": 682
+          },
+          {
+            "level": 2,
+            "title": "23.5 MB23 Symptoms or signs involving appearance or behaviour",
+            "page": 684
+          },
+          {
+            "level": 2,
+            "title": "23.6 MB24 Symptoms or signs involving mood or affect",
+            "page": 688
+          },
+          {
+            "level": 2,
+            "title": "23.7 MB25 Symptoms or signs involving form of thought",
+            "page": 691
+          },
+          {
+            "level": 2,
+            "title": "23.8 MB26 Symptoms or signs involving content of thought",
+            "page": 693
+          },
+          {
+            "level": 2,
+            "title": "23.9 MB27 Symptoms or signs involving perceptual disturbance",
+            "page": 697
+          },
+          {
+            "level": 2,
+            "title": "23.10 MB28 Symptoms or signs related to personality features",
+            "page": 699
+          },
+          {
+            "level": 2,
+            "title": "23.11 MB29 Symptoms or signs involving eating and related behaviour",
+            "page": 702
+          },
+          {
+            "level": 2,
+            "title": "23.12 MB2A Symptoms or signs involving elimination",
+            "page": 703
+          },
+          {
+            "level": 2,
+            "title": "23.13 MB2Y Other specified mental or behavioural symptoms, signs or clinical findings",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 704
+          }
+        ]
+      },
+      {
+        "num": 24,
+        "title": "Ch 24: Relationship Problems and Maltreatment",
+        "slug": "ch24-relationship-problems-and-maltreatment",
+        "start": 707,
+        "end": 732,
+        "sections": [
+          {
+            "level": 2,
+            "title": "24.1 About This Grouping",
+            "page": 707
+          },
+          {
+            "level": 2,
+            "title": "24.2 Maltreatment as a Cause of Injury or Death",
+            "page": 708
+          },
+          {
+            "level": 2,
+            "title": "24.3 Relationship Problems and Maltreatment as Factors Influencing Health Status or Contact with Health Services",
+            "page": 709
+          },
+          {
+            "level": 2,
+            "title": "24.4 Relationship Distress and Current or Past Maltreatment by Spouse or Partner",
+            "page": 711
+          },
+          {
+            "level": 2,
+            "title": "24.5 QE51.0 Relationship distress with spouse or partner",
+            "page": 712
+          },
+          {
+            "level": 2,
+            "title": "24.6 PJ20 / QE51.10 Physical maltreatment, spouse or partner, or history of spouse or partner violence, physical",
+            "page": 714
+          },
+          {
+            "level": 2,
+            "title": "24.7 PJ21 / QE51.12 Sexual maltreatment, spouse or partner, or history of spouse or partner violence, sexual",
+            "page": 716
+          },
+          {
+            "level": 2,
+            "title": "24.8 PJ22 / QE51.11 Psychological maltreatment, spouse or partner, or history of spouse or partner violence, psychological",
+            "page": 717
+          },
+          {
+            "level": 2,
+            "title": "24.9 PF1B / QE51.13 Assault by neglect or history of spouse or partner violence, neglect",
+            "page": 719
+          },
+          {
+            "level": 2,
+            "title": "24.10 Problems in Relationship between Child and Current or Former Caregiver and Current or Past Child Maltreatment",
+            "page": 720
+          },
+          {
+            "level": 2,
+            "title": "24.11 QE52.0 Caregiver-child relationship problem",
+            "page": 721
+          },
+          {
+            "level": 2,
+            "title": "24.12 PJ20 / QE82.0 Physical maltreatment of child or personal history of physical abuse as a child",
+            "page": 723
+          },
+          {
+            "level": 2,
+            "title": "24.13 PJ21 / QE82.1 Sexual maltreatment of child or personal history of sexual abuse as child",
+            "page": 725
+          },
+          {
+            "level": 2,
+            "title": "24.14 PJ22 / QE82.2 Psychological maltreatment of child or personal history of psychological abuse as child",
+            "page": 727
+          },
+          {
+            "level": 2,
+            "title": "24.15 PF1B / QE82.3 Assault by neglect or personal history of neglect as a child",
+            "page": 729
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 729
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 729
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 729
+          }
+        ]
+      },
+      {
+        "num": 25,
+        "title": "Ch 25: Factors Influencing Health Status or Contact with Health Services",
+        "slug": "ch25-factors-influencing-health-status-or-contact-wit",
+        "start": 733,
+        "end": 752,
+        "sections": [
+          {
+            "level": 2,
+            "title": "25.1 About This Section",
+            "page": 733
+          },
+          {
+            "level": 2,
+            "title": "25.2 Problems Associated with Relationships",
+            "page": 734
+          },
+          {
+            "level": 2,
+            "title": "25.3 Problems Associated with Absence, Loss or Death of Others",
+            "page": 735
+          },
+          {
+            "level": 2,
+            "title": "25.4 Problems Related to Primary Support Group, Including Family Circumstances",
+            "page": 736
+          },
+          {
+            "level": 2,
+            "title": "25.5 Problems Associated with Upbringing",
+            "page": 737
+          },
+          {
+            "level": 2,
+            "title": "25.6 Problems Associated with Harmful or Traumatic Events",
+            "page": 738
+          },
+          {
+            "level": 2,
+            "title": "25.7 Problems Associated with Social or Cultural Environment",
+            "page": 739
+          },
+          {
+            "level": 2,
+            "title": "25.8 Problems Associated with Employment or Unemployment",
+            "page": 740
+          },
+          {
+            "level": 2,
+            "title": "25.9 Problems Associated with Education",
+            "page": 741
+          },
+          {
+            "level": 2,
+            "title": "25.10 Other Reasons for Contact with Mental Health Services",
+            "page": 741
+          },
+          {
+            "level": 2,
+            "title": "25.11 Problems Associated with Health Behaviours",
+            "page": 742
+          },
+          {
+            "level": 2,
+            "title": "25.12 Contact with Health Services for Counselling",
+            "page": 745
+          },
+          {
+            "level": 2,
+            "title": "25.13 Contact with Health Services for Reasons Associated with Reproduction",
+            "page": 747
+          },
+          {
+            "level": 2,
+            "title": "25.14 Problems Associated with Social Insurance or Welfare",
+            "page": 747
+          },
+          {
+            "level": 2,
+            "title": "25.15 Problems Associated with the Justice System",
+            "page": 748
+          },
+          {
+            "level": 2,
+            "title": "25.16 Problems Associated with Finances",
+            "page": 748
+          },
+          {
+            "level": 2,
+            "title": "25.17 Problems Associated with Inadequate Drinking-Water or Nutrition",
+            "page": 749
+          },
+          {
+            "level": 2,
+            "title": "25.18 Problems Associated with the Environment",
+            "page": 749
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 749
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 749
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 749
+          }
+        ]
       }
     ]
   },
