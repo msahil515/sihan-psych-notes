@@ -413,6 +413,36 @@
     imprint(ctx, X0, 1150, "rgba(255,255,255,.5)");
   };
 
+  // ICD-11 CDDR: the classification as a tree, one chapter branching into its groupings and codes
+  B["icd11-cddr"] = function (ctx, R) {
+    var teal = "#5eead4", mint = "#ccfbf1", gold = "#fbbf24";
+    fillBg(ctx, "#0f4c4a", "#03191a", 400, 640);
+    var root = [400, 430], mids = [], leaves = [], codes = ["6A", "6B", "6C", "6D", "6E"];
+    for (var i = 0; i < 5; i++) mids.push([120 + i * 140, 610]);
+    for (var j = 0; j < 15; j++) leaves.push([82 + j * 45.5, 800 + (j % 2) * 46]);
+    ctx.strokeStyle = hex(teal, 0.55); ctx.lineWidth = 3;
+    mids.forEach(function (m) { ctx.beginPath(); ctx.moveTo(root[0], root[1]); ctx.bezierCurveTo(root[0], 530, m[0], 520, m[0], m[1]); ctx.stroke(); });
+    leaves.forEach(function (l, k) {
+      var m = mids[Math.min(4, Math.floor(k / 3))];
+      ctx.strokeStyle = hex(teal, 0.25 + R() * 0.3); ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(m[0], m[1]); ctx.bezierCurveTo(m[0], 700, l[0], 700, l[0], l[1]); ctx.stroke();
+    });
+    leaves.forEach(function (l) { var lit = R() < 0.35; if (lit) glowDot(ctx, l[0], l[1], 40, gold, 0.35);
+      ctx.fillStyle = lit ? gold : hex(mint, 0.45 + R() * 0.3); ctx.beginPath(); ctx.arc(l[0], l[1], lit ? 11 : 8, 0, 7); ctx.fill(); });
+    glowDot(ctx, root[0], root[1], 110, teal, 0.35);
+    ctx.fillStyle = mint; ctx.beginPath(); ctx.arc(root[0], root[1], 26, 0, 7); ctx.fill();
+    mids.forEach(function (m, k) {
+      ctx.fillStyle = "#082b2a"; ctx.strokeStyle = teal; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.roundRect(m[0] - 50, m[1] - 30, 100, 60, 14); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = mint; ctx.textAlign = "center"; setFont(ctx, 700, 32, "'Avenir Next'"); ctx.letterSpacing = "0px"; ctx.fillText(codes[k], m[0], m[1] + 11);
+    });
+    text(ctx, "ICD-11", { x: X0, y: 196, w: X1 - X0, weight: 800, max: 132, family: "'Avenir Next'", color: "#fff", lines: 1, track: -0.02 });
+    text(ctx, "Clinical Descriptions and Diagnostic Requirements", { x: X0, y: 262, w: X1 - X0, weight: 500, max: 34, family: "'Avenir Next'", color: mint, lines: 2, lh: 1.12 });
+    caps(ctx, "Mental, behavioural and neurodevelopmental disorders", { x: X0, y: 1020, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: hex(mint, 0.85), lines: 2 });
+    caps(ctx, "World Health Organization  ·  2024", { x: X0, y: 1112, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: teal, lines: 1 });
+    imprint(ctx, X0, 1160, hex(mint, 0.55));
+  };
+
   // Statistics: a histogram under its curve
   B["statistics-research"] = function (ctx, R) {
     var slate = "#1e2b47", cream = "#f2ead9", orange = "#ff8a4c";

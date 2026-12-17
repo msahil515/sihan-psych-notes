@@ -1818,6 +1818,927 @@
       }
     ]
   },
+  "icd11-cddr": {
+    "title": "ICD-11 CDDR: Clinical Descriptions and Diagnostic Requirements (WHO, 2024)",
+    "file": "WHO CDDR ICD-11 MBND (2024).pdf",
+    "subject": "ICD-11 Diagnosis",
+    "pages": 810,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Ch 1: Introduction and How to Use the CDDR",
+        "slug": "ch01-introduction-and-how-to-use-the-cddr",
+        "start": 1,
+        "end": 34,
+        "sections": [
+          {
+            "level": 2,
+            "title": "1.1 Introduction: ICD-11 and Where the CDDR Fit",
+            "page": 1
+          },
+          {
+            "level": 2,
+            "title": "1.2 A Brief History of the CDDR",
+            "page": 2
+          },
+          {
+            "level": 2,
+            "title": "1.3 Intended Users of the CDDR",
+            "page": 2
+          },
+          {
+            "level": 2,
+            "title": "1.4 Development of the MMS and the CDDR",
+            "page": 3
+          },
+          {
+            "level": 2,
+            "title": "1.5 Key Approaches to Classifying Mental, Behavioural and Neurodevelopmental Disorders",
+            "page": 9
+          },
+          {
+            "level": 2,
+            "title": "1.6 Using the CDDR in Research",
+            "page": 12
+          },
+          {
+            "level": 2,
+            "title": "1.7 Conclusion",
+            "page": 15
+          },
+          {
+            "level": 2,
+            "title": "1.8 Using the CDDR in Clinical Settings: Components of the CDDR",
+            "page": 21
+          },
+          {
+            "level": 2,
+            "title": "1.9 Making an ICD-11 Diagnosis Using the CDDR",
+            "page": 23
+          },
+          {
+            "level": 2,
+            "title": "1.10 Other Specified and Unspecified Categories",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "1.11 Other ICD-11 Chapters Relevant to Diagnostic Formulation",
+            "page": 27
+          },
+          {
+            "level": 2,
+            "title": "1.12 ICD-11 Diagnostic Coding",
+            "page": 30
+          },
+          {
+            "level": 2,
+            "title": "1.13 Secondary Parenting",
+            "page": 33
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 33
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 33
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 33
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Ch 2: Neurodevelopmental Disorders I: Intellectual Development, Speech and Language",
+        "slug": "ch02-neurodevelopmental-disorders-i-intellectual-deve",
+        "start": 89,
+        "end": 123,
+        "sections": [
+          {
+            "level": 2,
+            "title": "2.1 About This Grouping",
+            "page": 89
+          },
+          {
+            "level": 2,
+            "title": "2.2 6A00 Disorders of Intellectual Development",
+            "page": 92
+          },
+          {
+            "level": 2,
+            "title": "2.3 Tables 6.1 to 6.4: Behavioural Indicators for Disorders of Intellectual Development",
+            "page": 101
+          },
+          {
+            "level": 2,
+            "title": "2.4 6A01 Developmental Speech and Language Disorders",
+            "page": 112
+          },
+          {
+            "level": 2,
+            "title": "2.5 6A01.0 Developmental Speech Sound Disorder",
+            "page": 112
+          },
+          {
+            "level": 2,
+            "title": "2.6 6A01.1 Developmental Speech Fluency Disorder",
+            "page": 115
+          },
+          {
+            "level": 2,
+            "title": "2.7 6A01.2 Developmental Language Disorder",
+            "page": 118
+          },
+          {
+            "level": 2,
+            "title": "2.8 6A01.Y Other Specified and 6A01.Z Unspecified Developmental Speech or Language Disorder",
+            "page": 123
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 123
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 123
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 123
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Ch 3: Neurodevelopmental Disorders II: Autism, Learning, Motor, ADHD, Stereotypies and Tics",
+        "slug": "ch03-neurodevelopmental-disorders-ii-autism-learning",
+        "start": 124,
+        "end": 159,
+        "sections": [
+          {
+            "level": 2,
+            "title": "3.1 Where This Chapter Sits",
+            "page": 124
+          },
+          {
+            "level": 2,
+            "title": "3.2 6A02 Autism spectrum disorder",
+            "page": 124
+          },
+          {
+            "level": 2,
+            "title": "3.3 6A03 Developmental learning disorder",
+            "page": 134
+          },
+          {
+            "level": 2,
+            "title": "3.4 6A04 Developmental motor coordination disorder",
+            "page": 139
+          },
+          {
+            "level": 2,
+            "title": "3.5 6A05 Attention deficit hyperactivity disorder",
+            "page": 142
+          },
+          {
+            "level": 2,
+            "title": "3.6 6A06 Stereotyped movement disorder",
+            "page": 149
+          },
+          {
+            "level": 2,
+            "title": "3.7 6A0Y Other specified neurodevelopmental disorder and 6A0Z Neurodevelopmental disorder, unspecified",
+            "page": 153
+          },
+          {
+            "level": 2,
+            "title": "3.8 8A05.0 Primary tics and tic disorders (secondary-parented categories)",
+            "page": 153
+          },
+          {
+            "level": 2,
+            "title": "3.9 8A05.00 Tourette syndrome",
+            "page": 154
+          },
+          {
+            "level": 2,
+            "title": "3.10 8A05.01 Chronic motor tic disorder",
+            "page": 157
+          },
+          {
+            "level": 2,
+            "title": "3.11 8A05.02 Chronic phonic tic disorder",
+            "page": 157
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 157
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 157
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 157
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Ch 4: Schizophrenia and Other Primary Psychotic Disorders",
+        "slug": "ch04-schizophrenia-and-other-primary-psychotic-disord",
+        "start": 161,
+        "end": 200,
+        "sections": [
+          {
+            "level": 2,
+            "title": "4.1 About This Grouping",
+            "page": 161
+          },
+          {
+            "level": 2,
+            "title": "4.2 6A20 Schizophrenia",
+            "page": 162
+          },
+          {
+            "level": 2,
+            "title": "4.3 6A21 Schizoaffective Disorder",
+            "page": 170
+          },
+          {
+            "level": 2,
+            "title": "4.4 6A22 Schizotypal Disorder",
+            "page": 177
+          },
+          {
+            "level": 2,
+            "title": "4.5 6A23 Acute and Transient Psychotic Disorder",
+            "page": 180
+          },
+          {
+            "level": 2,
+            "title": "4.6 6A24 Delusional Disorder",
+            "page": 185
+          },
+          {
+            "level": 2,
+            "title": "4.7 6A2Y Other Specified Primary Psychotic Disorder and 6A2Z Schizophrenia or Other Primary Psychotic Disorder, Unspecified",
+            "page": 189
+          },
+          {
+            "level": 2,
+            "title": "4.8 Specifier Scales for Symptomatic Manifestations of Primary Psychotic Disorders",
+            "page": 191
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 191
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 191
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 191
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "title": "Ch 5: Catatonia",
+        "slug": "ch05-catatonia",
+        "start": 201,
+        "end": 209,
+        "sections": [
+          {
+            "level": 2,
+            "title": "5.1 About This Grouping",
+            "page": 201
+          },
+          {
+            "level": 2,
+            "title": "5.2 General Diagnostic Requirements for Catatonia",
+            "page": 202
+          },
+          {
+            "level": 2,
+            "title": "5.3 6A40 Catatonia Associated with Another Mental Disorder",
+            "page": 203
+          },
+          {
+            "level": 2,
+            "title": "5.4 6A41 Catatonia Induced by Substances or Medications",
+            "page": 204
+          },
+          {
+            "level": 2,
+            "title": "5.5 6E69 Secondary Catatonia Syndrome",
+            "page": 205
+          },
+          {
+            "level": 2,
+            "title": "5.6 6A4Z Catatonia, Unspecified",
+            "page": 207
+          },
+          {
+            "level": 2,
+            "title": "5.7 Developmental Presentations and Culture-Related Features (All Types)",
+            "page": 207
+          },
+          {
+            "level": 2,
+            "title": "5.8 Boundaries with Other Disorders and Conditions (All Types)",
+            "page": 208
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 208
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 208
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 208
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Ch 6: Mood Disorders I: Mood Episodes and Bipolar Disorders",
+        "slug": "ch06-mood-disorders-i-mood-episodes-and-bipolar-disor",
+        "start": 211,
+        "end": 243,
+        "sections": [
+          {
+            "level": 2,
+            "title": "6.1 About This Grouping: Mood Disorders",
+            "page": 211
+          },
+          {
+            "level": 2,
+            "title": "6.2 Depressive Episode",
+            "page": 212
+          },
+          {
+            "level": 2,
+            "title": "6.3 Manic Episode",
+            "page": 217
+          },
+          {
+            "level": 2,
+            "title": "6.4 Mixed Episode",
+            "page": 220
+          },
+          {
+            "level": 2,
+            "title": "6.5 Hypomanic Episode",
+            "page": 222
+          },
+          {
+            "level": 2,
+            "title": "6.6 Bipolar and Related Disorders: About This Grouping",
+            "page": 225
+          },
+          {
+            "level": 2,
+            "title": "6.7 6A60 Bipolar Type I Disorder",
+            "page": 225
+          },
+          {
+            "level": 2,
+            "title": "6.8 6A61 Bipolar Type II Disorder",
+            "page": 230
+          },
+          {
+            "level": 2,
+            "title": "6.9 Symptomatic and Course Presentation Specifiers (Bipolar Type I and Type II)",
+            "page": 234
+          },
+          {
+            "level": 2,
+            "title": "6.10 Bipolar Type I and Type II Disorders: Shared Sections",
+            "page": 236
+          },
+          {
+            "level": 2,
+            "title": "6.11 6A62 Cyclothymic Disorder",
+            "page": 240
+          },
+          {
+            "level": 2,
+            "title": "6.12 6A6Y Other Specified Bipolar or Related Disorder and 6A6Z Bipolar or Related Disorder, Unspecified",
+            "page": 243
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 243
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 243
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 243
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "title": "Ch 7: Mood Disorders II: Depressive Disorders",
+        "slug": "ch07-mood-disorders-ii-depressive-disorders",
+        "start": 244,
+        "end": 263,
+        "sections": [
+          {
+            "level": 2,
+            "title": "7.1 Where This Chapter Sits",
+            "page": 244
+          },
+          {
+            "level": 2,
+            "title": "7.2 6A70 Single Episode Depressive Disorder",
+            "page": 244
+          },
+          {
+            "level": 2,
+            "title": "7.3 6A71 Recurrent Depressive Disorder",
+            "page": 246
+          },
+          {
+            "level": 2,
+            "title": "7.4 Symptomatic and Course Presentation Specifiers (6A80.0 to 6A80.4) and Perinatal Codes (6E20, 6E21)",
+            "page": 248
+          },
+          {
+            "level": 2,
+            "title": "7.5 6A70 and 6A71 Together: Clinical Features, Course, Culture, Sex and Gender",
+            "page": 250
+          },
+          {
+            "level": 2,
+            "title": "7.6 6A70 and 6A71 Together: Boundaries with Other Disorders and Conditions",
+            "page": 252
+          },
+          {
+            "level": 2,
+            "title": "7.7 6A72 Dysthymic Disorder",
+            "page": 255
+          },
+          {
+            "level": 2,
+            "title": "7.8 6A73 Mixed Depressive and Anxiety Disorder",
+            "page": 258
+          },
+          {
+            "level": 2,
+            "title": "7.9 6A7Y Other Specified Depressive Disorder and 6A7Z Depressive Disorder, Unspecified",
+            "page": 260
+          },
+          {
+            "level": 2,
+            "title": "7.10 GA34.41 Premenstrual Dysphoric Disorder",
+            "page": 261
+          },
+          {
+            "level": 2,
+            "title": "7.11 6A8Y Other Specified Mood Disorder and 6A8Z Mood Disorder, Unspecified",
+            "page": 263
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 263
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 263
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 263
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "title": "Ch 8: Anxiety and Fear-Related Disorders",
+        "slug": "ch08-anxiety-and-fear-related-disorders",
+        "start": 265,
+        "end": 297,
+        "sections": [
+          {
+            "level": 2,
+            "title": "8.1 About This Grouping",
+            "page": 265
+          },
+          {
+            "level": 2,
+            "title": "8.2 6B00 Generalized Anxiety Disorder",
+            "page": 266
+          },
+          {
+            "level": 2,
+            "title": "8.3 6B01 Panic Disorder",
+            "page": 271
+          },
+          {
+            "level": 2,
+            "title": "8.4 6B02 Agoraphobia",
+            "page": 275
+          },
+          {
+            "level": 2,
+            "title": "8.5 6B03 Specific Phobia",
+            "page": 280
+          },
+          {
+            "level": 2,
+            "title": "8.6 6B04 Social Anxiety Disorder",
+            "page": 284
+          },
+          {
+            "level": 2,
+            "title": "8.7 6B05 Separation Anxiety Disorder",
+            "page": 289
+          },
+          {
+            "level": 2,
+            "title": "8.8 6B06 Selective Mutism",
+            "page": 293
+          },
+          {
+            "level": 2,
+            "title": "8.9 6B0Y Other Specified and 6B0Z Unspecified Anxiety or Fear-Related Disorder",
+            "page": 296
+          },
+          {
+            "level": 2,
+            "title": "8.10 MB23.H With Panic Attacks (Specifier for Anxiety and Fear-Related Disorders)",
+            "page": 296
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 296
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 296
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 296
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "title": "Ch 9: Obsessive-Compulsive and Related Disorders",
+        "slug": "ch09-obsessive-compulsive-and-related-disorders",
+        "start": 299,
+        "end": 336,
+        "sections": [
+          {
+            "level": 2,
+            "title": "9.1 About This Grouping",
+            "page": 299
+          },
+          {
+            "level": 2,
+            "title": "9.2 6B20 Obsessive-Compulsive Disorder",
+            "page": 300
+          },
+          {
+            "level": 2,
+            "title": "9.3 6B21 Body Dysmorphic Disorder",
+            "page": 308
+          },
+          {
+            "level": 2,
+            "title": "9.4 6B22 Olfactory Reference Disorder",
+            "page": 314
+          },
+          {
+            "level": 2,
+            "title": "9.5 6B23 Hypochondriasis (Health Anxiety Disorder)",
+            "page": 317
+          },
+          {
+            "level": 2,
+            "title": "9.6 6B24 Hoarding Disorder",
+            "page": 322
+          },
+          {
+            "level": 2,
+            "title": "9.7 6B25 Body-Focused Repetitive Behaviour Disorders",
+            "page": 327
+          },
+          {
+            "level": 2,
+            "title": "9.8 6B25.0 Trichotillomania (Hair-Pulling Disorder)",
+            "page": 327
+          },
+          {
+            "level": 2,
+            "title": "9.9 6B25.1 Excoriation (Skin-Picking) Disorder",
+            "page": 330
+          },
+          {
+            "level": 2,
+            "title": "9.10 6B25.Y Other Specified Body-Focused Repetitive Behaviour Disorder and 6B25.Z Body-Focused Repetitive Behaviour Disorder, Unspecified",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "9.11 6B2Y Other Specified Obsessive-Compulsive or Related Disorder and 6B2Z Obsessive-Compulsive or Related Disorder, Unspecified",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "9.12 Secondary-Parented Category: 8A05.00 Tourette Syndrome",
+            "page": 335
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 335
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 335
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 335
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "title": "Ch 10: Disorders Specifically Associated with Stress",
+        "slug": "ch10-disorders-specifically-associated-with-stress",
+        "start": 337,
+        "end": 363,
+        "sections": [
+          {
+            "level": 2,
+            "title": "10.1 About This Grouping",
+            "page": 337
+          },
+          {
+            "level": 2,
+            "title": "10.2 6B40 Post-traumatic stress disorder",
+            "page": 339
+          },
+          {
+            "level": 2,
+            "title": "10.3 6B41 Complex post-traumatic stress disorder",
+            "page": 344
+          },
+          {
+            "level": 2,
+            "title": "10.4 6B42 Prolonged grief disorder",
+            "page": 348
+          },
+          {
+            "level": 2,
+            "title": "10.5 6B43 Adjustment disorder",
+            "page": 352
+          },
+          {
+            "level": 2,
+            "title": "10.6 6B44 Reactive attachment disorder",
+            "page": 355
+          },
+          {
+            "level": 2,
+            "title": "10.7 6B45 Disinhibited social engagement disorder",
+            "page": 358
+          },
+          {
+            "level": 2,
+            "title": "10.8 6B4Y Other specified and 6B4Z unspecified disorder specifically associated with stress",
+            "page": 361
+          },
+          {
+            "level": 2,
+            "title": "10.9 QE84 Acute stress reaction (secondary-parented category)",
+            "page": 361
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 361
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 361
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 361
+          }
+        ]
+      },
+      {
+        "num": 11,
+        "title": "Ch 11: Dissociative Disorders",
+        "slug": "ch11-dissociative-disorders",
+        "start": 365,
+        "end": 396,
+        "sections": [
+          {
+            "level": 2,
+            "title": "11.1 About This Grouping",
+            "page": 365
+          },
+          {
+            "level": 2,
+            "title": "11.2 6B60 Dissociative Neurological Symptom Disorder",
+            "page": 366
+          },
+          {
+            "level": 2,
+            "title": "11.3 6B61 Dissociative Amnesia",
+            "page": 373
+          },
+          {
+            "level": 2,
+            "title": "11.4 Trance Disorder and Possession Trance Disorder: Shared Introduction",
+            "page": 377
+          },
+          {
+            "level": 2,
+            "title": "11.5 6B62 Trance Disorder",
+            "page": 378
+          },
+          {
+            "level": 2,
+            "title": "11.6 6B63 Possession Trance Disorder",
+            "page": 378
+          },
+          {
+            "level": 2,
+            "title": "11.7 Trance Disorder and Possession Trance Disorder: Shared Features",
+            "page": 379
+          },
+          {
+            "level": 2,
+            "title": "11.8 6B64 Dissociative Identity Disorder",
+            "page": 382
+          },
+          {
+            "level": 2,
+            "title": "11.9 6B65 Partial Dissociative Identity Disorder",
+            "page": 387
+          },
+          {
+            "level": 2,
+            "title": "11.10 6B66 Depersonalization-Derealization Disorder",
+            "page": 391
+          },
+          {
+            "level": 2,
+            "title": "11.11 6B6Y Other Specified Dissociative Disorder and 6B6Z Dissociative Disorder, Unspecified",
+            "page": 395
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 395
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 395
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 395
+          }
+        ]
+      },
+      {
+        "num": 12,
+        "title": "Ch 12: Feeding, Eating and Elimination Disorders",
+        "slug": "ch12-feeding-eating-and-elimination-disorders",
+        "start": 397,
+        "end": 428,
+        "sections": [
+          {
+            "level": 2,
+            "title": "12.1 About This Grouping: Feeding and Eating Disorders",
+            "page": 397
+          },
+          {
+            "level": 2,
+            "title": "12.2 6B80 Anorexia nervosa",
+            "page": 398
+          },
+          {
+            "level": 2,
+            "title": "12.3 6B81 Bulimia nervosa",
+            "page": 404
+          },
+          {
+            "level": 2,
+            "title": "12.4 6B82 Binge-eating disorder",
+            "page": 407
+          },
+          {
+            "level": 2,
+            "title": "12.5 6B83 Avoidant-restrictive food intake disorder",
+            "page": 410
+          },
+          {
+            "level": 2,
+            "title": "12.6 6B84 Pica",
+            "page": 414
+          },
+          {
+            "level": 2,
+            "title": "12.7 6B85 Rumination-regurgitation disorder",
+            "page": 416
+          },
+          {
+            "level": 2,
+            "title": "12.8 6B8Y Other specified feeding and eating disorder; 6B8Z Feeding or eating disorder, unspecified",
+            "page": 418
+          },
+          {
+            "level": 2,
+            "title": "12.9 About This Grouping: Elimination Disorders",
+            "page": 421
+          },
+          {
+            "level": 2,
+            "title": "12.10 6C00 Enuresis",
+            "page": 421
+          },
+          {
+            "level": 2,
+            "title": "12.11 6C01 Encopresis",
+            "page": 424
+          },
+          {
+            "level": 2,
+            "title": "12.12 6C0Z Elimination disorder, unspecified",
+            "page": 427
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 427
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 427
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 427
+          }
+        ]
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",
