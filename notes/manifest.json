@@ -5853,6 +5853,446 @@
             "page": 583
           }
         ]
+      },
+      {
+        "num": 29,
+        "title": "Ch 29: Psychopharmacological Treatment and Nutritional Supplements",
+        "slug": "ch29-psychopharmacological-treatment-and-nutritional",
+        "start": 584,
+        "end": 688,
+        "sections": [
+          {
+            "level": 2,
+            "title": "29.1 Introduction",
+            "page": 584
+          },
+          {
+            "level": 2,
+            "title": "29.2 Basic Principles of Psychopharmacology",
+            "page": 584
+          },
+          {
+            "level": 2,
+            "title": "29.3 Clinical Guidelines",
+            "page": 588
+          },
+          {
+            "level": 2,
+            "title": "29.4 Anxiolytics and Hypnotics",
+            "page": 590
+          },
+          {
+            "level": 2,
+            "title": "29.5 Antipsychotic Drugs",
+            "page": 599
+          },
+          {
+            "level": 2,
+            "title": "29.6 Antidepressants",
+            "page": 623
+          },
+          {
+            "level": 2,
+            "title": "29.7 Antimanic Drugs",
+            "page": 647
+          },
+          {
+            "level": 2,
+            "title": "29.8 Stimulants",
+            "page": 664
+          },
+          {
+            "level": 2,
+            "title": "29.9 Cholinesterase Inhibitors",
+            "page": 670
+          },
+          {
+            "level": 2,
+            "title": "29.10 Other Drugs",
+            "page": 672
+          },
+          {
+            "level": 2,
+            "title": "29.11 Nutritional Supplements and Medical Foods",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 674
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 674
+          }
+        ]
+      },
+      {
+        "num": 30,
+        "title": "Ch 30: Brain Stimulation Therapies",
+        "slug": "ch30-brain-stimulation-therapies",
+        "start": 689,
+        "end": 694,
+        "sections": [
+          {
+            "level": 2,
+            "title": "30.1 Introduction",
+            "page": 689
+          },
+          {
+            "level": 2,
+            "title": "30.2 Electroconvulsive Therapy",
+            "page": 689
+          },
+          {
+            "level": 2,
+            "title": "30.3 Transcranial Magnetic Stimulation",
+            "page": 691
+          },
+          {
+            "level": 2,
+            "title": "30.4 Transcranial Direct Current Stimulation",
+            "page": 692
+          },
+          {
+            "level": 2,
+            "title": "30.5 Cranial Electrical Stimulation",
+            "page": 692
+          },
+          {
+            "level": 2,
+            "title": "30.6 Magnetic Seizure Therapy",
+            "page": 692
+          },
+          {
+            "level": 2,
+            "title": "30.7 Vagus Nerve Stimulation",
+            "page": 693
+          },
+          {
+            "level": 2,
+            "title": "30.8 Deep Brain Stimulation",
+            "page": 693
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 693
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 693
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 693
+          }
+        ]
+      },
+      {
+        "num": 31,
+        "title": "Ch 31: Forensic Psychiatry and Ethics in Psychiatry",
+        "slug": "ch31-forensic-psychiatry-and-ethics-in-psychiatry",
+        "start": 695,
+        "end": 707,
+        "sections": [
+          {
+            "level": 2,
+            "title": "31.1 Introduction",
+            "page": 695
+          },
+          {
+            "level": 2,
+            "title": "31.2 Medical Malpractice",
+            "page": 695
+          },
+          {
+            "level": 2,
+            "title": "31.3 Split Treatment",
+            "page": 695
+          },
+          {
+            "level": 2,
+            "title": "31.4 Privilege and Confidentiality",
+            "page": 696
+          },
+          {
+            "level": 2,
+            "title": "31.5 High-Risk Clinical Situations",
+            "page": 698
+          },
+          {
+            "level": 2,
+            "title": "31.6 Hospitalization",
+            "page": 698
+          },
+          {
+            "level": 2,
+            "title": "31.7 Right to Treatment",
+            "page": 699
+          },
+          {
+            "level": 2,
+            "title": "31.8 Right to Refuse Treatment",
+            "page": 699
+          },
+          {
+            "level": 2,
+            "title": "31.9 Seclusion and Restraint",
+            "page": 699
+          },
+          {
+            "level": 2,
+            "title": "31.10 Informed Consent",
+            "page": 700
+          },
+          {
+            "level": 2,
+            "title": "31.11 Child Custody",
+            "page": 700
+          },
+          {
+            "level": 2,
+            "title": "31.12 Testamentary and Contractual Capacity and Competence",
+            "page": 701
+          },
+          {
+            "level": 2,
+            "title": "31.13 Criminal Law",
+            "page": 702
+          },
+          {
+            "level": 2,
+            "title": "31.14 Ethical Issues in Psychiatry",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 704
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 704
+          }
+        ]
+      },
+      {
+        "num": 32,
+        "title": "Ch 32: Medication-Induced Movement Disorders",
+        "slug": "ch32-medication-induced-movement-disorders",
+        "start": 708,
+        "end": 719,
+        "sections": [
+          {
+            "level": 2,
+            "title": "32.1 General Introduction",
+            "page": 708
+          },
+          {
+            "level": 2,
+            "title": "32.2 Neuroleptic-Induced Parkinsonism",
+            "page": 708
+          },
+          {
+            "level": 2,
+            "title": "32.3 Neuroleptic-Induced Acute Dystonia",
+            "page": 710
+          },
+          {
+            "level": 2,
+            "title": "32.4 Neuroleptic-Induced Acute Akathisia",
+            "page": 712
+          },
+          {
+            "level": 2,
+            "title": "32.5 Neuroleptic-Induced Tardive Dyskinesia",
+            "page": 713
+          },
+          {
+            "level": 2,
+            "title": "32.6 Neuroleptic Malignant Syndrome",
+            "page": 715
+          },
+          {
+            "level": 2,
+            "title": "32.7 Medication-Induced Postural Tremor",
+            "page": 716
+          },
+          {
+            "level": 2,
+            "title": "32.8 Other Disorders",
+            "page": 718
+          },
+          {
+            "level": 2,
+            "title": "32.9 Hyperthermic Syndromes",
+            "page": 718
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 718
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 718
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 718
+          }
+        ]
+      },
+      {
+        "num": 33,
+        "title": "Glossary of Signs and Symptoms",
+        "slug": "ch33-glossary-of-signs-and-symptoms",
+        "start": 720,
+        "end": 737,
+        "sections": [
+          {
+            "level": 2,
+            "title": "A",
+            "page": 720
+          },
+          {
+            "level": 2,
+            "title": "B",
+            "page": 722
+          },
+          {
+            "level": 2,
+            "title": "C",
+            "page": 722
+          },
+          {
+            "level": 2,
+            "title": "D",
+            "page": 724
+          },
+          {
+            "level": 2,
+            "title": "E",
+            "page": 726
+          },
+          {
+            "level": 2,
+            "title": "F",
+            "page": 727
+          },
+          {
+            "level": 2,
+            "title": "G",
+            "page": 728
+          },
+          {
+            "level": 2,
+            "title": "H",
+            "page": 728
+          },
+          {
+            "level": 2,
+            "title": "I",
+            "page": 729
+          },
+          {
+            "level": 2,
+            "title": "J",
+            "page": 730
+          },
+          {
+            "level": 2,
+            "title": "K",
+            "page": 730
+          },
+          {
+            "level": 2,
+            "title": "L",
+            "page": 730
+          },
+          {
+            "level": 2,
+            "title": "M",
+            "page": 730
+          },
+          {
+            "level": 2,
+            "title": "N",
+            "page": 732
+          },
+          {
+            "level": 2,
+            "title": "O",
+            "page": 732
+          },
+          {
+            "level": 2,
+            "title": "P",
+            "page": 732
+          },
+          {
+            "level": 2,
+            "title": "R",
+            "page": 734
+          },
+          {
+            "level": 2,
+            "title": "S",
+            "page": 734
+          },
+          {
+            "level": 2,
+            "title": "T",
+            "page": 736
+          },
+          {
+            "level": 2,
+            "title": "U",
+            "page": 736
+          },
+          {
+            "level": 2,
+            "title": "V",
+            "page": 736
+          },
+          {
+            "level": 2,
+            "title": "W",
+            "page": 737
+          },
+          {
+            "level": 2,
+            "title": "X",
+            "page": 737
+          },
+          {
+            "level": 2,
+            "title": "Z",
+            "page": 737
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 737
+          }
+        ]
       }
     ]
   },

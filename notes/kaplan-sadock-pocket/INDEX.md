@@ -1,6 +1,6 @@
 # Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry (6th ed., 2019): Index
 
-*Subject: Psychiatry · chapters 1 to 28 of 32 so far · page numbers are the pages of the PDF you sent (831 pages)*
+*Subject: Psychiatry · all 32 chapters and the glossary · page numbers are the pages of the PDF you sent (831 pages)*
 
 Full-depth notes, chapter by chapter, in our own words, from Sadock, Ahmad and Sadock, *Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry*, 6th edition (Wolters Kluwer, 2019), the authors' short version of the Synopsis, for the DIMHANS M.Clin.Psy course, Year 1 Paper II. Every number, dose and criterion checked against the book by a separate checker. The book follows DSM-5 (2013): lines marked **DSM-5-TR update** say what the 2022 text revision changed, **ICD-11** lines give the code from our checked CDDR notes, and **Correction** lines fix the book's own slips. Study notes, not the book.
 
@@ -391,3 +391,92 @@ Full-depth notes, chapter by chapter, in our own words, from Sadock, Ahmad and S
 - Key terms  <small>p.583</small>
 - Traps and look-alikes  <small>p.583</small>
 - Exam angles  <small>p.583</small>
+
+## [[ch29-psychopharmacological-treatment-and-nutritional|Ch 29: Psychopharmacological Treatment and Nutritional Supplements]]  <small>(pp. 584 to 688)</small>
+- 29.1 Introduction  <small>p.584</small>
+- 29.2 Basic Principles of Psychopharmacology  <small>p.584</small>
+- 29.3 Clinical Guidelines  <small>p.588</small>
+- 29.4 Anxiolytics and Hypnotics  <small>p.590</small>
+- 29.5 Antipsychotic Drugs  <small>p.599</small>
+- 29.6 Antidepressants  <small>p.623</small>
+- 29.7 Antimanic Drugs  <small>p.647</small>
+- 29.8 Stimulants  <small>p.664</small>
+- 29.9 Cholinesterase Inhibitors  <small>p.670</small>
+- 29.10 Other Drugs  <small>p.672</small>
+- 29.11 Nutritional Supplements and Medical Foods  <small>p.674</small>
+- Key terms  <small>p.674</small>
+- Traps and look-alikes  <small>p.674</small>
+- Exam angles  <small>p.674</small>
+
+## [[ch30-brain-stimulation-therapies|Ch 30: Brain Stimulation Therapies]]  <small>(pp. 689 to 694)</small>
+- 30.1 Introduction  <small>p.689</small>
+- 30.2 Electroconvulsive Therapy  <small>p.689</small>
+- 30.3 Transcranial Magnetic Stimulation  <small>p.691</small>
+- 30.4 Transcranial Direct Current Stimulation  <small>p.692</small>
+- 30.5 Cranial Electrical Stimulation  <small>p.692</small>
+- 30.6 Magnetic Seizure Therapy  <small>p.692</small>
+- 30.7 Vagus Nerve Stimulation  <small>p.693</small>
+- 30.8 Deep Brain Stimulation  <small>p.693</small>
+- Key terms  <small>p.693</small>
+- Traps and look-alikes  <small>p.693</small>
+- Exam angles  <small>p.693</small>
+
+## [[ch31-forensic-psychiatry-and-ethics-in-psychiatry|Ch 31: Forensic Psychiatry and Ethics in Psychiatry]]  <small>(pp. 695 to 707)</small>
+- 31.1 Introduction  <small>p.695</small>
+- 31.2 Medical Malpractice  <small>p.695</small>
+- 31.3 Split Treatment  <small>p.695</small>
+- 31.4 Privilege and Confidentiality  <small>p.696</small>
+- 31.5 High-Risk Clinical Situations  <small>p.698</small>
+- 31.6 Hospitalization  <small>p.698</small>
+- 31.7 Right to Treatment  <small>p.699</small>
+- 31.8 Right to Refuse Treatment  <small>p.699</small>
+- 31.9 Seclusion and Restraint  <small>p.699</small>
+- 31.10 Informed Consent  <small>p.700</small>
+- 31.11 Child Custody  <small>p.700</small>
+- 31.12 Testamentary and Contractual Capacity and Competence  <small>p.701</small>
+- 31.13 Criminal Law  <small>p.702</small>
+- 31.14 Ethical Issues in Psychiatry  <small>p.704</small>
+- Key terms  <small>p.704</small>
+- Traps and look-alikes  <small>p.704</small>
+- Exam angles  <small>p.704</small>
+
+## [[ch32-medication-induced-movement-disorders|Ch 32: Medication-Induced Movement Disorders]]  <small>(pp. 708 to 719)</small>
+- 32.1 General Introduction  <small>p.708</small>
+- 32.2 Neuroleptic-Induced Parkinsonism  <small>p.708</small>
+- 32.3 Neuroleptic-Induced Acute Dystonia  <small>p.710</small>
+- 32.4 Neuroleptic-Induced Acute Akathisia  <small>p.712</small>
+- 32.5 Neuroleptic-Induced Tardive Dyskinesia  <small>p.713</small>
+- 32.6 Neuroleptic Malignant Syndrome  <small>p.715</small>
+- 32.7 Medication-Induced Postural Tremor  <small>p.716</small>
+- 32.8 Other Disorders  <small>p.718</small>
+- 32.9 Hyperthermic Syndromes  <small>p.718</small>
+- Key terms  <small>p.718</small>
+- Traps and look-alikes  <small>p.718</small>
+- Exam angles  <small>p.718</small>
+
+## [[ch33-glossary-of-signs-and-symptoms|Glossary of Signs and Symptoms]]  <small>(pp. 720 to 737)</small>
+- A  <small>p.720</small>
+- B  <small>p.722</small>
+- C  <small>p.722</small>
+- D  <small>p.724</small>
+- E  <small>p.726</small>
+- F  <small>p.727</small>
+- G  <small>p.728</small>
+- H  <small>p.728</small>
+- I  <small>p.729</small>
+- J  <small>p.730</small>
+- K  <small>p.730</small>
+- L  <small>p.730</small>
+- M  <small>p.730</small>
+- N  <small>p.732</small>
+- O  <small>p.732</small>
+- P  <small>p.732</small>
+- R  <small>p.734</small>
+- S  <small>p.734</small>
+- T  <small>p.736</small>
+- U  <small>p.736</small>
+- V  <small>p.736</small>
+- W  <small>p.737</small>
+- X  <small>p.737</small>
+- Z  <small>p.737</small>
+- Traps and look-alikes  <small>p.737</small>

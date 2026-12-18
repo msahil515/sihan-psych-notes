@@ -1531,7 +1531,7 @@ function renderScrollReader(d){
     ? `<a class="${cls}" data-num="${item.num}"><span class="lab">${lab}</span><span class="pt">${cleanTitle(item.title)}</span></a>`
     : `<a class="${cls} empty"></a>`;
   view.className='wrap reader';view.setAttribute('style',bookVars(d.book));
-  view.innerHTML=`<article class="art"><div class="crumb"><span class="bk-ic">${m.ic}</span>${d.subject}<span class="sep">›</span>Ch ${d.num}</div>`
+  view.innerHTML=`<article class="art"><div class="crumb"><span class="bk-ic">${m.ic}</span>${d.subject}<span class="sep">›</span>${/^Glossary/.test(d.title)?"Glossary":"Ch "+d.num}</div>`
     +'<h1>'+cleanTitle(d.title)+'</h1>'+d.html
     +`<nav class="pn">${pn(prev,'prev','‹ Previous')}${pn(next,'next','Next ›')}</nav></article>`
     +`<aside class="toc" id="toc"></aside>`;
