@@ -1,6 +1,6 @@
 # Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry (6th ed., 2019): Index
 
-*Subject: Psychiatry · chapters 1 to 15 of 32 so far · page numbers are the pages of the PDF you sent (831 pages)*
+*Subject: Psychiatry · chapters 1 to 28 of 32 so far · page numbers are the pages of the PDF you sent (831 pages)*
 
 Full-depth notes, chapter by chapter, in our own words, from Sadock, Ahmad and Sadock, *Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry*, 6th edition (Wolters Kluwer, 2019), the authors' short version of the Synopsis, for the DIMHANS M.Clin.Psy course, Year 1 Paper II. Every number, dose and criterion checked against the book by a separate checker. The book follows DSM-5 (2013): lines marked **DSM-5-TR update** say what the 2022 text revision changed, **ICD-11** lines give the code from our checked CDDR notes, and **Correction** lines fix the book's own slips. Study notes, not the book.
 
@@ -216,3 +216,178 @@ Full-depth notes, chapter by chapter, in our own words, from Sadock, Ahmad and S
 - Key terms  <small>p.315</small>
 - Traps and look-alikes  <small>p.315</small>
 - Exam angles  <small>p.315</small>
+
+## [[ch16-somatic-symptom-and-related-disorders|Ch 16: Somatic Symptom and Related Disorders]]  <small>(pp. 318 to 335)</small>
+- 16.1 Somatic Symptom Disorder  <small>p.318</small>
+- 16.2 Illness Anxiety Disorder  <small>p.320</small>
+- 16.3 Functional Neurologic Symptom Disorder (Conversion Disorder)  <small>p.322</small>
+- 16.4 Factitious Disorders  <small>p.326</small>
+- 16.5 Pain Disorder  <small>p.332</small>
+- 16.6 Other Specified or Unspecified Somatic Symptom Disorder  <small>p.334</small>
+- Key terms  <small>p.334</small>
+- Traps and look-alikes  <small>p.334</small>
+- Exam angles  <small>p.334</small>
+
+## [[ch17-personality-disorders|Ch 17: Personality Disorders]]  <small>(pp. 336 to 366)</small>
+- 17.1 General Introduction  <small>p.336</small>
+- 17.2 Cluster A: Paranoid Personality Disorder  <small>p.337</small>
+- 17.3 Cluster A: Schizoid Personality Disorder  <small>p.339</small>
+- 17.4 Cluster A: Schizotypal Personality Disorder  <small>p.341</small>
+- 17.5 Cluster B: Antisocial Personality Disorder  <small>p.342</small>
+- 17.6 Cluster B: Borderline Personality Disorder  <small>p.345</small>
+- 17.7 Cluster B: Histrionic Personality Disorder  <small>p.349</small>
+- 17.8 Cluster B: Narcissistic Personality Disorder  <small>p.351</small>
+- 17.9 Cluster C: Obsessive-Compulsive Personality Disorder  <small>p.352</small>
+- 17.10 Cluster C: Avoidant Personality Disorder  <small>p.354</small>
+- 17.11 Cluster C: Dependent Personality Disorder  <small>p.356</small>
+- 17.12 Other Specified Personality Disorders  <small>p.357</small>
+- 17.13 Passive-Aggressive Personality  <small>p.357</small>
+- 17.14 Depressive Personality  <small>p.359</small>
+- 17.15 Sadomasochistic and Sadistic Personality  <small>p.360</small>
+- 17.16 Personality Change Due to a General Medical Condition  <small>p.360</small>
+- 17.17 Psychobiological Model of Treatment  <small>p.362</small>
+- Key terms  <small>p.362</small>
+- Traps and look-alikes  <small>p.362</small>
+- Exam angles  <small>p.362</small>
+
+## [[ch18-sexual-dysfunction-and-gender-dysphoria|Ch 18: Sexual Dysfunction and Gender Dysphoria]]  <small>(pp. 367 to 396)</small>
+- 18.1 Overview of the Sexual Dysfunctions  <small>p.367</small>
+- 18.2 Desire, Interest and Arousal Disorders  <small>p.367</small>
+- 18.3 Orgasm Disorders  <small>p.369</small>
+- 18.4 Sexual Pain Disorders  <small>p.371</small>
+- 18.5 Sexual Dysfunction Due to a General Medical Condition  <small>p.372</small>
+- 18.6 Treatment  <small>p.384</small>
+- 18.7 Other Specified Sexual Dysfunctions  <small>p.387</small>
+- 18.8 Gender Dysphoria  <small>p.390</small>
+- 18.9 Paraphilias  <small>p.394</small>
+- Key terms  <small>p.394</small>
+- Traps and look-alikes  <small>p.394</small>
+- Exam angles  <small>p.394</small>
+
+## [[ch19-feeding-and-eating-disorders|Ch 19: Feeding and Eating Disorders]]  <small>(pp. 397 to 409)</small>
+- 19.1 Anorexia Nervosa  <small>p.397</small>
+- 19.2 Bulimia Nervosa  <small>p.405</small>
+- 19.3 Binge-Eating Disorder and Other Eating Disorders  <small>p.408</small>
+- Key terms  <small>p.408</small>
+- Traps and look-alikes  <small>p.408</small>
+- Exam angles  <small>p.408</small>
+
+## [[ch20-obesity-and-metabolic-syndrome|Ch 20: Obesity and Metabolic Syndrome]]  <small>(pp. 410 to 427)</small>
+- 20.1 Introduction  <small>p.410</small>
+- 20.2 Definition  <small>p.410</small>
+- 20.3 Epidemiology  <small>p.410</small>
+- 20.4 Etiology  <small>p.411</small>
+- 20.5 Diagnosis and Clinical Features  <small>p.415</small>
+- 20.6 Differential Diagnosis  <small>p.416</small>
+- 20.7 Metabolic Syndrome  <small>p.416</small>
+- 20.8 Course and Prognosis  <small>p.418</small>
+- 20.9 Prognosis  <small>p.420</small>
+- 20.10 Discrimination Toward the Obese  <small>p.420</small>
+- 20.11 Treatment  <small>p.420</small>
+- Key terms  <small>p.420</small>
+- Traps and look-alikes  <small>p.420</small>
+- Exam angles  <small>p.420</small>
+
+## [[ch21-normal-sleep-and-sleep-wake-disorders|Ch 21: Normal Sleep and Sleep-Wake Disorders]]  <small>(pp. 428 to 446)</small>
+- 21.1 General Introduction  <small>p.428</small>
+- 21.2 Sleep Deprivation  <small>p.428</small>
+- 21.3 Sleep Requirements  <small>p.428</small>
+- 21.4 Sleep-Wake Rhythm  <small>p.428</small>
+- 21.5 Sleep Disorder Classification  <small>p.430</small>
+- 21.6 Sleep Disorders of Clinical Significance  <small>p.443</small>
+- 21.7 Significance of Sleep Disorders in Clinical Practice  <small>p.444</small>
+- 21.8 Sleep Disorder Resulting From a General Medical Condition  <small>p.444</small>
+- 21.9 Sleep and Aging  <small>p.445</small>
+- Key terms  <small>p.445</small>
+- Traps and look-alikes  <small>p.445</small>
+- Exam angles  <small>p.445</small>
+
+## [[ch22-disruptive-impulse-control-and-conduct-disorders|Ch 22: Disruptive, Impulse-Control, and Conduct Disorders]]  <small>(pp. 447 to 451)</small>
+- 22.1 Impulse-Control Disorders  <small>p.447</small>
+- Key terms  <small>p.447</small>
+- Traps and look-alikes  <small>p.447</small>
+- Exam angles  <small>p.447</small>
+
+## [[ch23-psychosomatic-medicine|Ch 23: Psychosomatic Medicine]]  <small>(pp. 452 to 465)</small>
+- 23.1 Psychosomatic Disorders  <small>p.452</small>
+- 23.2 Consultation-Liaison Psychiatry  <small>p.461</small>
+- 23.3 Special Medical Settings  <small>p.462</small>
+- 23.4 Alternative (or Complementary) Medicine  <small>p.463</small>
+- Key terms  <small>p.463</small>
+- Traps and look-alikes  <small>p.463</small>
+- Exam angles  <small>p.463</small>
+
+## [[ch24-suicide-violence-and-emergency-psychiatric-medic|Ch 24: Suicide, Violence, and Emergency Psychiatric Medicine]]  <small>(pp. 466 to 487)</small>
+- 24.1 Suicide  <small>p.466</small>
+- 24.2 Violence  <small>p.474</small>
+- 24.3 Other Psychiatric Emergencies  <small>p.479</small>
+- Key terms  <small>p.479</small>
+- Traps and look-alikes  <small>p.479</small>
+- Exam angles  <small>p.479</small>
+
+## [[ch25-child-psychiatry|Ch 25: Child Psychiatry]]  <small>(pp. 488 to 538)</small>
+- 25.1 Child Development  <small>p.488</small>
+- 25.2 Psychiatric Examination of the Child  <small>p.501</small>
+- 25.3 Classification of Childhood Mental Disorders  <small>p.501</small>
+- 25.4 Specific Learning Disorder  <small>p.502</small>
+- 25.5 Motor Skills Disorders  <small>p.505</small>
+- 25.6 Communication Disorders  <small>p.510</small>
+- 25.7 Autism Spectrum Disorder  <small>p.514</small>
+- 25.8 Attention-Deficit/Hyperactivity Disorder  <small>p.516</small>
+- 25.9 Disruptive Behavior Disorders  <small>p.519</small>
+- 25.10 Feeding and Eating Disorders of Infancy or Early Childhood  <small>p.522</small>
+- 25.11 Elimination Disorders  <small>p.524</small>
+- 25.12 Childhood Anxiety Disorders  <small>p.526</small>
+- 25.13 Mood Disorders in Children and Adolescents  <small>p.531</small>
+- 25.14 Disruptive Mood Dysregulation Disorder  <small>p.533</small>
+- 25.15 Early-Onset Schizophrenia  <small>p.534</small>
+- 25.16 Adolescent Substance Abuse  <small>p.535</small>
+- 25.17 Other Childhood Issues  <small>p.536</small>
+- Key terms  <small>p.536</small>
+- Traps and look-alikes  <small>p.536</small>
+- Exam angles  <small>p.536</small>
+
+## [[ch26-geriatric-psychiatry|Ch 26: Geriatric Psychiatry]]  <small>(pp. 539 to 554)</small>
+- 26.1 Introduction  <small>p.539</small>
+- 26.2 Demographics  <small>p.539</small>
+- 26.3 Biology of Aging  <small>p.539</small>
+- 26.4 Medical Illness  <small>p.542</small>
+- 26.5 Psychiatric Illness  <small>p.542</small>
+- 26.6 Psychotherapy in the Elderly  <small>p.551</small>
+- 26.7 Psychopharmacologic Treatment in the Elderly  <small>p.554</small>
+- Key terms  <small>p.554</small>
+- Traps and look-alikes  <small>p.554</small>
+- Exam angles  <small>p.554</small>
+
+## [[ch27-end-of-life-care-issues|Ch 27: End-of-Life Care Issues]]  <small>(pp. 555 to 564)</small>
+- 27.1 End-of-Life Care  <small>p.555</small>
+- 27.2 Grief, Mourning, and Bereavement  <small>p.556</small>
+- 27.3 Death and Dying  <small>p.559</small>
+- 27.4 Pain  <small>p.561</small>
+- 27.5 Pain Management  <small>p.561</small>
+- 27.6 Analgesia  <small>p.562</small>
+- Key terms  <small>p.562</small>
+- Traps and look-alikes  <small>p.562</small>
+- Exam angles  <small>p.562</small>
+
+## [[ch28-psychotherapies|Ch 28: Psychotherapies]]  <small>(pp. 565 to 583)</small>
+- 28.1 Definition  <small>p.565</small>
+- 28.2 Psychoanalysis and Psychoanalytic Psychotherapy  <small>p.565</small>
+- 28.3 Behavior Therapy  <small>p.569</small>
+- 28.4 Cognitive-Behavioral Therapy  <small>p.573</small>
+- 28.5 Family Therapy  <small>p.574</small>
+- 28.6 Interpersonal Therapy  <small>p.574</small>
+- 28.7 Group Therapy  <small>p.576</small>
+- 28.8 Couple and Marital Therapy  <small>p.579</small>
+- 28.9 Dialectical Behavior Therapy  <small>p.580</small>
+- 28.10 Hypnosis  <small>p.580</small>
+- 28.11 Guided Imagery  <small>p.580</small>
+- 28.12 Biofeedback  <small>p.580</small>
+- 28.13 Paradoxical Therapy  <small>p.581</small>
+- 28.14 Sex Therapy  <small>p.582</small>
+- 28.15 Narrative Psychotherapy  <small>p.582</small>
+- 28.16 Vocational Rehabilitation  <small>p.582</small>
+- 28.17 Combined Therapy  <small>p.583</small>
+- Key terms  <small>p.583</small>
+- Traps and look-alikes  <small>p.583</small>
+- Exam angles  <small>p.583</small>

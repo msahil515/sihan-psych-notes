@@ -4991,6 +4991,868 @@
             "page": 315
           }
         ]
+      },
+      {
+        "num": 16,
+        "title": "Ch 16: Somatic Symptom and Related Disorders",
+        "slug": "ch16-somatic-symptom-and-related-disorders",
+        "start": 318,
+        "end": 335,
+        "sections": [
+          {
+            "level": 2,
+            "title": "16.1 Somatic Symptom Disorder",
+            "page": 318
+          },
+          {
+            "level": 2,
+            "title": "16.2 Illness Anxiety Disorder",
+            "page": 320
+          },
+          {
+            "level": 2,
+            "title": "16.3 Functional Neurologic Symptom Disorder (Conversion Disorder)",
+            "page": 322
+          },
+          {
+            "level": 2,
+            "title": "16.4 Factitious Disorders",
+            "page": 326
+          },
+          {
+            "level": 2,
+            "title": "16.5 Pain Disorder",
+            "page": 332
+          },
+          {
+            "level": 2,
+            "title": "16.6 Other Specified or Unspecified Somatic Symptom Disorder",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 334
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 334
+          }
+        ]
+      },
+      {
+        "num": 17,
+        "title": "Ch 17: Personality Disorders",
+        "slug": "ch17-personality-disorders",
+        "start": 336,
+        "end": 366,
+        "sections": [
+          {
+            "level": 2,
+            "title": "17.1 General Introduction",
+            "page": 336
+          },
+          {
+            "level": 2,
+            "title": "17.2 Cluster A: Paranoid Personality Disorder",
+            "page": 337
+          },
+          {
+            "level": 2,
+            "title": "17.3 Cluster A: Schizoid Personality Disorder",
+            "page": 339
+          },
+          {
+            "level": 2,
+            "title": "17.4 Cluster A: Schizotypal Personality Disorder",
+            "page": 341
+          },
+          {
+            "level": 2,
+            "title": "17.5 Cluster B: Antisocial Personality Disorder",
+            "page": 342
+          },
+          {
+            "level": 2,
+            "title": "17.6 Cluster B: Borderline Personality Disorder",
+            "page": 345
+          },
+          {
+            "level": 2,
+            "title": "17.7 Cluster B: Histrionic Personality Disorder",
+            "page": 349
+          },
+          {
+            "level": 2,
+            "title": "17.8 Cluster B: Narcissistic Personality Disorder",
+            "page": 351
+          },
+          {
+            "level": 2,
+            "title": "17.9 Cluster C: Obsessive-Compulsive Personality Disorder",
+            "page": 352
+          },
+          {
+            "level": 2,
+            "title": "17.10 Cluster C: Avoidant Personality Disorder",
+            "page": 354
+          },
+          {
+            "level": 2,
+            "title": "17.11 Cluster C: Dependent Personality Disorder",
+            "page": 356
+          },
+          {
+            "level": 2,
+            "title": "17.12 Other Specified Personality Disorders",
+            "page": 357
+          },
+          {
+            "level": 2,
+            "title": "17.13 Passive-Aggressive Personality",
+            "page": 357
+          },
+          {
+            "level": 2,
+            "title": "17.14 Depressive Personality",
+            "page": 359
+          },
+          {
+            "level": 2,
+            "title": "17.15 Sadomasochistic and Sadistic Personality",
+            "page": 360
+          },
+          {
+            "level": 2,
+            "title": "17.16 Personality Change Due to a General Medical Condition",
+            "page": 360
+          },
+          {
+            "level": 2,
+            "title": "17.17 Psychobiological Model of Treatment",
+            "page": 362
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 362
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 362
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 362
+          }
+        ]
+      },
+      {
+        "num": 18,
+        "title": "Ch 18: Sexual Dysfunction and Gender Dysphoria",
+        "slug": "ch18-sexual-dysfunction-and-gender-dysphoria",
+        "start": 367,
+        "end": 396,
+        "sections": [
+          {
+            "level": 2,
+            "title": "18.1 Overview of the Sexual Dysfunctions",
+            "page": 367
+          },
+          {
+            "level": 2,
+            "title": "18.2 Desire, Interest and Arousal Disorders",
+            "page": 367
+          },
+          {
+            "level": 2,
+            "title": "18.3 Orgasm Disorders",
+            "page": 369
+          },
+          {
+            "level": 2,
+            "title": "18.4 Sexual Pain Disorders",
+            "page": 371
+          },
+          {
+            "level": 2,
+            "title": "18.5 Sexual Dysfunction Due to a General Medical Condition",
+            "page": 372
+          },
+          {
+            "level": 2,
+            "title": "18.6 Treatment",
+            "page": 384
+          },
+          {
+            "level": 2,
+            "title": "18.7 Other Specified Sexual Dysfunctions",
+            "page": 387
+          },
+          {
+            "level": 2,
+            "title": "18.8 Gender Dysphoria",
+            "page": 390
+          },
+          {
+            "level": 2,
+            "title": "18.9 Paraphilias",
+            "page": 394
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 394
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 394
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 394
+          }
+        ]
+      },
+      {
+        "num": 19,
+        "title": "Ch 19: Feeding and Eating Disorders",
+        "slug": "ch19-feeding-and-eating-disorders",
+        "start": 397,
+        "end": 409,
+        "sections": [
+          {
+            "level": 2,
+            "title": "19.1 Anorexia Nervosa",
+            "page": 397
+          },
+          {
+            "level": 2,
+            "title": "19.2 Bulimia Nervosa",
+            "page": 405
+          },
+          {
+            "level": 2,
+            "title": "19.3 Binge-Eating Disorder and Other Eating Disorders",
+            "page": 408
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 408
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 408
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 408
+          }
+        ]
+      },
+      {
+        "num": 20,
+        "title": "Ch 20: Obesity and Metabolic Syndrome",
+        "slug": "ch20-obesity-and-metabolic-syndrome",
+        "start": 410,
+        "end": 427,
+        "sections": [
+          {
+            "level": 2,
+            "title": "20.1 Introduction",
+            "page": 410
+          },
+          {
+            "level": 2,
+            "title": "20.2 Definition",
+            "page": 410
+          },
+          {
+            "level": 2,
+            "title": "20.3 Epidemiology",
+            "page": 410
+          },
+          {
+            "level": 2,
+            "title": "20.4 Etiology",
+            "page": 411
+          },
+          {
+            "level": 2,
+            "title": "20.5 Diagnosis and Clinical Features",
+            "page": 415
+          },
+          {
+            "level": 2,
+            "title": "20.6 Differential Diagnosis",
+            "page": 416
+          },
+          {
+            "level": 2,
+            "title": "20.7 Metabolic Syndrome",
+            "page": 416
+          },
+          {
+            "level": 2,
+            "title": "20.8 Course and Prognosis",
+            "page": 418
+          },
+          {
+            "level": 2,
+            "title": "20.9 Prognosis",
+            "page": 420
+          },
+          {
+            "level": 2,
+            "title": "20.10 Discrimination Toward the Obese",
+            "page": 420
+          },
+          {
+            "level": 2,
+            "title": "20.11 Treatment",
+            "page": 420
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 420
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 420
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 420
+          }
+        ]
+      },
+      {
+        "num": 21,
+        "title": "Ch 21: Normal Sleep and Sleep-Wake Disorders",
+        "slug": "ch21-normal-sleep-and-sleep-wake-disorders",
+        "start": 428,
+        "end": 446,
+        "sections": [
+          {
+            "level": 2,
+            "title": "21.1 General Introduction",
+            "page": 428
+          },
+          {
+            "level": 2,
+            "title": "21.2 Sleep Deprivation",
+            "page": 428
+          },
+          {
+            "level": 2,
+            "title": "21.3 Sleep Requirements",
+            "page": 428
+          },
+          {
+            "level": 2,
+            "title": "21.4 Sleep-Wake Rhythm",
+            "page": 428
+          },
+          {
+            "level": 2,
+            "title": "21.5 Sleep Disorder Classification",
+            "page": 430
+          },
+          {
+            "level": 2,
+            "title": "21.6 Sleep Disorders of Clinical Significance",
+            "page": 443
+          },
+          {
+            "level": 2,
+            "title": "21.7 Significance of Sleep Disorders in Clinical Practice",
+            "page": 444
+          },
+          {
+            "level": 2,
+            "title": "21.8 Sleep Disorder Resulting From a General Medical Condition",
+            "page": 444
+          },
+          {
+            "level": 2,
+            "title": "21.9 Sleep and Aging",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 445
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 445
+          }
+        ]
+      },
+      {
+        "num": 22,
+        "title": "Ch 22: Disruptive, Impulse-Control, and Conduct Disorders",
+        "slug": "ch22-disruptive-impulse-control-and-conduct-disorders",
+        "start": 447,
+        "end": 451,
+        "sections": [
+          {
+            "level": 2,
+            "title": "22.1 Impulse-Control Disorders",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 447
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 447
+          }
+        ]
+      },
+      {
+        "num": 23,
+        "title": "Ch 23: Psychosomatic Medicine",
+        "slug": "ch23-psychosomatic-medicine",
+        "start": 452,
+        "end": 465,
+        "sections": [
+          {
+            "level": 2,
+            "title": "23.1 Psychosomatic Disorders",
+            "page": 452
+          },
+          {
+            "level": 2,
+            "title": "23.2 Consultation-Liaison Psychiatry",
+            "page": 461
+          },
+          {
+            "level": 2,
+            "title": "23.3 Special Medical Settings",
+            "page": 462
+          },
+          {
+            "level": 2,
+            "title": "23.4 Alternative (or Complementary) Medicine",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 463
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 463
+          }
+        ]
+      },
+      {
+        "num": 24,
+        "title": "Ch 24: Suicide, Violence, and Emergency Psychiatric Medicine",
+        "slug": "ch24-suicide-violence-and-emergency-psychiatric-medic",
+        "start": 466,
+        "end": 487,
+        "sections": [
+          {
+            "level": 2,
+            "title": "24.1 Suicide",
+            "page": 466
+          },
+          {
+            "level": 2,
+            "title": "24.2 Violence",
+            "page": 474
+          },
+          {
+            "level": 2,
+            "title": "24.3 Other Psychiatric Emergencies",
+            "page": 479
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 479
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 479
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 479
+          }
+        ]
+      },
+      {
+        "num": 25,
+        "title": "Ch 25: Child Psychiatry",
+        "slug": "ch25-child-psychiatry",
+        "start": 488,
+        "end": 538,
+        "sections": [
+          {
+            "level": 2,
+            "title": "25.1 Child Development",
+            "page": 488
+          },
+          {
+            "level": 2,
+            "title": "25.2 Psychiatric Examination of the Child",
+            "page": 501
+          },
+          {
+            "level": 2,
+            "title": "25.3 Classification of Childhood Mental Disorders",
+            "page": 501
+          },
+          {
+            "level": 2,
+            "title": "25.4 Specific Learning Disorder",
+            "page": 502
+          },
+          {
+            "level": 2,
+            "title": "25.5 Motor Skills Disorders",
+            "page": 505
+          },
+          {
+            "level": 2,
+            "title": "25.6 Communication Disorders",
+            "page": 510
+          },
+          {
+            "level": 2,
+            "title": "25.7 Autism Spectrum Disorder",
+            "page": 514
+          },
+          {
+            "level": 2,
+            "title": "25.8 Attention-Deficit/Hyperactivity Disorder",
+            "page": 516
+          },
+          {
+            "level": 2,
+            "title": "25.9 Disruptive Behavior Disorders",
+            "page": 519
+          },
+          {
+            "level": 2,
+            "title": "25.10 Feeding and Eating Disorders of Infancy or Early Childhood",
+            "page": 522
+          },
+          {
+            "level": 2,
+            "title": "25.11 Elimination Disorders",
+            "page": 524
+          },
+          {
+            "level": 2,
+            "title": "25.12 Childhood Anxiety Disorders",
+            "page": 526
+          },
+          {
+            "level": 2,
+            "title": "25.13 Mood Disorders in Children and Adolescents",
+            "page": 531
+          },
+          {
+            "level": 2,
+            "title": "25.14 Disruptive Mood Dysregulation Disorder",
+            "page": 533
+          },
+          {
+            "level": 2,
+            "title": "25.15 Early-Onset Schizophrenia",
+            "page": 534
+          },
+          {
+            "level": 2,
+            "title": "25.16 Adolescent Substance Abuse",
+            "page": 535
+          },
+          {
+            "level": 2,
+            "title": "25.17 Other Childhood Issues",
+            "page": 536
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 536
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 536
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 536
+          }
+        ]
+      },
+      {
+        "num": 26,
+        "title": "Ch 26: Geriatric Psychiatry",
+        "slug": "ch26-geriatric-psychiatry",
+        "start": 539,
+        "end": 554,
+        "sections": [
+          {
+            "level": 2,
+            "title": "26.1 Introduction",
+            "page": 539
+          },
+          {
+            "level": 2,
+            "title": "26.2 Demographics",
+            "page": 539
+          },
+          {
+            "level": 2,
+            "title": "26.3 Biology of Aging",
+            "page": 539
+          },
+          {
+            "level": 2,
+            "title": "26.4 Medical Illness",
+            "page": 542
+          },
+          {
+            "level": 2,
+            "title": "26.5 Psychiatric Illness",
+            "page": 542
+          },
+          {
+            "level": 2,
+            "title": "26.6 Psychotherapy in the Elderly",
+            "page": 551
+          },
+          {
+            "level": 2,
+            "title": "26.7 Psychopharmacologic Treatment in the Elderly",
+            "page": 554
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 554
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 554
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 554
+          }
+        ]
+      },
+      {
+        "num": 27,
+        "title": "Ch 27: End-of-Life Care Issues",
+        "slug": "ch27-end-of-life-care-issues",
+        "start": 555,
+        "end": 564,
+        "sections": [
+          {
+            "level": 2,
+            "title": "27.1 End-of-Life Care",
+            "page": 555
+          },
+          {
+            "level": 2,
+            "title": "27.2 Grief, Mourning, and Bereavement",
+            "page": 556
+          },
+          {
+            "level": 2,
+            "title": "27.3 Death and Dying",
+            "page": 559
+          },
+          {
+            "level": 2,
+            "title": "27.4 Pain",
+            "page": 561
+          },
+          {
+            "level": 2,
+            "title": "27.5 Pain Management",
+            "page": 561
+          },
+          {
+            "level": 2,
+            "title": "27.6 Analgesia",
+            "page": 562
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 562
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 562
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 562
+          }
+        ]
+      },
+      {
+        "num": 28,
+        "title": "Ch 28: Psychotherapies",
+        "slug": "ch28-psychotherapies",
+        "start": 565,
+        "end": 583,
+        "sections": [
+          {
+            "level": 2,
+            "title": "28.1 Definition",
+            "page": 565
+          },
+          {
+            "level": 2,
+            "title": "28.2 Psychoanalysis and Psychoanalytic Psychotherapy",
+            "page": 565
+          },
+          {
+            "level": 2,
+            "title": "28.3 Behavior Therapy",
+            "page": 569
+          },
+          {
+            "level": 2,
+            "title": "28.4 Cognitive-Behavioral Therapy",
+            "page": 573
+          },
+          {
+            "level": 2,
+            "title": "28.5 Family Therapy",
+            "page": 574
+          },
+          {
+            "level": 2,
+            "title": "28.6 Interpersonal Therapy",
+            "page": 574
+          },
+          {
+            "level": 2,
+            "title": "28.7 Group Therapy",
+            "page": 576
+          },
+          {
+            "level": 2,
+            "title": "28.8 Couple and Marital Therapy",
+            "page": 579
+          },
+          {
+            "level": 2,
+            "title": "28.9 Dialectical Behavior Therapy",
+            "page": 580
+          },
+          {
+            "level": 2,
+            "title": "28.10 Hypnosis",
+            "page": 580
+          },
+          {
+            "level": 2,
+            "title": "28.11 Guided Imagery",
+            "page": 580
+          },
+          {
+            "level": 2,
+            "title": "28.12 Biofeedback",
+            "page": 580
+          },
+          {
+            "level": 2,
+            "title": "28.13 Paradoxical Therapy",
+            "page": 581
+          },
+          {
+            "level": 2,
+            "title": "28.14 Sex Therapy",
+            "page": 582
+          },
+          {
+            "level": 2,
+            "title": "28.15 Narrative Psychotherapy",
+            "page": 582
+          },
+          {
+            "level": 2,
+            "title": "28.16 Vocational Rehabilitation",
+            "page": 582
+          },
+          {
+            "level": 2,
+            "title": "28.17 Combined Therapy",
+            "page": 583
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 583
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 583
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 583
+          }
+        ]
       }
     ]
   },
