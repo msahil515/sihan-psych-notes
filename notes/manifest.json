@@ -3936,6 +3936,1064 @@
       }
     ]
   },
+  "kaplan-sadock-pocket": {
+    "title": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry (6th ed., 2019)",
+    "file": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry 6e (2019).pdf",
+    "subject": "Psychiatry",
+    "pages": 831,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Ch 1: Classification in Psychiatry",
+        "slug": "ch01-classification-in-psychiatry",
+        "start": 14,
+        "end": 27,
+        "sections": [
+          {
+            "level": 2,
+            "title": "1.1 Systems of Classification and the DSM-5",
+            "page": 14
+          },
+          {
+            "level": 2,
+            "title": "1.2 Neurodevelopmental Disorders",
+            "page": 14
+          },
+          {
+            "level": 2,
+            "title": "1.3 Schizophrenia Spectrum and Other Psychotic Disorders",
+            "page": 15
+          },
+          {
+            "level": 2,
+            "title": "1.4 Bipolar and Related Disorders",
+            "page": 17
+          },
+          {
+            "level": 2,
+            "title": "1.5 Depressive Disorders",
+            "page": 17
+          },
+          {
+            "level": 2,
+            "title": "1.6 Anxiety Disorders",
+            "page": 18
+          },
+          {
+            "level": 2,
+            "title": "1.7 Obsessive-Compulsive and Related Disorders",
+            "page": 19
+          },
+          {
+            "level": 2,
+            "title": "1.8 Trauma or Stressor-Related Disorders",
+            "page": 19
+          },
+          {
+            "level": 2,
+            "title": "1.9 Dissociative Disorders",
+            "page": 20
+          },
+          {
+            "level": 2,
+            "title": "1.10 Somatic Symptom and Related Disorders",
+            "page": 20
+          },
+          {
+            "level": 2,
+            "title": "1.11 Feeding and Eating Disorders",
+            "page": 21
+          },
+          {
+            "level": 2,
+            "title": "1.12 Elimination Disorders",
+            "page": 21
+          },
+          {
+            "level": 2,
+            "title": "1.13 Sleep-Wake Disorders",
+            "page": 21
+          },
+          {
+            "level": 2,
+            "title": "1.14 Sexual Dysfunctions",
+            "page": 22
+          },
+          {
+            "level": 2,
+            "title": "1.15 Gender Dysphoria",
+            "page": 23
+          },
+          {
+            "level": 2,
+            "title": "1.16 Disruptive, Impulse-Control, and Conduct Disorders",
+            "page": 23
+          },
+          {
+            "level": 2,
+            "title": "1.17 Substance-Related Disorders",
+            "page": 23
+          },
+          {
+            "level": 2,
+            "title": "1.18 Neurocognitive Disorders",
+            "page": 24
+          },
+          {
+            "level": 2,
+            "title": "1.19 Personality Disorders",
+            "page": 25
+          },
+          {
+            "level": 2,
+            "title": "1.20 Paraphilic Disorders and Paraphilia",
+            "page": 25
+          },
+          {
+            "level": 2,
+            "title": "1.21 Other Mental Disorders",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "1.22 Medication-Induced Movement Disorders and Other Adverse Effects of Medication",
+            "page": 26
+          },
+          {
+            "level": 2,
+            "title": "1.23 Other Conditions That May Be a Focus of Clinical Attention",
+            "page": 27
+          },
+          {
+            "level": 2,
+            "title": "1.24 Conditions for Further Study",
+            "page": 27
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 27
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 27
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 27
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Ch 2: Psychiatric History and Mental Status Examination",
+        "slug": "ch02-psychiatric-history-and-mental-status-examinatio",
+        "start": 28,
+        "end": 42,
+        "sections": [
+          {
+            "level": 2,
+            "title": "2.1 Introduction",
+            "page": 28
+          },
+          {
+            "level": 2,
+            "title": "2.2 Psychiatric History",
+            "page": 28
+          },
+          {
+            "level": 2,
+            "title": "2.3 Mental Status",
+            "page": 32
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 32
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 32
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 32
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Ch 3: Medical Assessment and Laboratory Testing in Psychiatry",
+        "slug": "ch03-medical-assessment-and-laboratory-testing-in-psy",
+        "start": 43,
+        "end": 64,
+        "sections": [
+          {
+            "level": 2,
+            "title": "3.1 Neuroendocrine Tests",
+            "page": 43
+          },
+          {
+            "level": 2,
+            "title": "3.2 Renal and Hepatic Tests",
+            "page": 45
+          },
+          {
+            "level": 2,
+            "title": "3.3 Blood Test for Sexually Transmitted Diseases (STDs)",
+            "page": 46
+          },
+          {
+            "level": 2,
+            "title": "3.4 Tests Related to Psychotropic Drugs",
+            "page": 46
+          },
+          {
+            "level": 2,
+            "title": "3.5 Provocation of Panic Attacks With Sodium Lactate",
+            "page": 50
+          },
+          {
+            "level": 2,
+            "title": "3.6 Lumbar Puncture",
+            "page": 51
+          },
+          {
+            "level": 2,
+            "title": "3.7 Urine Testing for Substance Abuse",
+            "page": 51
+          },
+          {
+            "level": 2,
+            "title": "3.8 Screening Tests for Medical Illnesses",
+            "page": 51
+          },
+          {
+            "level": 2,
+            "title": "3.9 Electrophysiology",
+            "page": 52
+          },
+          {
+            "level": 2,
+            "title": "3.10 Drug-Assisted Interview",
+            "page": 62
+          },
+          {
+            "level": 2,
+            "title": "3.11 Biochemical Markers and Pharmacogenomic Testing",
+            "page": 63
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 63
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 63
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 63
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Ch 4: Brain Imaging",
+        "slug": "ch04-brain-imaging",
+        "start": 65,
+        "end": 70,
+        "sections": [
+          {
+            "level": 2,
+            "title": "4.1 Introduction",
+            "page": 65
+          },
+          {
+            "level": 2,
+            "title": "4.2 Uses of Neuroimaging",
+            "page": 65
+          },
+          {
+            "level": 2,
+            "title": "4.3 Brain Imaging Methods",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 66
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 66
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "title": "Ch 5: Major Neurocognitive Disorders",
+        "slug": "ch05-major-neurocognitive-disorders",
+        "start": 71,
+        "end": 99,
+        "sections": [
+          {
+            "level": 2,
+            "title": "5.1 Delirium",
+            "page": 71
+          },
+          {
+            "level": 2,
+            "title": "5.2 Dementia",
+            "page": 82
+          },
+          {
+            "level": 2,
+            "title": "5.3 Dementia of the Alzheimer's Type (DAT)",
+            "page": 90
+          },
+          {
+            "level": 2,
+            "title": "5.4 Vascular Dementia",
+            "page": 93
+          },
+          {
+            "level": 2,
+            "title": "5.5 Frontotemporal Dementia (Pick's Disease)",
+            "page": 94
+          },
+          {
+            "level": 2,
+            "title": "5.6 Huntington's Disease",
+            "page": 95
+          },
+          {
+            "level": 2,
+            "title": "5.7 Parkinson's Disease",
+            "page": 96
+          },
+          {
+            "level": 2,
+            "title": "5.8 Lewy Body Disease",
+            "page": 96
+          },
+          {
+            "level": 2,
+            "title": "5.9 HIV-Related Dementia",
+            "page": 98
+          },
+          {
+            "level": 2,
+            "title": "5.10 Head Trauma-Related Dementia",
+            "page": 99
+          },
+          {
+            "level": 2,
+            "title": "5.11 Substance-Induced Persisting Dementia",
+            "page": 99
+          },
+          {
+            "level": 2,
+            "title": "5.12 Other Dementias",
+            "page": 99
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 99
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 99
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 99
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Ch 6: Major or Minor Neurocognitive Disorder Due to Another Medical Condition (Amnestic Disorder)",
+        "slug": "ch06-major-or-minor-neurocognitive-disorder-due-to-an",
+        "start": 100,
+        "end": 106,
+        "sections": [
+          {
+            "level": 2,
+            "title": "6.1 Introduction",
+            "page": 100
+          },
+          {
+            "level": 2,
+            "title": "6.2 Epidemiology",
+            "page": 100
+          },
+          {
+            "level": 2,
+            "title": "6.3 Etiology",
+            "page": 100
+          },
+          {
+            "level": 2,
+            "title": "6.4 Diagnosis, Signs, and Symptoms",
+            "page": 100
+          },
+          {
+            "level": 2,
+            "title": "6.5 Clinical Features and Subtypes",
+            "page": 101
+          },
+          {
+            "level": 2,
+            "title": "6.6 Pathophysiology",
+            "page": 101
+          },
+          {
+            "level": 2,
+            "title": "6.7 Treatment",
+            "page": 102
+          },
+          {
+            "level": 2,
+            "title": "6.8 Types of Disorders",
+            "page": 102
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 102
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 102
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 102
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "title": "Ch 7: Mental Disorders Due to a General Medical Condition",
+        "slug": "ch07-mental-disorders-due-to-a-general-medical-condit",
+        "start": 107,
+        "end": 127,
+        "sections": [
+          {
+            "level": 2,
+            "title": "7.1 Introduction",
+            "page": 107
+          },
+          {
+            "level": 2,
+            "title": "7.2 Mood Disorder Due to a General Medical Condition",
+            "page": 107
+          },
+          {
+            "level": 2,
+            "title": "7.3 Psychotic Disorder Due to a General Medical Condition",
+            "page": 109
+          },
+          {
+            "level": 2,
+            "title": "7.4 Anxiety Disorder Due to a General Medical Condition",
+            "page": 110
+          },
+          {
+            "level": 2,
+            "title": "7.5 Sleep Disorder Due to a General Medical Condition",
+            "page": 112
+          },
+          {
+            "level": 2,
+            "title": "7.6 Sexual Dysfunction Due to a General Medical Condition",
+            "page": 113
+          },
+          {
+            "level": 2,
+            "title": "7.7 Mental Disorders Due to a General Medical Condition Not Elsewhere Classified",
+            "page": 114
+          },
+          {
+            "level": 2,
+            "title": "7.8 Mental Disorders Due to a General Medical Condition: Specific Conditions",
+            "page": 117
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 117
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 117
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 117
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "title": "Ch 8: Substance-Related and Addictive Disorders",
+        "slug": "ch08-substance-related-and-addictive-disorders",
+        "start": 128,
+        "end": 179,
+        "sections": [
+          {
+            "level": 2,
+            "title": "8.1 Introduction",
+            "page": 128
+          },
+          {
+            "level": 2,
+            "title": "8.2 Terminology",
+            "page": 129
+          },
+          {
+            "level": 2,
+            "title": "8.3 Evaluation",
+            "page": 131
+          },
+          {
+            "level": 2,
+            "title": "8.4 Alcohol-Related Disorders",
+            "page": 134
+          },
+          {
+            "level": 2,
+            "title": "8.5 Opioid-Related Disorders",
+            "page": 150
+          },
+          {
+            "level": 2,
+            "title": "8.6 Sedative-, Hypnotic- and Anxiolytic-Related Disorders",
+            "page": 155
+          },
+          {
+            "level": 2,
+            "title": "8.7 Stimulant-Related Disorders: Amphetamines and Cocaine",
+            "page": 160
+          },
+          {
+            "level": 2,
+            "title": "8.8 Cannabis-Related Disorders",
+            "page": 165
+          },
+          {
+            "level": 2,
+            "title": "8.9 Hallucinogen-Related Disorders (Including Phencyclidine and Ketamine)",
+            "page": 167
+          },
+          {
+            "level": 2,
+            "title": "8.10 Inhalant-Related Disorders",
+            "page": 173
+          },
+          {
+            "level": 2,
+            "title": "8.11 Caffeine-Related Disorders",
+            "page": 174
+          },
+          {
+            "level": 2,
+            "title": "8.12 Tobacco-Related Disorders",
+            "page": 174
+          },
+          {
+            "level": 2,
+            "title": "8.13 Other (or Unknown) Substance-Related Disorders",
+            "page": 176
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 176
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 176
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 176
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "title": "Ch 9: Schizophrenia Spectrum and Other Psychotic Disorders",
+        "slug": "ch09-schizophrenia-spectrum-and-other-psychotic-disor",
+        "start": 180,
+        "end": 200,
+        "sections": [
+          {
+            "level": 2,
+            "title": "9.1 Introduction",
+            "page": 180
+          },
+          {
+            "level": 2,
+            "title": "9.2 Epidemiology",
+            "page": 180
+          },
+          {
+            "level": 2,
+            "title": "9.3 Etiology",
+            "page": 181
+          },
+          {
+            "level": 2,
+            "title": "9.4 Diagnosis, Signs, and Symptoms",
+            "page": 184
+          },
+          {
+            "level": 2,
+            "title": "9.5 Types",
+            "page": 186
+          },
+          {
+            "level": 2,
+            "title": "9.6 Laboratory and Psychological Tests",
+            "page": 188
+          },
+          {
+            "level": 2,
+            "title": "9.7 Pathophysiology",
+            "page": 189
+          },
+          {
+            "level": 2,
+            "title": "9.8 Psychodynamic Factors",
+            "page": 190
+          },
+          {
+            "level": 2,
+            "title": "9.9 Differential Diagnosis",
+            "page": 190
+          },
+          {
+            "level": 2,
+            "title": "9.10 Course and Prognosis",
+            "page": 193
+          },
+          {
+            "level": 2,
+            "title": "9.11 Treatment",
+            "page": 194
+          },
+          {
+            "level": 2,
+            "title": "9.12 Interviewing Techniques",
+            "page": 199
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 199
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 199
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 199
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "title": "Ch 10: Schizophreniform, Schizoaffective, Delusional, and Other Psychotic Disorders",
+        "slug": "ch10-schizophreniform-schizoaffective-delusional-and",
+        "start": 201,
+        "end": 218,
+        "sections": [
+          {
+            "level": 2,
+            "title": "10.1 Schizophreniform Disorder",
+            "page": 201
+          },
+          {
+            "level": 2,
+            "title": "10.2 Schizoaffective Disorder",
+            "page": 202
+          },
+          {
+            "level": 2,
+            "title": "10.3 Delusional Disorder",
+            "page": 204
+          },
+          {
+            "level": 2,
+            "title": "10.4 Brief Psychotic Disorder",
+            "page": 210
+          },
+          {
+            "level": 2,
+            "title": "10.5 Shared Psychotic Disorder",
+            "page": 212
+          },
+          {
+            "level": 2,
+            "title": "10.6 Psychotic Disorder Not Otherwise Specified",
+            "page": 213
+          },
+          {
+            "level": 2,
+            "title": "10.7 Catatonic Disorder",
+            "page": 214
+          },
+          {
+            "level": 2,
+            "title": "10.8 Culture-Bound Syndromes",
+            "page": 215
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 215
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 215
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 215
+          }
+        ]
+      },
+      {
+        "num": 11,
+        "title": "Ch 11: Mood Disorders",
+        "slug": "ch11-mood-disorders",
+        "start": 219,
+        "end": 249,
+        "sections": [
+          {
+            "level": 2,
+            "title": "11.1 Introduction",
+            "page": 219
+          },
+          {
+            "level": 2,
+            "title": "11.2 Epidemiology",
+            "page": 219
+          },
+          {
+            "level": 2,
+            "title": "11.3 Etiology",
+            "page": 220
+          },
+          {
+            "level": 2,
+            "title": "11.4 Laboratory, Brain Imaging, and Psychological Tests",
+            "page": 222
+          },
+          {
+            "level": 2,
+            "title": "11.5 Bipolar Disorder and the Clinical Mood Syndromes",
+            "page": 223
+          },
+          {
+            "level": 2,
+            "title": "11.6 Differential Diagnosis",
+            "page": 230
+          },
+          {
+            "level": 2,
+            "title": "11.7 Course and Prognosis",
+            "page": 236
+          },
+          {
+            "level": 2,
+            "title": "11.8 Treatment",
+            "page": 236
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 236
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 236
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 236
+          }
+        ]
+      },
+      {
+        "num": 12,
+        "title": "Ch 12: Anxiety Disorders",
+        "slug": "ch12-anxiety-disorders",
+        "start": 250,
+        "end": 273,
+        "sections": [
+          {
+            "level": 2,
+            "title": "12.1 Introduction",
+            "page": 250
+          },
+          {
+            "level": 2,
+            "title": "12.2 Classification",
+            "page": 250
+          },
+          {
+            "level": 2,
+            "title": "12.3 Epidemiology",
+            "page": 261
+          },
+          {
+            "level": 2,
+            "title": "12.4 Etiology",
+            "page": 262
+          },
+          {
+            "level": 2,
+            "title": "12.5 Psychological Tests",
+            "page": 263
+          },
+          {
+            "level": 2,
+            "title": "12.6 Laboratory Tests",
+            "page": 264
+          },
+          {
+            "level": 2,
+            "title": "12.7 Pathophysiology and Brain-Imaging Studies",
+            "page": 264
+          },
+          {
+            "level": 2,
+            "title": "12.8 Differential Diagnosis",
+            "page": 265
+          },
+          {
+            "level": 2,
+            "title": "12.9 Course and Prognosis",
+            "page": 265
+          },
+          {
+            "level": 2,
+            "title": "12.10 Treatment",
+            "page": 267
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 267
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 267
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 267
+          }
+        ]
+      },
+      {
+        "num": 13,
+        "title": "Ch 13: Obsessive-Compulsive and Related Disorders",
+        "slug": "ch13-obsessive-compulsive-and-related-disorders",
+        "start": 274,
+        "end": 289,
+        "sections": [
+          {
+            "level": 2,
+            "title": "13.1 Obsessive-Compulsive Disorder",
+            "page": 274
+          },
+          {
+            "level": 2,
+            "title": "13.2 Obsessive-Compulsive or Related Disorder Due to Another Medical Condition",
+            "page": 282
+          },
+          {
+            "level": 2,
+            "title": "13.3 Substance-Induced Obsessive-Compulsive or Related Disorder",
+            "page": 282
+          },
+          {
+            "level": 2,
+            "title": "13.4 Other Specified Obsessive-Compulsive or Related Disorder",
+            "page": 282
+          },
+          {
+            "level": 2,
+            "title": "13.5 Hoarding Disorder",
+            "page": 284
+          },
+          {
+            "level": 2,
+            "title": "13.6 Hair-Pulling Disorder (Trichotillomania)",
+            "page": 286
+          },
+          {
+            "level": 2,
+            "title": "13.7 Excoriation (Skin-Picking) Disorder",
+            "page": 287
+          },
+          {
+            "level": 2,
+            "title": "13.8 Factitious Dermatitis",
+            "page": 289
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 289
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 289
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 289
+          }
+        ]
+      },
+      {
+        "num": 14,
+        "title": "Ch 14: Trauma- and Stressor-Related Disorders",
+        "slug": "ch14-trauma-and-stressor-related-disorders",
+        "start": 290,
+        "end": 301,
+        "sections": [
+          {
+            "level": 2,
+            "title": "14.1 Posttraumatic Stress Disorder and Acute Stress Disorder",
+            "page": 290
+          },
+          {
+            "level": 2,
+            "title": "14.2 Unspecified Trauma- or Stressor-Related Disorder",
+            "page": 296
+          },
+          {
+            "level": 2,
+            "title": "14.3 Adjustment Disorders",
+            "page": 297
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 297
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 297
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 297
+          }
+        ]
+      },
+      {
+        "num": 15,
+        "title": "Ch 15: Dissociative Disorders",
+        "slug": "ch15-dissociative-disorders",
+        "start": 302,
+        "end": 317,
+        "sections": [
+          {
+            "level": 2,
+            "title": "15.1 General Introduction",
+            "page": 302
+          },
+          {
+            "level": 2,
+            "title": "15.2 Dissociative Amnesia",
+            "page": 302
+          },
+          {
+            "level": 2,
+            "title": "15.3 Dissociative Fugue",
+            "page": 305
+          },
+          {
+            "level": 2,
+            "title": "15.4 Dissociative Identity Disorder",
+            "page": 307
+          },
+          {
+            "level": 2,
+            "title": "15.5 Depersonalization/Derealization Disorder",
+            "page": 311
+          },
+          {
+            "level": 2,
+            "title": "15.6 Other Specified or Unspecified Dissociative Disorder",
+            "page": 314
+          },
+          {
+            "level": 2,
+            "title": "15.7 Summary of the Dissociative Disorders (Table 15-11)",
+            "page": 315
+          },
+          {
+            "level": 2,
+            "title": "Key terms",
+            "page": 315
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes",
+            "page": 315
+          },
+          {
+            "level": 2,
+            "title": "Exam angles",
+            "page": 315
+          }
+        ]
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",

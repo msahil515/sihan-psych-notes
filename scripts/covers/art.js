@@ -443,6 +443,34 @@
     imprint(ctx, X0, 1160, hex(mint, 0.55));
   };
 
+  // Kaplan & Sadock's Pocket Handbook: a fan of ward-round index cards (history, MSE, diagnosis, treatment) under a pulse line
+  B["kaplan-sadock-pocket"] = function (ctx, R) {
+    var navy = "#0b1d3a", ivory = "#f6efe2", red = "#e5484d", sky = "#7cc4ff";
+    fillBg(ctx, "#163a6b", "#050c1a", 400, 640);
+    var tabs = ["History", "MSE", "Diagnosis", "Treatment"], cols = ["#7cc4ff", "#ffd166", "#ff8fa3", "#7be0b0"];
+    for (var i = 0; i < 4; i++) {
+      ctx.save(); ctx.translate(400, 980); ctx.rotate(-0.36 + i * 0.24);
+      ctx.shadowColor = "rgba(0,0,0,.45)"; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
+      ctx.fillStyle = ivory; ctx.beginPath(); ctx.roundRect(-150, -440, 300, 400, 16); ctx.fill();
+      ctx.shadowColor = "transparent";
+      ctx.fillStyle = cols[i]; ctx.beginPath(); ctx.roundRect(-146, -478, 124, 46, [12, 12, 0, 0]); ctx.fill();
+      ctx.fillStyle = navy; ctx.textAlign = "center"; setFont(ctx, 700, 17, "'Avenir Next'"); ctx.letterSpacing = "0px";
+      ctx.fillText(tabs[i], -84, -448);
+      ctx.strokeStyle = "rgba(11,29,58,.16)"; ctx.lineWidth = 2;
+      for (var l = 0; l < 9; l++) { ctx.beginPath(); ctx.moveTo(-122, -380 + l * 36); ctx.lineTo(122 - R() * 70, -380 + l * 36); ctx.stroke(); }
+      ctx.restore();
+    }
+    // the pulse line across the cards
+    var y0 = 456; ctx.strokeStyle = red; ctx.lineWidth = 6; ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(60, y0);
+    [[250, y0], [285, y0 - 26], [310, y0 + 18], [345, y0 - 76], [380, y0 + 70], [410, y0], [560, y0], [585, y0 - 30], [610, y0], [740, y0]]
+      .forEach(function (p) { ctx.lineTo(p[0], p[1]); });
+    glowDot(ctx, 345, y0 - 76, 60, red, 0.35); ctx.stroke();
+    caps(ctx, "Kaplan & Sadock's", { x: X0, y: 150, w: X1 - X0, weight: 700, max: 30, family: "'Avenir Next'", color: sky, track: 0.24, lines: 1 });
+    text(ctx, "Pocket Handbook of Clinical Psychiatry", { x: X0, y: 214, w: X1 - X0, weight: 800, max: 68, family: "'Avenir Next'", color: "#fff", lines: 3, lh: 1.04, track: -0.01 });
+    caps(ctx, "6th edition  ·  Sadock, Ahmad, Sadock", { x: X0, y: 1092, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: hex(ivory, 0.85), lines: 1 });
+    imprint(ctx, X0, 1150, hex(ivory, 0.55));
+  };
+
   // Statistics: a histogram under its curve
   B["statistics-research"] = function (ctx, R) {
     var slate = "#1e2b47", cream = "#f2ead9", orange = "#ff8a4c";
