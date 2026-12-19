@@ -294,10 +294,10 @@
     for (var s = 0; s < 3; s++) ctx.strokeRect(L - 60 - s * 20, base - 18 + s * 22, Rr - L + 120 + s * 40, 22);
     glowDot(ctx, 400, top - 70, 70, gold, 0.35);
     caps(ctx, "India", { x: X0, y: 116, w: 300, weight: 700, max: 26, family: "'Avenir Next'", color: gold, track: 0.4 });
-    var y = text(ctx, "Key Acts & Law", { x: X0, y: 214, w: X1 - X0, weight: 700, max: 96, family: "Baskerville", color: cream, lines: 2, lh: 1 });
-    text(ctx, "Mental health law and the bodies that run it", { x: X0, y: y + 44, w: X1 - X0, weight: 400, max: 30, family: "Baskerville", style: "italic", color: hex(cream, 0.8), lines: 2, lh: 1.2 });
+    var y = text(ctx, "Mental Health Law & Ethics", { x: X0, y: 214, w: X1 - X0, weight: 700, max: 96, family: "Baskerville", color: cream, lines: 2, lh: 1 });
+    text(ctx, "Rights, Acts and codes of conduct, from the official texts", { x: X0, y: y + 44, w: X1 - X0, weight: 400, max: 30, family: "Baskerville", style: "italic", color: hex(cream, 0.8), lines: 2, lh: 1.2 });
     rule(ctx, X0, 1100, X1 - X0, hex(gold, 0.6), 2);
-    caps(ctx, "MHCA 2017  ·  RPwD 2016  ·  RCI Act", { x: X0, y: 1146, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: gold, lines: 1 });
+    caps(ctx, "MHCA  ·  RPwD  ·  JJ  ·  POCSO  ·  RCI  ·  APA", { x: X0, y: 1146, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: gold, lines: 1 });
   };
 
   // Eysenck & Keane: the mind as a maze of paths

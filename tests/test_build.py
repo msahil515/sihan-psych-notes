@@ -6,7 +6,7 @@ import json, re, subprocess, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 NOTES = ROOT / "notes"
-EXPECT = {"who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 1, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15}
+EXPECT = {"who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
 
 fails = []
 def check(name, cond, detail=""):
@@ -41,7 +41,7 @@ if (DOCS / "index.html").exists():
     # old versions of replaced books are kept on the hidden Archive shelf, flagged so the app hides them
     man = json.load(open(NOTES / "manifest.json"))
     arch = [k for k, v in man.items() if v.get("archive")]
-    check("archive shelf holds the old Pinel and Schultz", set(arch) == {"archive-pinel-biopsychology", "archive-schultz-personality"}, f"{arch}")
+    check("archive shelf holds the old Pinel, Schultz and Key Acts", set(arch) == {"archive-pinel-biopsychology", "archive-schultz-personality", "archive-key-acts-law"}, f"{arch}")
     check("archive books flagged in the app payload", all(re.search(r'"key": "%s"[^{}]*"archive": true' % k, html) for k in arch) and html.count('"archive": true') == len(arch))
 
 # manifest validity

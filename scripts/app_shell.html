@@ -1142,7 +1142,8 @@ const THEME={
   "rml-study-material":{c:"163,230,53",cl:"77,124,15",ic:"🏛️"},
   "sgt-study-material":{c:"251,146,60",cl:"194,65,12",ic:"🎓"},
   "archive-pinel-biopsychology":{c:"251,191,114",cl:"176,116,18",ic:"🗄️"},
-  "archive-schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🗄️"}
+  "archive-schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🗄️"},
+  "archive-key-acts-law":{c:"217,179,95",cl:"118,24,42",ic:"🗄️"}
 };
 const FALLBACK={c:"91,156,255",cl:"61,111,208",ic:"📘"};
 const meta=k=>THEME[k]||FALLBACK;
@@ -1383,7 +1384,7 @@ function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0
 // cover colours: each book's own, dark enough for white type (the six that shared the blue fallback get their own)
 const COVER={"barlow-durand-abnormal":"142,68,173","cognitive-eysenck-keane":"29,78,216","counselling-sharf":"21,128,61",
   "singh-research-methods":"180,83,9","key-acts-law":"87,83,78","amity":"161,98,7",
-  "archive-pinel-biopsychology":"92,92,98","archive-schultz-personality":"92,92,98"};
+  "archive-pinel-biopsychology":"92,92,98","archive-schultz-personality":"92,92,98","archive-key-acts-law":"92,92,98"};
 function coverHTML(b,s){
   const m=meta(b.key),lw=Math.max(...b.subject.split(/\s+/).map(w=>w.length));
   const bar=s&&s.started?`<span class="pbar${s.done===s.n?' done':''}"><b style="width:${Math.max(4,s.pct)}%"></b></span>`:'';
