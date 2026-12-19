@@ -371,6 +371,41 @@
     roundel(ctx, 664, 1092, 60, "6th", peach, green);
   };
 
+  // WHO Prevention of Mental Disorders: a crowd of dots inside three rings, universal (everyone), selective (a group
+  // at risk) and indicated (the few with early signs), the report's own way of sorting prevention
+  B["who-prevention"] = function (ctx, R) {
+    var deep = "#06283d", sea = "#0e6b73", mint = "#5eead4", sand = "#ffd59e", coral = "#ff8a6b";
+    fillBg(ctx, "#0f4c5c", "#031722", 420, 700);
+    var cx = 470, cy = 720, rings = [[300, mint, "UNIVERSAL"], [190, sand, "SELECTIVE"], [92, coral, "INDICATED"]];
+    rings.forEach(function (g, i) {
+      ctx.fillStyle = hex(g[1], 0.07 + i * 0.05); ctx.beginPath(); ctx.arc(cx, cy, g[0], 0, 7); ctx.fill();
+      ctx.strokeStyle = hex(g[1], 0.85); ctx.lineWidth = 4; ctx.setLineDash(i === 0 ? [] : [14, 10]);
+      ctx.beginPath(); ctx.arc(cx, cy, g[0], 0, 7); ctx.stroke();
+    });
+    ctx.setLineDash([]);
+    for (var k = 0; k < 420; k++) { // the population: denser at the core
+      var a = R() * 6.283, d = Math.sqrt(R()) * 330, x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d;
+      if (y < 470 || y > 1050 || x < 40 || x > 790) continue;
+      var c = d < 92 ? coral : d < 190 ? sand : d < 300 ? mint : "#cfe8ea";
+      ctx.fillStyle = hex(c, d < 300 ? 0.95 : 0.4); ctx.beginPath(); ctx.arc(x, y, d < 92 ? 6 : 4.5, 0, 7); ctx.fill();
+    }
+    glowDot(ctx, cx, cy, 70, coral, 0.3);
+    rings.forEach(function (g, i) { // each label on a dark pill sitting on its ring's top edge
+      var ly = cy - g[0];
+      ctx.fillStyle = hex(deep, 0.92); ctx.beginPath(); ctx.roundRect(cx - 82, ly - 19, 164, 38, 19); ctx.fill();
+      ctx.strokeStyle = hex(g[1], 0.9); ctx.lineWidth = 2; ctx.stroke();
+      caps(ctx, g[2], { x: cx - 82, y: ly + 7, w: 164, weight: 700, max: 17, family: "'Avenir Next'", color: g[1], track: 0.24, lines: 1, align: "center" });
+    });
+    caps(ctx, "World Health Organization", { x: X0, y: 140, w: X1 - X0, weight: 700, max: 26, family: "'Avenir Next'", color: mint, track: 0.22, lines: 1 });
+    var y = text(ctx, "Prevention of Mental Disorders", { x: X0, y: 214, w: X1 - X0, weight: 700, max: 70, family: "Optima", color: "#fff", lines: 2, lh: 1.02 });
+    text(ctx, "Effective Interventions and Policy Options", { x: X0, y: y + 30, w: X1 - X0, weight: 400, max: 30, family: "Optima", style: "italic", color: hex("#ffffff", 0.82), lines: 2 });
+    caps(ctx, "Summary Report  ·  Geneva", { x: X0, y: 1118, w: 440, weight: 600, max: 21, family: "'Avenir Next'", color: hex(sand, 0.9), track: 0.22, lines: 1 });
+    imprint(ctx, X0, 1160, hex("#ffffff", 0.5));
+    ctx.save(); ctx.shadowColor = "rgba(0,0,0,.35)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6; // year badge (roundel() takes ordinals only)
+    ctx.fillStyle = mint; ctx.beginPath(); ctx.arc(664, 1092, 60, 0, 7); ctx.fill(); ctx.restore();
+    ctx.fillStyle = deep; ctx.textAlign = "center"; setFont(ctx, 800, 34, "'Avenir Next'"); ctx.fillText("2004", 664, 1104); ctx.textAlign = "left";
+  };
+
   // Barlow & Durand: steady waves that come apart, the normal-to-abnormal continuum
   B["barlow-durand-abnormal"] = function (ctx, R) {
     var bg1 = "#2c1150", bg2 = "#0c0418", teal = "#4fd8c8", pink = "#ff4f9e", panel = "#c2185b";

@@ -1136,6 +1136,7 @@ const THEME={
   "statistics-research":{c:"96,165,250",cl:"37,99,235",ic:"📊"},
   "icd11-cddr":{c:"45,212,191",cl:"15,118,110",ic:"🌐"},
   "kaplan-sadock-pocket":{c:"124,196,255",cl:"22,58,107",ic:"🩺"},
+  "who-prevention":{c:"94,234,212",cl:"17,94,89",ic:"🛡️"},
   "dsm5tr-exam-cut":{c:"248,113,113",cl:"185,28,28",ic:"📕"},
   "psycho-didi":{c:"244,114,182",cl:"190,24,93",ic:"📝"},
   "rml-study-material":{c:"163,230,53",cl:"77,124,15",ic:"🏛️"},
@@ -1376,7 +1377,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 const SHELVES=[
   ['Psychopathology',['fish-psychopathology','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','kaplan-sadock-pocket','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
-  ['Therapy, methods and law',['counselling-sharf','singh-research-methods','statistics-research','key-acts-law']],
+  ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
 function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0]:ARCH.has(key)?'Old version':SHELVES[SHELVES.length-1][0];}
 // cover colours: each book's own, dark enough for white type (the six that shared the blue fallback get their own)
