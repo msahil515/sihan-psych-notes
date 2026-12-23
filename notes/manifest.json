@@ -8296,6 +8296,199 @@
       }
     ]
   },
+  "ksph-text": {
+    "title": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry, the Real Book, Word for Word (Sadock, Ahmad and Sadock, 6th edition, 2019)",
+    "subject": "Kaplan & Sadock's Pocket, full text",
+    "pages": 831,
+    "locked": "ksph-text-9c7a830744.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, copyright page and contents",
+        "start": ""
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": ""
+      },
+      {
+        "num": 1,
+        "title": "Classification in Psychiatry",
+        "start": "1"
+      },
+      {
+        "num": 2,
+        "title": "Psychiatric History and Mental Status Examination",
+        "start": "14"
+      },
+      {
+        "num": 3,
+        "title": "Medical Assessment and Laboratory Testing in Psychiatry",
+        "start": "26"
+      },
+      {
+        "num": 4,
+        "title": "Brain Imaging",
+        "start": "43"
+      },
+      {
+        "num": 5,
+        "title": "Major Neurocognitive Disorders",
+        "start": "48"
+      },
+      {
+        "num": 6,
+        "title": "Major or Minor Neurocognitive Disorder Due to Another Medical Condition (Amnestic Disorder)",
+        "start": "71"
+      },
+      {
+        "num": 7,
+        "title": "Mental Disorders Due to a General Medical Condition",
+        "start": "77"
+      },
+      {
+        "num": 8,
+        "title": "Substance-Related and Addictive Disorders",
+        "start": "94"
+      },
+      {
+        "num": 9,
+        "title": "Schizophrenia Spectrum and Other Psychotic Disorders",
+        "start": "135"
+      },
+      {
+        "num": 10,
+        "title": "Schizophreniform, Schizoaffective, Delusional, and Other Psychotic Disorders",
+        "start": "152"
+      },
+      {
+        "num": 11,
+        "title": "Mood Disorders",
+        "start": "167"
+      },
+      {
+        "num": 12,
+        "title": "Anxiety Disorders",
+        "start": "192"
+      },
+      {
+        "num": 13,
+        "title": "Obsessive–Compulsive and Related Disorders",
+        "start": "210"
+      },
+      {
+        "num": 14,
+        "title": "Trauma-and Stressor-Related Disorders",
+        "start": "223"
+      },
+      {
+        "num": 15,
+        "title": "Dissociative Disorders",
+        "start": "232"
+      },
+      {
+        "num": 16,
+        "title": "Somatic Symptom and Related Disorders",
+        "start": "245"
+      },
+      {
+        "num": 17,
+        "title": "Personality Disorders",
+        "start": "259"
+      },
+      {
+        "num": 18,
+        "title": "Sexual Dysfunction and Gender Dysphoria",
+        "start": "283"
+      },
+      {
+        "num": 19,
+        "title": "Feeding and Eating Disorders",
+        "start": "304"
+      },
+      {
+        "num": 20,
+        "title": "Obesity and Metabolic Syndrome",
+        "start": "314"
+      },
+      {
+        "num": 21,
+        "title": "Normal Sleep and Sleep–Wake Disorders",
+        "start": "328"
+      },
+      {
+        "num": 22,
+        "title": "Disruptive, Impulse-Control, and Conduct Disorders",
+        "start": "343"
+      },
+      {
+        "num": 23,
+        "title": "Psychosomatic Medicine",
+        "start": "347"
+      },
+      {
+        "num": 24,
+        "title": "Suicide, Violence, and Emergency Psychiatric Medicine",
+        "start": "359"
+      },
+      {
+        "num": 25,
+        "title": "Child Psychiatry",
+        "start": "377"
+      },
+      {
+        "num": 26,
+        "title": "Geriatric Psychiatry",
+        "start": "417"
+      },
+      {
+        "num": 27,
+        "title": "End-of-Life Care Issues",
+        "start": "432"
+      },
+      {
+        "num": 28,
+        "title": "Psychotherapies",
+        "start": "440"
+      },
+      {
+        "num": 29,
+        "title": "Psychopharmacological Treatment and Nutritional Supplements",
+        "start": "455"
+      },
+      {
+        "num": 30,
+        "title": "Brain Stimulation Therapies",
+        "start": "540"
+      },
+      {
+        "num": 31,
+        "title": "Forensic Psychiatry and Ethics in Psychiatry",
+        "start": "545"
+      },
+      {
+        "num": 32,
+        "title": "Medication-Induced Movement Disorders",
+        "start": "555"
+      },
+      {
+        "num": "G",
+        "title": "Glossary of Signs and Symptoms",
+        "start": ""
+      },
+      {
+        "num": "Ix",
+        "title": "Index",
+        "start": ""
+      },
+      {
+        "num": "Au",
+        "title": "About the Authors",
+        "start": ""
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",

@@ -536,9 +536,9 @@
   };
 
   // Kaplan & Sadock's Pocket Handbook: a fan of ward-round index cards (history, MSE, diagnosis, treatment) under a pulse line
-  B["kaplan-sadock-pocket"] = function (ctx, R) {
-    var navy = "#0b1d3a", ivory = "#f6efe2", red = "#e5484d", sky = "#7cc4ff";
-    fillBg(ctx, "#163a6b", "#050c1a", 400, 640);
+  function ksphCover(top, deep, red, full) { return function (ctx, R) {
+    var navy = "#0b1d3a", ivory = "#f6efe2", sky = "#7cc4ff";
+    fillBg(ctx, top, deep, 400, 640);
     var tabs = ["History", "MSE", "Diagnosis", "Treatment"], cols = ["#7cc4ff", "#ffd166", "#ff8fa3", "#7be0b0"];
     for (var i = 0; i < 4; i++) {
       ctx.save(); ctx.translate(400, 980); ctx.rotate(-0.36 + i * 0.24);
@@ -561,7 +561,11 @@
     text(ctx, "Pocket Handbook of Clinical Psychiatry", { x: X0, y: 214, w: X1 - X0, weight: 800, max: 68, family: "'Avenir Next'", color: "#fff", lines: 3, lh: 1.04, track: -0.01 });
     caps(ctx, "6th edition  ·  Sadock, Ahmad, Sadock", { x: X0, y: 1092, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: hex(ivory, 0.85), lines: 1 });
     imprint(ctx, X0, 1150, hex(ivory, 0.55));
-  };
+    if (full) caps(ctx, "The full text, word for word", { x: X0, y: 1046, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: "#ffd27a", track: 0.14 });
+  }; }
+  B["kaplan-sadock-pocket"] = ksphCover("#163a6b", "#050c1a", "#e5484d");
+  // the real Pocket Handbook text: the same cards in a brighter blue
+  B["ksph-text"] = ksphCover("#1b5fa8", "#050f24", "#ffd27a", true);
 
   // Statistics: a histogram under its curve
   B["statistics-research"] = function (ctx, R) {

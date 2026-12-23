@@ -313,6 +313,13 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd .rb-m{padding-left:2em;margin:.45em 0}
 .cd .rb-m.l1{margin-left:1.6em}
 .cd .rb-m.l2{margin-left:3.2em}
+.cd .rb-m.l3{margin-left:4.6em}
+.cd .rb-m.l4{margin-left:6em}
+.cd .rb-in{padding-left:1.1em}
+.cd td .rb-m{padding-left:1.4em;margin-left:0!important}
+.cd td .rb-m .m{min-width:1.4em;margin-left:-1.4em}
+@media(min-width:720px){.cd .wide td .rb-m{padding-left:.9em}.cd .wide td .rb-m .m{min-width:.9em;margin-left:-.9em}.cd .wide .rb-in{padding-left:.5em}.cd .wide.tight :is(td,th){font-size:.72em!important;padding:.3em!important}.cd .wide.tight :is(td,th),.cd .wide.tight p{hyphens:auto!important;-webkit-hyphens:auto!important}.cd .wide.tiny :is(td,th){font-size:.64em!important;padding:.3em .2em!important}.cd .wide.tight .rb-in{padding-left:0}}
+@media(max-width:719px){.cd .rb-m.l1{margin-left:.9em}.cd .rb-m.l2{margin-left:1.8em}.cd .rb-m.l3{margin-left:2.7em}.cd .rb-m.l4{margin-left:3.6em}}
 .cd .rb-m .m{display:inline-block;min-width:2em;margin-left:-2em}
 .cd .rb-by{text-align:right;font-size:.92em}
 .cd p>img{display:block;max-width:100%;height:auto;margin:1.2em auto .4em;border-radius:8px;background:#fff}
@@ -1191,6 +1198,7 @@ const THEME={
   "fish-psychopathology":{c:"56,189,248",cl:"3,105,161",ic:"🔎"},
   "fish-text":{c:"125,211,252",cl:"2,82,128",ic:"🔎"},
   "sims-text":{c:"125,211,252",cl:"2,82,128",ic:"🪞"},
+  "ksph-text":{c:"125,211,252",cl:"2,82,128",ic:"🩺"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
@@ -1501,7 +1509,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
