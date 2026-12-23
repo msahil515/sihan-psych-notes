@@ -258,6 +258,27 @@
     imprint(ctx, X0, 1150, ice);
   };
 
+  // Tripathi: an answer sheet, one bubble filled in each row
+  B["tripathi-text"] = function (ctx, R) {
+    var ink = "#0c3b3a", bg = "#dff3ec", hot = "#e8553d", fill = [2, 0, 3, 1, 2, 1], L = "ABCD";
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = ink; ctx.fillRect(0, 560, W, H - 560);
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.letterSpacing = "0px";
+    for (var r = 0; r < 6; r++) for (var c = 0; c < 4; c++) {
+      var x = 268 + c * 142, y = 640 + r * 82, on = fill[r] === c;
+      if (!c) { ctx.fillStyle = hex(bg, 0.6); ctx.font = "600 30px Futura"; ctx.fillText(r + 1, 130, y + 2); }
+      ctx.beginPath(); ctx.arc(x, y, 31, 0, 7);
+      if (on) { ctx.fillStyle = hot; ctx.fill(); } else { ctx.strokeStyle = hex(bg, 0.55); ctx.lineWidth = 3; ctx.stroke(); }
+      ctx.fillStyle = on ? "#fff" : hex(bg, 0.75); ctx.font = "600 28px Futura"; ctx.fillText(L[c], x, y + 2);
+    }
+    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    caps(ctx, "Praveen Tripathi", { x: X0, y: 116, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: ink, track: 0.2, lines: 1 });
+    rule(ctx, X0, 142, X1 - X0, ink, 4);
+    text(ctx, "Review of\nPsychiatry", { x: X0, y: 256, w: X1 - X0, weight: 700, max: 112, family: "Futura", color: ink, lines: 2, lh: 1.0, breaks: true, track: -0.02 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 480, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: hot, track: 0.12, lines: 1 });
+    imprint(ctx, X0, 1150, bg);
+  };
+
   // Richards: a card index, one card behind the other with its letter on the tab
   B["richards-text"] = function (ctx, R) {
     var ink = "#1c2340", bg = "#f3c343", cols = ["#d9482f", "#f7f1e3", "#2b6c8f", "#f7f1e3", "#1f8a70", "#f7f1e3", "#1c2340"], L = ["A", "E", "I", "M", "P", "S", "Z"];

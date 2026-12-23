@@ -8489,6 +8489,200 @@
       }
     ]
   },
+  "tripathi-text": {
+    "title": "Review of Psychiatry, the Real Book, Word for Word (Praveen Tripathi, 2016)",
+    "subject": "Review of Psychiatry, full text",
+    "pages": 136,
+    "locked": "tripathi-text-9b3511297c.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright page",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "F",
+        "title": "Foreword",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "A",
+        "title": "Acknowledgments",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "C",
+        "title": "Contents",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "1",
+        "title": "Basics",
+        "start": 1,
+        "part": "Chapter 1: Basics"
+      },
+      {
+        "num": "1Q",
+        "title": "Basics: questions and answers",
+        "start": 5,
+        "part": "Chapter 1: Basics"
+      },
+      {
+        "num": "2",
+        "title": "Schizophrenia Spectrum and Other Psychotic Disorders",
+        "start": 10,
+        "part": "Chapter 2: Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": "2Q",
+        "title": "Schizophrenia Spectrum and Other Psychotic Disorders: questions and answers",
+        "start": 18,
+        "part": "Chapter 2: Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": "3",
+        "title": "Mood Disorders",
+        "start": 27,
+        "part": "Chapter 3: Mood Disorders"
+      },
+      {
+        "num": "3Q",
+        "title": "Mood Disorders: questions and answers",
+        "start": 34,
+        "part": "Chapter 3: Mood Disorders"
+      },
+      {
+        "num": "4",
+        "title": "Neurotic, Stress Related and Somatoform Disorders",
+        "start": 43,
+        "part": "Chapter 4: Neurotic, Stress Related and Somatoform Disorders"
+      },
+      {
+        "num": "4Q",
+        "title": "Neurotic, Stress Related and Somatoform Disorders: questions and answers",
+        "start": 51,
+        "part": "Chapter 4: Neurotic, Stress Related and Somatoform Disorders"
+      },
+      {
+        "num": "5",
+        "title": "Substance Related and Addictive Disorders",
+        "start": 63,
+        "part": "Chapter 5: Substance Related and Addictive Disorders"
+      },
+      {
+        "num": "5Q",
+        "title": "Substance Related and Addictive Disorders: questions and answers",
+        "start": 71,
+        "part": "Chapter 5: Substance Related and Addictive Disorders"
+      },
+      {
+        "num": "6",
+        "title": "Organic Mental Disorders",
+        "start": 78,
+        "part": "Chapter 6: Organic Mental Disorders"
+      },
+      {
+        "num": "6Q",
+        "title": "Organic Mental Disorders: questions and answers",
+        "start": 83,
+        "part": "Chapter 6: Organic Mental Disorders"
+      },
+      {
+        "num": "7",
+        "title": "Personality Disorders",
+        "start": 89,
+        "part": "Chapter 7: Personality Disorders"
+      },
+      {
+        "num": "7Q",
+        "title": "Personality Disorders: questions and answers",
+        "start": 91,
+        "part": "Chapter 7: Personality Disorders"
+      },
+      {
+        "num": "8",
+        "title": "Eating Disorders",
+        "start": 95,
+        "part": "Chapter 8: Eating Disorders"
+      },
+      {
+        "num": "8Q",
+        "title": "Eating Disorders: questions and answers",
+        "start": 96,
+        "part": "Chapter 8: Eating Disorders"
+      },
+      {
+        "num": "9",
+        "title": "Sleep Disorders",
+        "start": 98,
+        "part": "Chapter 9: Sleep Disorders"
+      },
+      {
+        "num": "9Q",
+        "title": "Sleep Disorders: questions and answers",
+        "start": 100,
+        "part": "Chapter 9: Sleep Disorders"
+      },
+      {
+        "num": "10",
+        "title": "Sexual Disorders",
+        "start": 103,
+        "part": "Chapter 10: Sexual Disorders"
+      },
+      {
+        "num": "10Q",
+        "title": "Sexual Disorders: questions and answers",
+        "start": 105,
+        "part": "Chapter 10: Sexual Disorders"
+      },
+      {
+        "num": "11",
+        "title": "Child Psychiatry",
+        "start": 107,
+        "part": "Chapter 11: Child Psychiatry"
+      },
+      {
+        "num": "11Q",
+        "title": "Child Psychiatry: questions and answers",
+        "start": 110,
+        "part": "Chapter 11: Child Psychiatry"
+      },
+      {
+        "num": "12",
+        "title": "Psychoanalysis",
+        "start": 115,
+        "part": "Chapter 12: Psychoanalysis"
+      },
+      {
+        "num": "12Q",
+        "title": "Psychoanalysis: questions and answers",
+        "start": 119,
+        "part": "Chapter 12: Psychoanalysis"
+      },
+      {
+        "num": "13",
+        "title": "Miscellaneous",
+        "start": 122,
+        "part": "Chapter 13: Miscellaneous"
+      },
+      {
+        "num": "13Q",
+        "title": "Miscellaneous: questions and answers",
+        "start": 129,
+        "part": "Chapter 13: Miscellaneous"
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",
