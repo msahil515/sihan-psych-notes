@@ -236,6 +236,28 @@
   // the real book: the same three heads in green, violet and sky
   B["schultz-text"] = schultzCover("#e6eef5", "#101a2b", ["#19a37f", "#7a5be0", "#4db5ee"], "The full text, word for word");
 
+  // Ewen: the mind as an iceberg, most of it under the water
+  B["ewen-text"] = function (ctx, R) {
+    var ink = "#0d2233", sky = "#f4d9c6", sea = "#0f5c6e", deep = "#062a3a", ice = "#fbf7f0", wl = 610;
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+    var g = ctx.createLinearGradient(0, wl, 0, H); g.addColorStop(0, sea); g.addColorStop(1, deep);
+    ctx.fillStyle = g; ctx.fillRect(0, wl, W, H - wl);
+    ctx.fillStyle = "#e4633f"; ctx.beginPath(); ctx.arc(610, 520, 62, 0, 7); ctx.fill();
+    ctx.fillStyle = ice; poly(ctx, [[300, wl], [352, 530], [398, 512], [440, 462], [482, 528], [520, 556], [548, wl]], true); ctx.fill();
+    ctx.fillStyle = "#d3dfe2"; poly(ctx, [[440, 462], [482, 528], [520, 556], [548, wl], [430, wl], [452, 540]], true); ctx.fill();
+    ctx.fillStyle = "#6fb6bf"; poly(ctx, [[232, wl], [606, wl], [664, 712], [618, 838], [520, 960], [430, 1046], [352, 956], [226, 846], [184, 716]], true); ctx.fill();
+    ctx.fillStyle = "#4a95a3"; poly(ctx, [[430, wl], [606, wl], [664, 712], [618, 838], [520, 960], [430, 1046], [470, 850], [398, 730]], true); ctx.fill();
+    ctx.strokeStyle = "rgba(255,255,255,.28)"; ctx.lineWidth = 2;
+    for (var i = 0; i < 26; i++) { var y = wl + 24 + R() * 520, x = 60 + R() * 640, w = 24 + R() * 70; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + w, y); ctx.stroke(); }
+    ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.fillRect(0, wl - 2, W, 4);
+    caps(ctx, "Robert B. Ewen", { x: X0, y: 112, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: ink, track: 0.2, lines: 1 });
+    rule(ctx, X0, 138, X1 - X0, ink, 3);
+    text(ctx, "An Introduction to\nTheories of\nPersonality", { x: X0, y: 226, w: X1 - X0, weight: 700, max: 78, family: "Futura", color: ink, lines: 3, lh: 1.0, breaks: true, track: -0.02 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 440, w: 330, weight: 700, max: 18, family: "'Avenir Next'", color: ink, track: 0.1 });
+    roundel(ctx, 664, 1100, 60, "7th", ice, deep);
+    imprint(ctx, X0, 1150, ice);
+  };
+
   // Baron & Branscombe: people as points, pulled into groups
   function baronCover(navy, amber, ink, sky, bg1, bg2, line) { return function (ctx, R) {
     fillBg(ctx, bg1, bg2, 420, 360);

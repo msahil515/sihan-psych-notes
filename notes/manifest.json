@@ -10504,6 +10504,219 @@
     ],
     "picsMB": 2
   },
+  "ewen-text": {
+    "title": "An Introduction to Theories of Personality, the Real Book, Word for Word (Ewen, 7th edition, 2010)",
+    "subject": "Personality, full text",
+    "pages": 470,
+    "locked": "ewen-text-c70fe2696d.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright page",
+        "start": "",
+        "part": "Front matter",
+        "pics": "ewen-text-front-7adf8ad5f7.bin"
+      },
+      {
+        "num": "C",
+        "title": "Contents",
+        "start": "v",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "xvii",
+        "part": "Front matter"
+      },
+      {
+        "num": "I",
+        "title": "Part I, opening pages",
+        "start": "1",
+        "part": "Part I: The Psychodynamic Perspective"
+      },
+      {
+        "num": 1,
+        "title": "Introduction: Theories of Personality",
+        "start": "3",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-1-a02fb9f894.bin"
+      },
+      {
+        "num": 2,
+        "title": "Sigmund Freud: Psychoanalysis",
+        "start": "11",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-2-4c538b452a.bin"
+      },
+      {
+        "num": 3,
+        "title": "Carl Gustav Jung: Analytical Psychology",
+        "start": "53",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-3-2de2ed7d02.bin"
+      },
+      {
+        "num": 4,
+        "title": "Alfred Adler: Individual Psychology",
+        "start": "83",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-4-64464f7077.bin"
+      },
+      {
+        "num": 5,
+        "title": "Karen Horney: Neurosis and Human Growth",
+        "start": "107",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-5-c27c51bc77.bin"
+      },
+      {
+        "num": 6,
+        "title": "Erich Fromm: The Escape from Freedom",
+        "start": "121",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-6-0a1f0efcbc.bin"
+      },
+      {
+        "num": 7,
+        "title": "Harry Stack Sullivan: The Interpersonal Theory of Psychiatry",
+        "start": "137",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-7-449175c8b7.bin"
+      },
+      {
+        "num": 8,
+        "title": "Erik Erikson: Ego Psychology",
+        "start": "157",
+        "part": "Part I: The Psychodynamic Perspective",
+        "pics": "ewen-text-8-1acfdb6965.bin"
+      },
+      {
+        "num": "II",
+        "title": "Part II, opening pages",
+        "start": "181",
+        "part": "Part II: The Humanistic Perspective"
+      },
+      {
+        "num": 9,
+        "title": "Carl R. Rogers: Self-Actualization Theory (I)",
+        "start": "183",
+        "part": "Part II: The Humanistic Perspective",
+        "pics": "ewen-text-9-5cf1014a5d.bin"
+      },
+      {
+        "num": 10,
+        "title": "Abraham H. Maslow: Self-Actualization Theory (II)",
+        "start": "203",
+        "part": "Part II: The Humanistic Perspective",
+        "pics": "ewen-text-10-593185e332.bin"
+      },
+      {
+        "num": 11,
+        "title": "Rollo May: Existential Psychology",
+        "start": "221",
+        "part": "Part II: The Humanistic Perspective",
+        "pics": "ewen-text-11-3d576f0bb5.bin"
+      },
+      {
+        "num": "III",
+        "title": "Part III, opening pages",
+        "start": "239",
+        "part": "Part III: The Trait Perspective"
+      },
+      {
+        "num": 12,
+        "title": "Gordon W. Allport: Trait Theory",
+        "start": "241",
+        "part": "Part III: The Trait Perspective",
+        "pics": "ewen-text-12-e7199c60f5.bin"
+      },
+      {
+        "num": 13,
+        "title": "Raymond B. Cattell and Others: Factor-Analytic Trait Theory",
+        "start": "261",
+        "part": "Part III: The Trait Perspective",
+        "pics": "ewen-text-13-b2114b2a19.bin"
+      },
+      {
+        "num": "IV",
+        "title": "Part IV, opening pages",
+        "start": "287",
+        "part": "Part IV: The Behaviorist Perspective"
+      },
+      {
+        "num": 14,
+        "title": "B. F. Skinner: Radical Behaviorism",
+        "start": "289",
+        "part": "Part IV: The Behaviorist Perspective",
+        "pics": "ewen-text-14-86ebc6a067.bin"
+      },
+      {
+        "num": "V",
+        "title": "Part V, opening pages",
+        "start": "317",
+        "part": "Part V: The Cognitive Perspective"
+      },
+      {
+        "num": 15,
+        "title": "George A. Kelly: The Psychology of Personal Constructs",
+        "start": "319",
+        "part": "Part V: The Cognitive Perspective",
+        "pics": "ewen-text-15-771f9a62d4.bin"
+      },
+      {
+        "num": 16,
+        "title": "Albert Bandura: Social-Cognitive Theory",
+        "start": "341",
+        "part": "Part V: The Cognitive Perspective",
+        "pics": "ewen-text-16-03c8d6f50f.bin"
+      },
+      {
+        "num": 17,
+        "title": "Conclusion: Perspectives and Postscript",
+        "start": "361",
+        "part": "Part V: The Cognitive Perspective",
+        "pics": "ewen-text-17-a61b17a7ee.bin"
+      },
+      {
+        "num": "A",
+        "title": "Appendix: Case Material for Use With the Study Questions",
+        "start": "387",
+        "part": "Back of the book"
+      },
+      {
+        "num": "GT",
+        "title": "Glossary of Theorists",
+        "start": "391",
+        "part": "Back of the book"
+      },
+      {
+        "num": "G",
+        "title": "Glossary of Terms",
+        "start": "395",
+        "part": "Back of the book"
+      },
+      {
+        "num": "B1",
+        "title": "Bibliography, pages 421 to 429",
+        "start": "421",
+        "part": "Back of the book"
+      },
+      {
+        "num": "B2",
+        "title": "Bibliography, pages 430 to 438",
+        "start": "430",
+        "part": "Back of the book"
+      },
+      {
+        "num": "X",
+        "title": "Index",
+        "start": "439",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 1
+  },
   "baron-social-psychology": {
     "title": "Social Psychology (Baron & Branscombe, 13th ed.)",
     "file": "social-psychology-baron.pdf",
