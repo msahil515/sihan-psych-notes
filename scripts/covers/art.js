@@ -360,9 +360,8 @@
   };
 
   // Sharf: two people, two circles, and the space where they meet
-  B["counselling-sharf"] = function (ctx, R) {
-    var green = "#123f2c", cream = "#f7ecd8", peach = "#ffb27a";
-    fillBg(ctx, "#1d5c41", "#07190f", 400, 700);
+  function sharfCover(bg1, bg2, green, cream, peach, line, ed) { return function (ctx, R) {
+    fillBg(ctx, bg1, bg2, 400, 700);
     var a = [300, 720], b = [500, 720], r = 220;
     [[a, cream], [b, peach]].forEach(function (c) {
       for (var k = 0; k < 9; k++) { ctx.strokeStyle = hex(c[1], 0.12 + 0.09 * (8 - k) / 8); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(c[0][0], c[0][1], r + k * 26, 0, 7); ctx.stroke(); }
@@ -373,11 +372,14 @@
     ctx.lineWidth = 5; ctx.strokeStyle = cream; ctx.beginPath(); ctx.arc(a[0], a[1], r, 0, 7); ctx.stroke();
     ctx.strokeStyle = peach; ctx.beginPath(); ctx.arc(b[0], b[1], r, 0, 7); ctx.stroke();
     var y = text(ctx, "Theories of Psychotherapy & Counseling", { x: X0, y: 140, w: X1 - X0, weight: 700, max: 72, family: "Optima", color: cream, lines: 3, lh: 1.02 });
-    text(ctx, "Concepts and Cases", { x: X0, y: y + 42, w: X1 - X0, weight: 400, max: 32, family: "Optima", style: "italic", color: hex(cream, 0.78), lines: 1 });
+    text(ctx, line, { x: X0, y: y + 42, w: X1 - X0, weight: 400, max: 32, family: "Optima", style: "italic", color: hex(cream, 0.78), lines: 1 });
     caps(ctx, "Richard S. Sharf", { x: X0, y: 1118, w: 400, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.24, lines: 1 });
     imprint(ctx, X0, 1160, hex(cream, 0.5));
-    roundel(ctx, 664, 1092, 60, "6th", peach, green);
-  };
+    roundel(ctx, 664, 1092, 60, ed, peach, green);
+  }; }
+  B["counselling-sharf"] = sharfCover("#1d5c41", "#07190f", "#123f2c", "#f7ecd8", "#ffb27a", "Concepts and Cases", "6th");
+  // the real book: the same two circles on plum
+  B["sharf-text"] = sharfCover("#5a2350", "#170713", "#3d1536", "#f7ecd8", "#7fd6c2", "The full text, word for word", "5th");
 
   // WHO Prevention of Mental Disorders: a crowd of dots inside three rings, universal (everyone), selective (a group
   // at risk) and indicated (the few with early signs), the report's own way of sorting prevention

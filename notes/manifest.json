@@ -20569,6 +20569,169 @@
       }
     ]
   },
+  "sharf-text": {
+    "title": "Theories of Psychotherapy and Counseling, the Real Book, Word for Word (Richard Sharf, 5th edition, 2012)",
+    "subject": "Sharf, full text",
+    "pages": 768,
+    "locked": "sharf-text-fdd20930f8.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page, copyright page and dedication",
+        "start": "",
+        "part": "Front matter",
+        "pics": "sharf-text-front-882218470c.bin"
+      },
+      {
+        "num": "C",
+        "title": "Brief Contents and Contents",
+        "start": "vii",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "xxii",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "Introduction",
+        "start": "1",
+        "part": "Chapters"
+      },
+      {
+        "num": 2,
+        "title": "Psychoanalysis",
+        "start": "28",
+        "part": "Chapters",
+        "pics": "sharf-text-2-83cb2a16e7.bin"
+      },
+      {
+        "num": 3,
+        "title": "Jungian Analysis and Therapy",
+        "start": "82",
+        "part": "Chapters",
+        "pics": "sharf-text-3-d093efffc5.bin"
+      },
+      {
+        "num": 4,
+        "title": "Adlerian Therapy",
+        "start": "123",
+        "part": "Chapters",
+        "pics": "sharf-text-4-df8fa57bea.bin"
+      },
+      {
+        "num": 5,
+        "title": "Existential Therapy",
+        "start": "160",
+        "part": "Chapters",
+        "pics": "sharf-text-5-c929d70d9a.bin"
+      },
+      {
+        "num": 6,
+        "title": "Person-Centered Therapy",
+        "start": "206",
+        "part": "Chapters",
+        "pics": "sharf-text-6-00c517b3e2.bin"
+      },
+      {
+        "num": 7,
+        "title": "Gestalt Therapy: An Experiential Therapy",
+        "start": "240",
+        "part": "Chapters",
+        "pics": "sharf-text-7-0b52db8f9f.bin"
+      },
+      {
+        "num": 8,
+        "title": "Behavior Therapy",
+        "start": "280",
+        "part": "Chapters",
+        "pics": "sharf-text-8-a5aad90fee.bin"
+      },
+      {
+        "num": 9,
+        "title": "Rational Emotive Behavior Therapy",
+        "start": "331",
+        "part": "Chapters",
+        "pics": "sharf-text-9-2ba1f3f62c.bin"
+      },
+      {
+        "num": 10,
+        "title": "Cognitive Therapy",
+        "start": "369",
+        "part": "Chapters",
+        "pics": "sharf-text-10-97e001c99b.bin"
+      },
+      {
+        "num": 11,
+        "title": "Reality Therapy",
+        "start": "416",
+        "part": "Chapters",
+        "pics": "sharf-text-11-6bbe59fb10.bin"
+      },
+      {
+        "num": 12,
+        "title": "Constructivist Approaches",
+        "start": "452",
+        "part": "Chapters",
+        "pics": "sharf-text-12-5802da00b9.bin"
+      },
+      {
+        "num": 13,
+        "title": "Feminist Therapy: A Multicultural Approach",
+        "start": "484",
+        "part": "Chapters",
+        "pics": "sharf-text-13-09c26d5444.bin"
+      },
+      {
+        "num": 14,
+        "title": "Family Therapy",
+        "start": "533",
+        "part": "Chapters",
+        "pics": "sharf-text-14-bcfe9cdca7.bin"
+      },
+      {
+        "num": 15,
+        "title": "Other Psychotherapies",
+        "start": "582",
+        "part": "Chapters",
+        "pics": "sharf-text-15-5dfa1db183.bin"
+      },
+      {
+        "num": 16,
+        "title": "Comparison and Critique",
+        "start": "631",
+        "part": "Chapters"
+      },
+      {
+        "num": 17,
+        "title": "Integrative Therapies",
+        "start": "662",
+        "part": "Chapters",
+        "pics": "sharf-text-17-c7c1ccc1ab.bin"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "691",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Name Index",
+        "start": "712",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "723",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 1
+  },
   "who-prevention": {
     "title": "Prevention of Mental Disorders: Effective Interventions and Policy Options (WHO, 2004)",
     "file": "WHO Prevention of Mental Disorders Summary Report (2004).pdf",
