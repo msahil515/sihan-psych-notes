@@ -21538,6 +21538,2096 @@
       }
     ]
   },
+  "dsm5tr-text": {
+    "title": "DSM-5-TR, the Real Book, Word for Word (American Psychiatric Association, 2022)",
+    "subject": "DSM-5-TR, full text",
+    "pages": 1377,
+    "locked": "dsm5tr-text-128c698eb6.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page, copyright page and contents",
+        "start": "i",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "DSM-5-TR Chairs and Review Groups",
+        "start": "vii",
+        "part": "Front matter"
+      },
+      {
+        "num": 2,
+        "title": "DSM-5 Task Force and Work Groups",
+        "start": "xv",
+        "part": "Front matter"
+      },
+      {
+        "num": 3,
+        "title": "Preface to DSM-5-TR",
+        "start": "xxi",
+        "part": "Front matter"
+      },
+      {
+        "num": 4,
+        "title": "Preface to DSM-5",
+        "start": "xxiii",
+        "part": "Front matter"
+      },
+      {
+        "num": 5,
+        "title": "DSM-5-TR Classification",
+        "start": "xxvii",
+        "part": "Front matter"
+      },
+      {
+        "num": 6,
+        "title": "Section I: DSM-5 Basics",
+        "start": "1",
+        "part": "Section I: DSM-5 Basics"
+      },
+      {
+        "num": 7,
+        "title": "Introduction",
+        "start": "5",
+        "part": "Section I: DSM-5 Basics"
+      },
+      {
+        "num": 8,
+        "title": "Use of the Manual",
+        "start": "21",
+        "part": "Section I: DSM-5 Basics"
+      },
+      {
+        "num": 9,
+        "title": "Cautionary Statement for Forensic Use of DSM-5",
+        "start": "29",
+        "part": "Section I: DSM-5 Basics"
+      },
+      {
+        "num": 10,
+        "title": "Section II: Diagnostic Criteria and Codes",
+        "start": "31",
+        "part": "Section II: Diagnostic Criteria and Codes"
+      },
+      {
+        "num": 11,
+        "title": "Neurodevelopmental Disorders",
+        "start": "35",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 12,
+        "title": "Intellectual Developmental Disorder (Intellectual Disability)",
+        "start": "37",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 13,
+        "title": "Global Developmental Delay",
+        "start": "46",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 14,
+        "title": "Unspecified Intellectual Developmental Disorder (Intellectual Disability)",
+        "start": "46",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 15,
+        "title": "Communication Disorders",
+        "start": "46",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 16,
+        "title": "Language Disorder",
+        "start": "47",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 17,
+        "title": "Speech Sound Disorder",
+        "start": "50",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 18,
+        "title": "Childhood-Onset Fluency Disorder (Stuttering)",
+        "start": "51",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 19,
+        "title": "Social (Pragmatic) Communication Disorder",
+        "start": "54",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 20,
+        "title": "Unspecified Communication Disorder",
+        "start": "56",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 21,
+        "title": "Autism Spectrum Disorder",
+        "start": "56",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 22,
+        "title": "Attention-Deficit/Hyperactivity Disorder",
+        "start": "68",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 23,
+        "title": "Other Specified Attention-Deficit/Hyperactivity Disorder",
+        "start": "76",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 24,
+        "title": "Unspecified Attention-Deficit/Hyperactivity Disorder",
+        "start": "76",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 25,
+        "title": "Specific Learning Disorder",
+        "start": "76",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 26,
+        "title": "Developmental Coordination Disorder",
+        "start": "85",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 27,
+        "title": "Stereotypic Movement Disorder",
+        "start": "89",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 28,
+        "title": "Tic Disorders",
+        "start": "93",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 29,
+        "title": "Other Specified Tic Disorder",
+        "start": "98",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 30,
+        "title": "Unspecified Tic Disorder",
+        "start": "98",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 31,
+        "title": "Other Specified Neurodevelopmental Disorder",
+        "start": "99",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 32,
+        "title": "Unspecified Neurodevelopmental Disorder",
+        "start": "99",
+        "part": "Neurodevelopmental Disorders"
+      },
+      {
+        "num": 33,
+        "title": "Schizophrenia Spectrum and Other Psychotic Disorders",
+        "start": "101",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 34,
+        "title": "Schizotypal (Personality) Disorder",
+        "start": "104",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 35,
+        "title": "Delusional Disorder",
+        "start": "104",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 36,
+        "title": "Brief Psychotic Disorder",
+        "start": "108",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 37,
+        "title": "Schizophreniform Disorder",
+        "start": "111",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 38,
+        "title": "Schizophrenia",
+        "start": "113",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 39,
+        "title": "Schizoaffective Disorder",
+        "start": "121",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 40,
+        "title": "Substance/Medication-Induced Psychotic Disorder",
+        "start": "126",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 41,
+        "title": "Psychotic Disorder Due to Another Medical Condition",
+        "start": "131",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 42,
+        "title": "Catatonia",
+        "start": "134",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 43,
+        "title": "Catatonia Associated With Another Mental Disorder (Catatonia Specifier)",
+        "start": "135",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 44,
+        "title": "Catatonic Disorder Due to Another Medical Condition",
+        "start": "136",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 45,
+        "title": "Unspecified Catatonia",
+        "start": "137",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 46,
+        "title": "Other Specified Schizophrenia Spectrum and Other Psychotic Disorder",
+        "start": "138",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 47,
+        "title": "Unspecified Schizophrenia Spectrum and Other Psychotic Disorder",
+        "start": "138",
+        "part": "Schizophrenia Spectrum and Other Psychotic Disorders"
+      },
+      {
+        "num": 48,
+        "title": "Bipolar and Related Disorders",
+        "start": "139",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 49,
+        "title": "Bipolar I Disorder",
+        "start": "139",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 50,
+        "title": "Bipolar II Disorder",
+        "start": "150",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 51,
+        "title": "Cyclothymic Disorder",
+        "start": "159",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 52,
+        "title": "Substance/Medication-Induced Bipolar and Related Disorder",
+        "start": "162",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 53,
+        "title": "Bipolar and Related Disorder Due to Another Medical Condition",
+        "start": "166",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 54,
+        "title": "Other Specified Bipolar and Related Disorder",
+        "start": "168",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 55,
+        "title": "Unspecified Bipolar and Related Disorder",
+        "start": "169",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 56,
+        "title": "Unspecified Mood Disorder",
+        "start": "169",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 57,
+        "title": "Specifiers for Bipolar and Related Disorders",
+        "start": "169",
+        "part": "Bipolar and Related Disorders"
+      },
+      {
+        "num": 58,
+        "title": "Depressive Disorders",
+        "start": "177",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 59,
+        "title": "Disruptive Mood Dysregulation Disorder",
+        "start": "178",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 60,
+        "title": "Major Depressive Disorder",
+        "start": "183",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 61,
+        "title": "Persistent Depressive Disorder",
+        "start": "193",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 62,
+        "title": "Premenstrual Dysphoric Disorder",
+        "start": "197",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 63,
+        "title": "Substance/Medication-Induced Depressive Disorder",
+        "start": "201",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 64,
+        "title": "Depressive Disorder Due to Another Medical Condition",
+        "start": "206",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 65,
+        "title": "Other Specified Depressive Disorder",
+        "start": "209",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 66,
+        "title": "Unspecified Depressive Disorder",
+        "start": "210",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 67,
+        "title": "Unspecified Mood Disorder",
+        "start": "210",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 68,
+        "title": "Specifiers for Depressive Disorders",
+        "start": "210",
+        "part": "Depressive Disorders"
+      },
+      {
+        "num": 69,
+        "title": "Anxiety Disorders",
+        "start": "215",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 70,
+        "title": "Separation Anxiety Disorder",
+        "start": "217",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 71,
+        "title": "Selective Mutism",
+        "start": "222",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 72,
+        "title": "Specific Phobia",
+        "start": "224",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 73,
+        "title": "Social Anxiety Disorder",
+        "start": "229",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 74,
+        "title": "Panic Disorder",
+        "start": "235",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 75,
+        "title": "Panic Attack Specifier",
+        "start": "242",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 76,
+        "title": "Agoraphobia",
+        "start": "246",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 77,
+        "title": "Generalized Anxiety Disorder",
+        "start": "250",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 78,
+        "title": "Substance/Medication-Induced Anxiety Disorder",
+        "start": "255",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 79,
+        "title": "Anxiety Disorder Due to Another Medical Condition",
+        "start": "258",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 80,
+        "title": "Other Specified Anxiety Disorder",
+        "start": "261",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 81,
+        "title": "Unspecified Anxiety Disorder",
+        "start": "261",
+        "part": "Anxiety Disorders"
+      },
+      {
+        "num": 82,
+        "title": "Obsessive-Compulsive and Related Disorders",
+        "start": "263",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 83,
+        "title": "Obsessive-Compulsive Disorder",
+        "start": "265",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 84,
+        "title": "Body Dysmorphic Disorder",
+        "start": "271",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 85,
+        "title": "Hoarding Disorder",
+        "start": "277",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 86,
+        "title": "Trichotillomania (Hair-Pulling Disorder)",
+        "start": "281",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 87,
+        "title": "Excoriation (Skin-Picking) Disorder",
+        "start": "284",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 88,
+        "title": "Substance/Medication-Induced Obsessive-Compulsive and Related Disorder",
+        "start": "287",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 89,
+        "title": "Obsessive-Compulsive and Related Disorder Due to Another Medical Condition",
+        "start": "291",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 90,
+        "title": "Other Specified Obsessive-Compulsive and Related Disorder",
+        "start": "293",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 91,
+        "title": "Unspecified Obsessive-Compulsive and Related Disorder",
+        "start": "294",
+        "part": "Obsessive-Compulsive and Related Disorders"
+      },
+      {
+        "num": 92,
+        "title": "Trauma- and Stressor-Related Disorders",
+        "start": "295",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 93,
+        "title": "Reactive Attachment Disorder",
+        "start": "295",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 94,
+        "title": "Disinhibited Social Engagement Disorder",
+        "start": "298",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 95,
+        "title": "Posttraumatic Stress Disorder",
+        "start": "301",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 96,
+        "title": "Acute Stress Disorder",
+        "start": "313",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 97,
+        "title": "Adjustment Disorders",
+        "start": "319",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 98,
+        "title": "Prolonged Grief Disorder",
+        "start": "322",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 99,
+        "title": "Other Specified Trauma- and Stressor-Related Disorder",
+        "start": "327",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 100,
+        "title": "Unspecified Trauma- and Stressor-Related Disorder",
+        "start": "328",
+        "part": "Trauma- and Stressor-Related Disorders"
+      },
+      {
+        "num": 101,
+        "title": "Dissociative Disorders",
+        "start": "329",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 102,
+        "title": "Dissociative Identity Disorder",
+        "start": "330",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 103,
+        "title": "Dissociative Amnesia",
+        "start": "337",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 104,
+        "title": "Depersonalization/Derealization Disorder",
+        "start": "343",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 105,
+        "title": "Other Specified Dissociative Disorder",
+        "start": "347",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 106,
+        "title": "Unspecified Dissociative Disorder",
+        "start": "348",
+        "part": "Dissociative Disorders"
+      },
+      {
+        "num": 107,
+        "title": "Somatic Symptom and Related Disorders",
+        "start": "349",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 108,
+        "title": "Somatic Symptom Disorder",
+        "start": "351",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 109,
+        "title": "Illness Anxiety Disorder",
+        "start": "357",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 110,
+        "title": "Functional Neurological Symptom Disorder (Conversion Disorder)",
+        "start": "360",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 111,
+        "title": "Psychological Factors Affecting Other Medical Conditions",
+        "start": "364",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 112,
+        "title": "Factitious Disorder",
+        "start": "367",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 113,
+        "title": "Other Specified Somatic Symptom and Related Disorder",
+        "start": "370",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 114,
+        "title": "Unspecified Somatic Symptom and Related Disorder",
+        "start": "370",
+        "part": "Somatic Symptom and Related Disorders"
+      },
+      {
+        "num": 115,
+        "title": "Feeding and Eating Disorders",
+        "start": "371",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 116,
+        "title": "Pica",
+        "start": "371",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 117,
+        "title": "Rumination Disorder",
+        "start": "374",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 118,
+        "title": "Avoidant/Restrictive Food Intake Disorder",
+        "start": "376",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 119,
+        "title": "Anorexia Nervosa",
+        "start": "381",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 120,
+        "title": "Bulimia Nervosa",
+        "start": "387",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 121,
+        "title": "Binge-Eating Disorder",
+        "start": "392",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 122,
+        "title": "Other Specified Feeding or Eating Disorder",
+        "start": "396",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 123,
+        "title": "Unspecified Feeding or Eating Disorder",
+        "start": "397",
+        "part": "Feeding and Eating Disorders"
+      },
+      {
+        "num": 124,
+        "title": "Elimination Disorders",
+        "start": "399",
+        "part": "Elimination Disorders"
+      },
+      {
+        "num": 125,
+        "title": "Enuresis",
+        "start": "399",
+        "part": "Elimination Disorders"
+      },
+      {
+        "num": 126,
+        "title": "Encopresis",
+        "start": "402",
+        "part": "Elimination Disorders"
+      },
+      {
+        "num": 127,
+        "title": "Other Specified Elimination Disorder",
+        "start": "405",
+        "part": "Elimination Disorders"
+      },
+      {
+        "num": 128,
+        "title": "Unspecified Elimination Disorder",
+        "start": "405",
+        "part": "Elimination Disorders"
+      },
+      {
+        "num": 129,
+        "title": "Sleep-Wake Disorders",
+        "start": "407",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 130,
+        "title": "Insomnia Disorder",
+        "start": "409",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 131,
+        "title": "Hypersomnolence Disorder",
+        "start": "417",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 132,
+        "title": "Narcolepsy",
+        "start": "422",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 133,
+        "title": "Breathing-Related Sleep Disorders",
+        "start": "429",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 134,
+        "title": "Obstructive Sleep Apnea Hypopnea",
+        "start": "429",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 135,
+        "title": "Central Sleep Apnea",
+        "start": "435",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 136,
+        "title": "Sleep-Related Hypoventilation",
+        "start": "439",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 137,
+        "title": "Circadian Rhythm Sleep-Wake Disorders",
+        "start": "443",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 138,
+        "title": "Parasomnias",
+        "start": "451",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 139,
+        "title": "Non–Rapid Eye Movement Sleep Arousal Disorders",
+        "start": "452",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 140,
+        "title": "Nightmare Disorder",
+        "start": "457",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 141,
+        "title": "Rapid Eye Movement Sleep Behavior Disorder",
+        "start": "461",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 142,
+        "title": "Restless Legs Syndrome",
+        "start": "464",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 143,
+        "title": "Substance/Medication-Induced Sleep Disorder",
+        "start": "468",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 144,
+        "title": "Other Specified Insomnia Disorder",
+        "start": "475",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 145,
+        "title": "Unspecified Insomnia Disorder",
+        "start": "475",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 146,
+        "title": "Other Specified Hypersomnolence Disorder",
+        "start": "475",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 147,
+        "title": "Unspecified Hypersomnolence Disorder",
+        "start": "476",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 148,
+        "title": "Other Specified Sleep-Wake Disorder",
+        "start": "476",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 149,
+        "title": "Unspecified Sleep-Wake Disorder",
+        "start": "476",
+        "part": "Sleep-Wake Disorders"
+      },
+      {
+        "num": 150,
+        "title": "Sexual Dysfunctions",
+        "start": "477",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 151,
+        "title": "Delayed Ejaculation",
+        "start": "478",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 152,
+        "title": "Erectile Disorder",
+        "start": "481",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 153,
+        "title": "Female Orgasmic Disorder",
+        "start": "485",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 154,
+        "title": "Female Sexual Interest/Arousal Disorder",
+        "start": "489",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 155,
+        "title": "Genito-Pelvic Pain/Penetration Disorder",
+        "start": "493",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 156,
+        "title": "Male Hypoactive Sexual Desire Disorder",
+        "start": "498",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 157,
+        "title": "Premature (Early) Ejaculation",
+        "start": "501",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 158,
+        "title": "Substance/Medication-Induced Sexual Dysfunction",
+        "start": "504",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 159,
+        "title": "Other Specified Sexual Dysfunction",
+        "start": "509",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 160,
+        "title": "Unspecified Sexual Dysfunction",
+        "start": "509",
+        "part": "Sexual Dysfunctions"
+      },
+      {
+        "num": 161,
+        "title": "Gender Dysphoria",
+        "start": "511",
+        "part": "Gender Dysphoria"
+      },
+      {
+        "num": 162,
+        "title": "Gender Dysphoria",
+        "start": "512",
+        "part": "Gender Dysphoria"
+      },
+      {
+        "num": 163,
+        "title": "Other Specified Gender Dysphoria",
+        "start": "520",
+        "part": "Gender Dysphoria"
+      },
+      {
+        "num": 164,
+        "title": "Unspecified Gender Dysphoria",
+        "start": "520",
+        "part": "Gender Dysphoria"
+      },
+      {
+        "num": 165,
+        "title": "Disruptive, Impulse-Control, and Conduct Disorders",
+        "start": "521",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 166,
+        "title": "Oppositional Defiant Disorder",
+        "start": "522",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 167,
+        "title": "Intermittent Explosive Disorder",
+        "start": "527",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 168,
+        "title": "Conduct Disorder",
+        "start": "530",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 169,
+        "title": "Antisocial Personality Disorder",
+        "start": "537",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 170,
+        "title": "Pyromania",
+        "start": "537",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 171,
+        "title": "Kleptomania",
+        "start": "539",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 172,
+        "title": "Other Specified Disruptive, Impulse-Control, and Conduct Disorder",
+        "start": "541",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 173,
+        "title": "Unspecified Disruptive, Impulse-Control, and Conduct Disorder",
+        "start": "541",
+        "part": "Disruptive, Impulse-Control, and Conduct Disorders"
+      },
+      {
+        "num": 174,
+        "title": "Substance-Related and Addictive Disorders",
+        "start": "543",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 175,
+        "title": "Substance Use Disorders",
+        "start": "545",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 176,
+        "title": "Substance-Induced Disorders",
+        "start": "548",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 177,
+        "title": "Alcohol-Related Disorders",
+        "start": "553",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 178,
+        "title": "Alcohol Use Disorder",
+        "start": "553",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 179,
+        "title": "Alcohol Intoxication",
+        "start": "561",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 180,
+        "title": "Alcohol Withdrawal",
+        "start": "564",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 181,
+        "title": "Alcohol-Induced Mental Disorders",
+        "start": "567",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 182,
+        "title": "Unspecified Alcohol-Related Disorder",
+        "start": "568",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 183,
+        "title": "Caffeine-Related Disorders",
+        "start": "569",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 184,
+        "title": "Caffeine Intoxication",
+        "start": "569",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 185,
+        "title": "Caffeine Withdrawal",
+        "start": "571",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 186,
+        "title": "Caffeine-Induced Mental Disorders",
+        "start": "574",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 187,
+        "title": "Unspecified Caffeine-Related Disorder",
+        "start": "574",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 188,
+        "title": "Cannabis-Related Disorders",
+        "start": "575",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 189,
+        "title": "Cannabis Use Disorder",
+        "start": "575",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 190,
+        "title": "Cannabis Intoxication",
+        "start": "582",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 191,
+        "title": "Cannabis Withdrawal",
+        "start": "584",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 192,
+        "title": "Cannabis-Induced Mental Disorders",
+        "start": "586",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 193,
+        "title": "Unspecified Cannabis-Related Disorder",
+        "start": "586",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 194,
+        "title": "Hallucinogen-Related Disorders",
+        "start": "587",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 195,
+        "title": "Phencyclidine Use Disorder",
+        "start": "587",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 196,
+        "title": "Other Hallucinogen Use Disorder",
+        "start": "590",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 197,
+        "title": "Phencyclidine Intoxication",
+        "start": "594",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 198,
+        "title": "Other Hallucinogen Intoxication",
+        "start": "596",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 199,
+        "title": "Hallucinogen Persisting Perception Disorder",
+        "start": "598",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 200,
+        "title": "Phencyclidine-Induced Mental Disorders",
+        "start": "600",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 201,
+        "title": "Hallucinogen-Induced Mental Disorders",
+        "start": "600",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 202,
+        "title": "Unspecified Phencyclidine-Related Disorder",
+        "start": "600",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 203,
+        "title": "Unspecified Hallucinogen-Related Disorder",
+        "start": "601",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 204,
+        "title": "Inhalant-Related Disorders",
+        "start": "601",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 205,
+        "title": "Inhalant Use Disorder",
+        "start": "601",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 206,
+        "title": "Inhalant Intoxication",
+        "start": "605",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 207,
+        "title": "Inhalant-Induced Mental Disorders",
+        "start": "607",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 208,
+        "title": "Unspecified Inhalant-Related Disorder",
+        "start": "608",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 209,
+        "title": "Opioid-Related Disorders",
+        "start": "608",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 210,
+        "title": "Opioid Use Disorder",
+        "start": "608",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 211,
+        "title": "Opioid Intoxication",
+        "start": "615",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 212,
+        "title": "Opioid Withdrawal",
+        "start": "617",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 213,
+        "title": "Opioid-Induced Mental Disorders",
+        "start": "619",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 214,
+        "title": "Unspecified Opioid-Related Disorder",
+        "start": "619",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 215,
+        "title": "Sedative-, Hypnotic-, or Anxiolytic-Related Disorders",
+        "start": "620",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 216,
+        "title": "Sedative, Hypnotic, or Anxiolytic Use Disorder",
+        "start": "620",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 217,
+        "title": "Sedative, Hypnotic, or Anxiolytic Intoxication",
+        "start": "626",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 218,
+        "title": "Sedative, Hypnotic, or Anxiolytic Withdrawal",
+        "start": "628",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 219,
+        "title": "Sedative-, Hypnotic-, or Anxiolytic-Induced Mental Disorders",
+        "start": "631",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 220,
+        "title": "Unspecified Sedative-, Hypnotic-, or Anxiolytic-Related Disorder",
+        "start": "632",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 221,
+        "title": "Stimulant-Related Disorders",
+        "start": "632",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 222,
+        "title": "Stimulant Use Disorder",
+        "start": "632",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 223,
+        "title": "Stimulant Intoxication",
+        "start": "640",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 224,
+        "title": "Stimulant Withdrawal",
+        "start": "643",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 225,
+        "title": "Stimulant-Induced Mental Disorders",
+        "start": "644",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 226,
+        "title": "Unspecified Stimulant-Related Disorder",
+        "start": "644",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 227,
+        "title": "Tobacco-Related Disorders",
+        "start": "645",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 228,
+        "title": "Tobacco Use Disorder",
+        "start": "645",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 229,
+        "title": "Tobacco Withdrawal",
+        "start": "649",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 230,
+        "title": "Tobacco-Induced Mental Disorders",
+        "start": "651",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 231,
+        "title": "Unspecified Tobacco-Related Disorder",
+        "start": "651",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 232,
+        "title": "Other (or Unknown) Substance–Related Disorders",
+        "start": "652",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 233,
+        "title": "Other (or Unknown) Substance Use Disorder",
+        "start": "652",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 234,
+        "title": "Other (or Unknown) Substance Intoxication",
+        "start": "656",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 235,
+        "title": "Other (or Unknown) Substance Withdrawal",
+        "start": "658",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 236,
+        "title": "Other (or Unknown) Substance–Induced Mental Disorders",
+        "start": "660",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 237,
+        "title": "Unspecified Other (or Unknown) Substance–Related Disorder",
+        "start": "660",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 238,
+        "title": "Gambling Disorder",
+        "start": "661",
+        "part": "Substance-Related and Addictive Disorders"
+      },
+      {
+        "num": 239,
+        "title": "Neurocognitive Disorders",
+        "start": "667",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 240,
+        "title": "Delirium",
+        "start": "672",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 241,
+        "title": "Other Specified Delirium",
+        "start": "678",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 242,
+        "title": "Unspecified Delirium",
+        "start": "678",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 243,
+        "title": "Major and Mild Neurocognitive Disorders",
+        "start": "679",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 244,
+        "title": "Major or Mild Neurocognitive Disorder Due to Alzheimer’s Disease",
+        "start": "690",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 245,
+        "title": "Major or Mild Frontotemporal Neurocognitive Disorder",
+        "start": "695",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 246,
+        "title": "Major or Mild Neurocognitive Disorder With Lewy Bodies",
+        "start": "699",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 247,
+        "title": "Major or Mild Vascular Neurocognitive Disorder",
+        "start": "702",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 248,
+        "title": "Major or Mild Neurocognitive Disorder Due to Traumatic Brain Injury",
+        "start": "706",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 249,
+        "title": "Substance/Medication-Induced Major or Mild Neurocognitive Disorder",
+        "start": "712",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 250,
+        "title": "Major or Mild Neurocognitive Disorder Due to HIV Infection",
+        "start": "717",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 251,
+        "title": "Major or Mild Neurocognitive Disorder Due to Prion Disease",
+        "start": "721",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 252,
+        "title": "Major or Mild Neurocognitive Disorder Due to Parkinson’s Disease",
+        "start": "723",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 253,
+        "title": "Major or Mild Neurocognitive Disorder Due to Huntington’s Disease",
+        "start": "726",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 254,
+        "title": "Major or Mild Neurocognitive Disorder Due to Another Medical Condition",
+        "start": "729",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 255,
+        "title": "Major or Mild Neurocognitive Disorder Due to Multiple Etiologies",
+        "start": "731",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 256,
+        "title": "Unspecified Neurocognitive Disorder",
+        "start": "732",
+        "part": "Neurocognitive Disorders"
+      },
+      {
+        "num": 257,
+        "title": "Personality Disorders",
+        "start": "733",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 258,
+        "title": "General Personality Disorder",
+        "start": "734",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 259,
+        "title": "Paranoid Personality Disorder",
+        "start": "737",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 260,
+        "title": "Schizoid Personality Disorder",
+        "start": "741",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 261,
+        "title": "Schizotypal Personality Disorder",
+        "start": "744",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 262,
+        "title": "Antisocial Personality Disorder",
+        "start": "748",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 263,
+        "title": "Borderline Personality Disorder",
+        "start": "752",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 264,
+        "title": "Histrionic Personality Disorder",
+        "start": "757",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 265,
+        "title": "Narcissistic Personality Disorder",
+        "start": "760",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 266,
+        "title": "Avoidant Personality Disorder",
+        "start": "764",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 267,
+        "title": "Dependent Personality Disorder",
+        "start": "768",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 268,
+        "title": "Obsessive-Compulsive Personality Disorder",
+        "start": "771",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 269,
+        "title": "Personality Change Due to Another Medical Condition",
+        "start": "775",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 270,
+        "title": "Other Specified Personality Disorder",
+        "start": "778",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 271,
+        "title": "Unspecified Personality Disorder",
+        "start": "778",
+        "part": "Personality Disorders"
+      },
+      {
+        "num": 272,
+        "title": "Paraphilic Disorders",
+        "start": "779",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 273,
+        "title": "Voyeuristic Disorder",
+        "start": "780",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 274,
+        "title": "Exhibitionistic Disorder",
+        "start": "783",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 275,
+        "title": "Frotteuristic Disorder",
+        "start": "785",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 276,
+        "title": "Sexual Masochism Disorder",
+        "start": "788",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 277,
+        "title": "Sexual Sadism Disorder",
+        "start": "790",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 278,
+        "title": "Pedophilic Disorder",
+        "start": "792",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 279,
+        "title": "Fetishistic Disorder",
+        "start": "796",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 280,
+        "title": "Transvestic Disorder",
+        "start": "798",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 281,
+        "title": "Other Specified Paraphilic Disorder",
+        "start": "801",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 282,
+        "title": "Unspecified Paraphilic Disorder",
+        "start": "801",
+        "part": "Paraphilic Disorders"
+      },
+      {
+        "num": 283,
+        "title": "Other Mental Disorders and Additional Codes",
+        "start": "803",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 284,
+        "title": "Other Specified Mental Disorder Due to Another Medical Condition",
+        "start": "803",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 285,
+        "title": "Unspecified Mental Disorder Due to Another Medical Condition",
+        "start": "805",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 286,
+        "title": "Other Specified Mental Disorder",
+        "start": "805",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 287,
+        "title": "Unspecified Mental Disorder",
+        "start": "805",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 288,
+        "title": "Additional Codes",
+        "start": "805",
+        "part": "Other Mental Disorders and Additional Codes"
+      },
+      {
+        "num": 289,
+        "title": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication",
+        "start": "807",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 290,
+        "title": "Medication-Induced Parkinsonism",
+        "start": "807",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 291,
+        "title": "Neuroleptic Malignant Syndrome",
+        "start": "810",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 292,
+        "title": "Medication-Induced Acute Dystonia",
+        "start": "812",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 293,
+        "title": "Medication-Induced Acute Akathisia",
+        "start": "813",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 294,
+        "title": "Tardive Dyskinesia",
+        "start": "814",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 295,
+        "title": "Tardive Dystonia / Tardive Akathisia",
+        "start": "816",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 296,
+        "title": "Medication-Induced Postural Tremor",
+        "start": "817",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 297,
+        "title": "Other Medication-Induced Movement Disorder",
+        "start": "818",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 298,
+        "title": "Antidepressant Discontinuation Syndrome",
+        "start": "818",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 299,
+        "title": "Other Adverse Effect of Medication",
+        "start": "819",
+        "part": "Medication-Induced Movement Disorders and Other Adverse Effects of Medication"
+      },
+      {
+        "num": 300,
+        "title": "Other Conditions That May Be a Focus of Clinical Attention",
+        "start": "821",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 301,
+        "title": "Suicidal Behavior and Nonsuicidal Self-Injury",
+        "start": "822",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 302,
+        "title": "Abuse and Neglect",
+        "start": "822",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 303,
+        "title": "Relational Problems",
+        "start": "828",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 304,
+        "title": "Educational Problems",
+        "start": "830",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 305,
+        "title": "Occupational Problems",
+        "start": "830",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 306,
+        "title": "Housing Problems",
+        "start": "831",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 307,
+        "title": "Economic Problems",
+        "start": "831",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 308,
+        "title": "Problems Related to the Social Environment",
+        "start": "832",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 309,
+        "title": "Problems Related to Interaction With the Legal System",
+        "start": "832",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 310,
+        "title": "Problems Related to Other Psychosocial, Personal, and Environmental Circumstances",
+        "start": "833",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 311,
+        "title": "Problems Related to Access to Medical and Other Health Care",
+        "start": "833",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 312,
+        "title": "Circumstances of Personal History",
+        "start": "833",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 313,
+        "title": "Other Health Service Encounters for Counseling and Medical Advice",
+        "start": "833",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 314,
+        "title": "Additional Conditions or Problems That May Be a Focus of Clinical Attention",
+        "start": "834",
+        "part": "Other Conditions That May Be a Focus of Clinical Attention"
+      },
+      {
+        "num": 315,
+        "title": "Section III: Emerging Measures and Models",
+        "start": "837",
+        "part": "Section III: Emerging Measures and Models"
+      },
+      {
+        "num": 316,
+        "title": "Assessment Measures",
+        "start": "841",
+        "part": "Assessment Measures"
+      },
+      {
+        "num": 317,
+        "title": "Cross-Cutting Symptom Measures",
+        "start": "843",
+        "part": "Assessment Measures"
+      },
+      {
+        "num": 318,
+        "title": "Clinician-Rated Dimensions of Psychosis Symptom Severity",
+        "start": "851",
+        "part": "Assessment Measures"
+      },
+      {
+        "num": 319,
+        "title": "World Health Organization Disability Assessment Schedule 2.0",
+        "start": "854",
+        "part": "Assessment Measures"
+      },
+      {
+        "num": 320,
+        "title": "Culture and Psychiatric Diagnosis",
+        "start": "859",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 321,
+        "title": "Key Terms",
+        "start": "859",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 322,
+        "title": "Outline for Cultural Formulation",
+        "start": "860",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 323,
+        "title": "Cultural Formulation Interview (CFI)",
+        "start": "862",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 324,
+        "title": "Cultural Formulation Interview (CFI)—Informant Version",
+        "start": "868",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 325,
+        "title": "Relevance for Diagnostic Assessment",
+        "start": "871",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 326,
+        "title": "Examples of Cultural Concepts of Distress",
+        "start": "873",
+        "part": "Culture and Psychiatric Diagnosis"
+      },
+      {
+        "num": 327,
+        "title": "Alternative DSM-5 Model for Personality Disorders",
+        "start": "881",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 328,
+        "title": "General Criteria for Personality Disorder",
+        "start": "881",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 329,
+        "title": "Specific Personality Disorders",
+        "start": "883",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 330,
+        "title": "Personality Disorder Scoring Algorithms",
+        "start": "891",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 331,
+        "title": "Personality Disorder Diagnosis",
+        "start": "891",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 332,
+        "title": "Level of Personality Functioning",
+        "start": "891",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 333,
+        "title": "Personality Traits",
+        "start": "892",
+        "part": "Alternative DSM-5 Model for Personality Disorders"
+      },
+      {
+        "num": 334,
+        "title": "Conditions for Further Study",
+        "start": "903",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 335,
+        "title": "Attenuated Psychosis Syndrome",
+        "start": "903",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 336,
+        "title": "Depressive Episodes With Short-Duration Hypomania",
+        "start": "907",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 337,
+        "title": "Caffeine Use Disorder",
+        "start": "910",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 338,
+        "title": "Internet Gaming Disorder",
+        "start": "913",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 339,
+        "title": "Neurobehavioral Disorder Associated With Prenatal Alcohol Exposure",
+        "start": "916",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 340,
+        "title": "Suicidal Behavior Disorder",
+        "start": "920",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 341,
+        "title": "Nonsuicidal Self-Injury Disorder",
+        "start": "923",
+        "part": "Conditions for Further Study"
+      },
+      {
+        "num": 342,
+        "title": "Appendix",
+        "start": "927",
+        "part": "Appendix"
+      },
+      {
+        "num": 343,
+        "title": "Alphabetical Listing of DSM-5-TR Diagnoses and ICD-10-CM Codes",
+        "start": "929",
+        "part": "Appendix"
+      },
+      {
+        "num": 344,
+        "title": "Numerical Listing of DSM-5-TR Diagnoses and ICD-10-CM Codes",
+        "start": "957",
+        "part": "Appendix"
+      },
+      {
+        "num": 345,
+        "title": "DSM-5 Advisors and Other Contributors",
+        "start": "983",
+        "part": "Appendix"
+      },
+      {
+        "num": 346,
+        "title": "Index",
+        "start": "1005",
+        "part": "Index"
+      }
+    ]
+  },
   "psycho-didi": {
     "title": "Psycho Didi Notes (12 subjects, with her diagrams)",
     "subject": "Psycho Didi Notes",

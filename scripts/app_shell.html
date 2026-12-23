@@ -284,6 +284,7 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd h2{border-top:2px solid var(--bk);padding-top:.7em}
 .cd h3{font-size:1.16em;color:var(--head);margin:1.7em 0 .5em}
 .cd h4{font-size:1.04em;margin:1.5em 0 .4em;color:var(--ink-strong)}
+.art h1,.cd :is(h2,h3,h4,h5){overflow-wrap:anywhere}
 .cd h5{font-size:1em;margin:1.3em 0 .3em;color:var(--bk)}
 .cd h2,.cd h3,.cd h4,.cd h5,.cd .cd-pp{break-after:avoid;-webkit-column-break-after:avoid}
 .cd .cd-c{font-family:var(--mono);font-size:.86em;font-weight:650;color:var(--bk)}
@@ -321,6 +322,18 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 @media(min-width:720px){.cd .wide td .rb-m{padding-left:.9em}.cd .wide td .rb-m .m{min-width:.9em;margin-left:-.9em}.cd .wide .rb-in{padding-left:.5em}.cd .wide.tight :is(td,th){font-size:.72em!important;padding:.3em!important}.cd .wide.tight :is(td,th),.cd .wide.tight p{hyphens:auto!important;-webkit-hyphens:auto!important}.cd .wide.tiny :is(td,th){font-size:.64em!important;padding:.3em .2em!important}.cd .wide.tight .rb-in{padding-left:0}}
 @media(max-width:719px){.cd .rb-m.l1{margin-left:.9em}.cd .rb-m.l2{margin-left:1.8em}.cd .rb-m.l3{margin-left:2.7em}.cd .rb-m.l4{margin-left:3.6em}}
 .cd .rb-m .m{display:inline-block;min-width:2em;margin-left:-2em}
+.cd .rb-hd{display:flex;justify-content:space-between;gap:1em;margin:.7em 0 .5em;padding-bottom:.4em;border-bottom:1px solid var(--line2)}
+.cd .rb-hd span{min-width:0;overflow-wrap:anywhere}
+.cd .rb-hd .cd-c{flex:none;text-align:right;max-width:45%}
+.cd .rb-grp{font-size:.9em;font-weight:650;color:var(--ink2)}
+.cd .cd-row .i1{padding-left:1.2em}
+.cd .cd-row .i2{padding-left:2.4em}
+.cd .qn table{table-layout:auto!important}
+.cd .qn :is(td,th){font-size:.78em!important;padding:.4em .35em!important}
+.cd :is(.qn,.cod) :is(td,th),.cd :is(.qn,.cod) :is(td,th) p{overflow-wrap:normal!important;word-break:normal!important}
+.cd .qn td .rb-m{padding-left:0}
+.cd .qn td .rb-m .m{min-width:1.3em;margin-left:0}
+.cd .cfi td{width:50%;vertical-align:top}
 .cd .rb-by{text-align:right;font-size:.92em}
 .cd p>img{display:block;max-width:100%;height:auto;margin:1.2em auto .4em;border-radius:8px;background:#fff}
 @media(min-width:720px){.cd .wide table{table-layout:auto!important}.cd .wide :is(td,th){padding:.4em .4em!important;font-size:.8em!important;overflow-wrap:normal!important;word-break:normal!important}.cd .wide :is(td,th) p{overflow-wrap:normal!important}}
@@ -338,6 +351,14 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 @media (max-width:719px){
   .cd .stack table,.cd .stack tbody,.cd .stack tr,.cd .stack td{display:block;border:0}
   .cd .stack tr:first-child{display:none}
+  .cd .two tr:nth-child(2){display:none}
+  .cd .cfi table,.cd .cfi tbody,.cd .cfi tr,.cd .cfi :is(td,th){display:block;width:auto;border:0}
+  .cd .cfi tr{border-bottom:1px solid var(--line2)}
+  .cd .cfi td:first-child:not(.full){font-size:.86em;color:var(--ink2)}
+  .cd :is(.qn,.cod){overflow-x:auto}
+  .cd .cod :is(td,th){padding:.5em .55em!important}
+  .cd .wide:not(.stack) table{min-width:600px}
+  .cd .qn table{min-width:640px}
   .cd .stack tr{border:1px solid var(--line2);border-radius:10px;margin:0 0 .8em;padding:.4em .9em}
   .cd .stack td{padding:.35em 0;background:none!important}
   .cd .stack td:first-child{font-weight:700}
@@ -1199,6 +1220,7 @@ const THEME={
   "fish-text":{c:"125,211,252",cl:"2,82,128",ic:"🔎"},
   "sims-text":{c:"125,211,252",cl:"2,82,128",ic:"🪞"},
   "ksph-text":{c:"125,211,252",cl:"2,82,128",ic:"🩺"},
+  "dsm5tr-text":{c:"252,165,165",cl:"153,27,27",ic:"📕"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
@@ -1509,7 +1531,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];

@@ -459,9 +459,9 @@
   };
 
   // DSM-5-TR exam cut: 81 disorders as a 9 x 9 grid, coloured by family
-  B["dsm5tr-exam-cut"] = function (ctx, R) {
+  function dsmCover(top, deep, sub, line) { return function (ctx, R) {
     var hues = ["#ff6b5b", "#ff9f43", "#ffd24d", "#8be36b", "#3fd6b4", "#4cb8ff", "#7d8cff", "#c07bff", "#ff6fb5"];
-    fillBg(ctx, "#1d2230", "#08090d", 400, 640);
+    fillBg(ctx, top, deep, 400, 640);
     var s = 62, gap = 10, x0 = 400 - (9 * s + 8 * gap) / 2, y0 = 360;
     for (var r = 0; r < 9; r++) for (var c = 0; c < 9; c++) {
       var lit = R() < 0.2, x = x0 + c * (s + gap), y = y0 + r * (s + gap);
@@ -470,10 +470,13 @@
       ctx.beginPath(); ctx.roundRect(x, y, s, s, 12); ctx.fill();
     }
     text(ctx, "DSM-5-TR", { x: X0, y: 196, w: X1 - X0, weight: 800, max: 120, family: "'Avenir Next'", color: "#fff", lines: 1, track: -0.03 });
-    caps(ctx, "The Exam Cut", { x: X0, y: 262, w: X1 - X0, weight: 700, max: 30, family: "'Avenir Next'", color: "#ff7b47", track: 0.3, lines: 1 });
-    text(ctx, "81 disorders, the parts that get asked", { x: X0, y: 1080, w: X1 - X0, weight: 500, max: 30, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
+    caps(ctx, sub, { x: X0, y: 262, w: X1 - X0, weight: 700, max: 30, family: "'Avenir Next'", color: "#ff7b47", track: 0.3, lines: 1 });
+    text(ctx, line, { x: X0, y: 1080, w: X1 - X0, weight: 500, max: 30, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
     imprint(ctx, X0, 1150, "rgba(255,255,255,.5)");
-  };
+  }; }
+  B["dsm5tr-exam-cut"] = dsmCover("#1d2230", "#08090d", "The Exam Cut", "81 disorders, the parts that get asked");
+  // the real DSM-5-TR text: the same lights on dark red
+  B["dsm5tr-text"] = dsmCover("#6b1a22", "#14060a", "The full text", "Word for word, all 1,050 pages");
 
   // ICD-11 CDDR: the classification as a tree, one chapter branching into its groupings and codes
   B["icd11-cddr"] = function (ctx, R) {
