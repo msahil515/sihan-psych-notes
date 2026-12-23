@@ -258,6 +258,26 @@
     imprint(ctx, X0, 1150, ice);
   };
 
+  // Richards: a card index, one card behind the other with its letter on the tab
+  B["richards-text"] = function (ctx, R) {
+    var ink = "#1c2340", bg = "#f3c343", cols = ["#d9482f", "#f7f1e3", "#2b6c8f", "#f7f1e3", "#1f8a70", "#f7f1e3", "#1c2340"], L = ["A", "E", "I", "M", "P", "S", "Z"];
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    for (var k = 0; k < 7; k++) {
+      var x = 92 + k * 8, y = 560 + k * 74, w = 596, tw = 108, tx = x + (k * 163) % (w - tw - 20) + 10, c = cols[k], light = c === "#f7f1e3";
+      ctx.shadowColor = "rgba(28,35,64,.35)"; ctx.shadowBlur = 22; ctx.shadowOffsetY = -4;
+      ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(x, H); ctx.lineTo(x, y); ctx.lineTo(tx, y); ctx.lineTo(tx + 14, y - 58); ctx.lineTo(tx + tw - 14, y - 58); ctx.lineTo(tx + tw, y); ctx.lineTo(x + w, y); ctx.lineTo(x + w, H); ctx.closePath(); ctx.fill();
+      ctx.shadowColor = "transparent"; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+      ctx.fillStyle = hex(light ? ink : "#ffffff", 0.35); ctx.fillRect(x + 24, y + 26, w - 48, 2);
+      ctx.fillStyle = light ? ink : "#fff"; ctx.letterSpacing = "0px"; ctx.textAlign = "center"; ctx.font = "700 44px Futura"; ctx.fillText(L[k], tx + tw / 2, y - 12); ctx.textAlign = "left";
+    }
+    caps(ctx, "Graham Richards", { x: X0, y: 116, w: X1 - X0, weight: 600, max: 22, family: "'Avenir Next'", color: ink, track: 0.2, lines: 1 });
+    rule(ctx, X0, 142, X1 - X0, ink, 4);
+    text(ctx, "Psychology", { x: X0, y: 256, w: X1 - X0, weight: 700, max: 112, family: "Futura", color: ink, lines: 1, track: -0.02 });
+    text(ctx, "The Key Concepts", { x: X0, y: 330, w: X1 - X0, weight: 500, max: 56, family: "Futura", color: "#b4321d", lines: 1 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 392, w: X1 - X0, weight: 700, max: 18, family: "'Avenir Next'", color: ink, track: 0.1 });
+    imprint(ctx, 164, 1150, "#ffffff");
+  };
+
   // Baron & Branscombe: people as points, pulled into groups
   function baronCover(navy, amber, ink, sky, bg1, bg2, line) { return function (ctx, R) {
     fillBg(ctx, bg1, bg2, 420, 360);
