@@ -68,6 +68,8 @@ def main():
             b["locked"] = MAN[b["key"]]["locked"]
             if "picsMB" in MAN[b["key"]]:  # its pictures (docs/lockpics/) are fetched chapter by chapter, not precached
                 b["picsMB"] = MAN[b["key"]]["picsMB"]
+            if MAN[b["key"]].get("scan"):
+                b["scan"] = True
         if (DOCS / "covers" / f'{b["key"]}.webp').exists():  # drawn cover (scripts/covers/render.cjs)
             b["cover"] = f'covers/{b["key"]}.webp'
     payload = json.dumps({"books": books, "docs": docs, "build": BUILD, "gloss": GLOSS}, ensure_ascii=False)

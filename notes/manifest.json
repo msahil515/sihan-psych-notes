@@ -18993,6 +18993,208 @@
       }
     ]
   },
+  "singh-text": {
+    "title": "Tests, Measurements and Research Methods in Behavioural Sciences, the Real Book, Every Page as Printed (A. K. Singh)",
+    "subject": "A. K. Singh, full book",
+    "pages": 735,
+    "locked": "singh-text-0e942ec1b8.bin",
+    "chapters": [
+      {
+        "num": "i",
+        "title": "Contents",
+        "start": 1,
+        "pics": "singh-text-i-b660c82de2.bin"
+      },
+      {
+        "num": 1,
+        "title": "Introduction to Measurement",
+        "start": 3,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-1-d9571e9b02.bin"
+      },
+      {
+        "num": 2,
+        "title": "Test Construction",
+        "start": 21,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-2-9f6be6907e.bin"
+      },
+      {
+        "num": 3,
+        "title": "Item Writing",
+        "start": 36,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-3-e49c47e50e.bin"
+      },
+      {
+        "num": 4,
+        "title": "Item Analysis",
+        "start": 57,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-4-71a88d7c4a.bin"
+      },
+      {
+        "num": 5,
+        "title": "Reliability",
+        "start": 79,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-5-62ae57697c.bin"
+      },
+      {
+        "num": 6,
+        "title": "Validity",
+        "start": 104,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-6-e27cdf5fe1.bin"
+      },
+      {
+        "num": 7,
+        "title": "Norms and Test Scales",
+        "start": 125,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-7-644780dac4.bin"
+      },
+      {
+        "num": 8,
+        "title": "Response Set in Test Scores",
+        "start": 140,
+        "part": "PART ONE: Principles of Test Construction",
+        "pics": "singh-text-8-99da77d957.bin"
+      },
+      {
+        "num": 9,
+        "title": "Measurement of Intelligence, Aptitude and Achievement",
+        "start": 149,
+        "part": "PART TWO: Principles of Measurement",
+        "pics": "singh-text-9-1c332d52d1.bin"
+      },
+      {
+        "num": 10,
+        "title": "Measurement of Personality",
+        "start": 186,
+        "part": "PART TWO: Principles of Measurement",
+        "pics": "singh-text-10-f964ba5651.bin"
+      },
+      {
+        "num": 11,
+        "title": "Projective Techniques",
+        "start": 219,
+        "part": "PART TWO: Principles of Measurement",
+        "pics": "singh-text-11-92e71a959b.bin"
+      },
+      {
+        "num": 12,
+        "title": "Techniques of Observation and Data Collection",
+        "start": 267,
+        "part": "PART TWO: Principles of Measurement",
+        "pics": "singh-text-12-ff6a9b30f9.bin"
+      },
+      {
+        "num": 13,
+        "title": "Scaling Techniques",
+        "start": 315,
+        "part": "PART TWO: Principles of Measurement",
+        "pics": "singh-text-13-9ca4542415.bin"
+      },
+      {
+        "num": 14,
+        "title": "Sampling",
+        "start": 365,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-14-6160a10061.bin"
+      },
+      {
+        "num": 15,
+        "title": "Social Scientific Research",
+        "start": 392,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-15-1550bddc4e.bin"
+      },
+      {
+        "num": 16,
+        "title": "Single-Subject Experimental Research and Small N Research",
+        "start": 433,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-16-b5d2cfc3ca.bin"
+      },
+      {
+        "num": 17,
+        "title": "Historical Research",
+        "start": 446,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-17-2ccc8b187c.bin"
+      },
+      {
+        "num": 18,
+        "title": "The Problem and the Hypothesis",
+        "start": 451,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-18-9b79aa5d0a.bin"
+      },
+      {
+        "num": 19,
+        "title": "Reviewing the Literature",
+        "start": 466,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-19-65ccb76e83.bin"
+      },
+      {
+        "num": 20,
+        "title": "Variables",
+        "start": 474,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-20-b48fa81939.bin"
+      },
+      {
+        "num": 21,
+        "title": "Research Design",
+        "start": 491,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-21-b9c90229ad.bin"
+      },
+      {
+        "num": 22,
+        "title": "Qualitative Research",
+        "start": 555,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-22-46da2db06c.bin"
+      },
+      {
+        "num": 23,
+        "title": "Carrying Out Statistical Analyses",
+        "start": 593,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-23-4e5133e0dc.bin"
+      },
+      {
+        "num": 24,
+        "title": "Writing a Research Report and a Research Proposal",
+        "start": 669,
+        "part": "PART THREE: Principles of Research Methodology",
+        "pics": "singh-text-24-21462d56dc.bin"
+      },
+      {
+        "num": "Q",
+        "title": "Objective Questions",
+        "start": 683,
+        "pics": "singh-text-Q-6c14eee8c2.bin"
+      },
+      {
+        "num": "A",
+        "title": "Appendix A: Major Events in the History of Measurement and Psychological Testing",
+        "start": 711,
+        "pics": "singh-text-A-8d6d32b8f9.bin"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": 753,
+        "pics": "singh-text-G-331646da51.bin"
+      }
+    ],
+    "scan": true,
+    "picsMB": 70
+  },
   "counselling-sharf": {
     "title": "Theories of Psychotherapy & Counseling (Sharf, 6th ed.)",
     "file": "Richard S. Sharf - Theories of Psychotherapy and Counseling",

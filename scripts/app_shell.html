@@ -346,9 +346,21 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd .rb-in.rb-i2{padding-left:2.2em}
 .cd tr.rb-th th{text-align:left;background:var(--panel2)}
 .cd img[data-lk]{cursor:zoom-in}
+.pgs .pgt{display:none}
+.pgs .pgp{margin:0 0 12px;break-inside:avoid}
+.pgs .pgp img{display:block;width:100%;height:auto;margin:0 auto;border-radius:4px;background:#fff}
+.openbook .pgs .pgp img{width:auto;max-width:100%;max-height:calc(var(--pg-imgmax,80%) + 80px)}
+html[data-theme="dark"] .pgs .pgp img,html[data-theme="dark"] .lkview.scan img{filter:invert(.93)}
+html[data-theme="dark"] .lkview.scan{background:#121212}
+.pgx{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;font:14px/1.35 var(--sans)}
+.pgx b{flex-basis:100%;font-weight:600;color:var(--ink2)}
+.pgx button{font:inherit;text-align:left;color:var(--ink);background:var(--panel2);border:1px solid var(--line,var(--muted));border-radius:10px;padding:9px 12px;min-height:40px;cursor:pointer}
+.pgx button i{font-style:normal;color:var(--muted);margin-left:6px}
+@media(max-width:719px){.pgs .pgp{margin-inline:-14px}}
 .lkview{position:fixed;inset:0;z-index:90;overflow:auto;background:#fff;cursor:zoom-out}
 .lkview img{display:block;width:max(100%,1000px);max-width:none;height:auto;margin:auto}
 @media(min-width:1000px){.lkview img{width:auto;max-width:100%;max-height:100vh}}
+.lkview.scan img{width:max(min(100%,1200px),1000px);max-width:none;max-height:none}
 .pics-off{margin:0 0 24px;font:15px/1.5 var(--sans);color:var(--ink2);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
 .pics-off button{height:48px;padding:0 22px;border:1px solid var(--line2);border-radius:999px;background:var(--panel2);color:var(--ink-strong);font:600 15px var(--sans)}
 .lockbox{border:1px solid var(--line2);border-radius:14px;background:var(--panel2);padding:18px 20px;margin:0 0 24px;font-family:var(--sans);color:var(--ink)}
@@ -1235,6 +1247,7 @@ const THEME={
   "ksph-text":{c:"125,211,252",cl:"2,82,128",ic:"🩺"},
   "dsm5tr-text":{c:"252,165,165",cl:"153,27,27",ic:"📕"},
   "sharf-text":{c:"110,231,183",cl:"6,95,70",ic:"💬"},
+  "singh-text":{c:"147,197,253",cl:"30,64,120",ic:"📐"},
   "barlow-text":{c:"216,180,254",cl:"107,33,168",ic:"🧠"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
@@ -1359,16 +1372,35 @@ async function loadPics(d){
     const b=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},LKEY,new Uint8Array(buf,12)),v=new DataView(b),n=v.getUint32(0,true);
     if(current!==d||!im.length||!im[0].isConnected)return;   // he has turned to another chapter
     let at=4*(n+1);const urls=[];
-    for(let i=0;i<n;i++){const z=v.getUint32(4*(i+1),true);urls.push(URL.createObjectURL(new Blob([new Uint8Array(b,at,z)],{type:'image/webp'})));at+=z;}
+    for(let i=0;i<n;i++){const z=v.getUint32(4*(i+1),true);urls.push(URL.createObjectURL(new Blob([new Uint8Array(b,at,z)],{type:im[0].closest('.pgs')?'image/avif':'image/webp'})));at+=z;}
     LK_URLS=urls;
-    im.forEach(e=>{e.src=urls[+e.dataset.lk];e.setAttribute('role','button');e.onclick=ev=>{ev.stopPropagation();zoomPic(e.src,e.alt);};});
+    im.forEach(e=>{e.src=urls[+e.dataset.lk];e.setAttribute('role','button');e.onclick=ev=>{ev.stopPropagation();const b=e.getBoundingClientRect();zoomPic(e.src,e.alt,ev.clientX?[(ev.clientX-b.left)/b.width,(ev.clientY-b.top)/b.height]:[0,0],!!e.closest('.pgs'));};});
   }catch(x){if(current===d)im.forEach(e=>{e.src=lkBlank(e.getAttribute('width'),e.getAttribute('height'),LK_OFF);});}
 }
-function zoomPic(src,alt){
-  const z=document.createElement('div');z.className='lkview';z.innerHTML='<img>';z.firstChild.src=src;z.firstChild.alt=alt;
+function zoomPic(src,alt,at,scan){   // at: where he tapped, so that part is on screen
+  const z=document.createElement('div');z.className='lkview'+(scan?' scan':'');z.innerHTML='<img>';z.firstChild.src=src;z.firstChild.alt=alt;
   const esc=e=>{if(e.key==='Escape')z.onclick();};
   z.onclick=()=>{z.remove();removeEventListener('keydown',esc);};addEventListener('keydown',esc);
   document.body.appendChild(z);
+  const im=z.firstChild;im.decode().then(()=>z.scrollTo(at[0]*im.offsetWidth-z.clientWidth/2,at[1]*im.offsetHeight-z.clientHeight/2)).catch(()=>{});
+}
+// A book whose PDF is only photos of the pages (A. K. Singh) is shown as those pages (.pgp), so no word is guessed. The
+// text a computer read off each page is hidden in .pgt: it is only there for search to find the page.
+function goPage(n){
+  const e=view.querySelector(`.pgp[data-pg="${n}"]`);if(!e)return;
+  if(PAGED){const x=e.getBoundingClientRect().left-view.querySelector('.art').getBoundingClientRect().left-PAD_H;CUR=Math.min(NSPREADS-1,Math.max(0,Math.floor((x+4)/SPREAD_PITCH)));applyPaged();}
+  else main.scrollTo({top:main.scrollTop+e.getBoundingClientRect().top-main.getBoundingClientRect().top-64});
+}
+function addScanNav(d){
+  const pg=view.querySelector('.pgs');if(!pg)return;
+  const term=q.value.trim().toLowerCase().replace(/\s+/g,' ');
+  const hit=term?[...pg.querySelectorAll('.pgp')].filter(e=>e.querySelector('.pgt').textContent.toLowerCase().includes(term)).map(e=>e.dataset.pg):[];
+  if(hit.length){
+    const f=document.createElement('div');f.className='pgx pgx-hits';f.innerHTML=`<b>Pages with \u201c${escHTML(term)}\u201d</b>`+hit.map(n=>`<button type="button" data-go="${n}">${n}</button>`).join('');
+    pg.before(f);
+  }
+  view.querySelectorAll('.pgx [data-go]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();goPage(b.dataset.go);});
+  if(hit.length)setTimeout(()=>{if(current===d)goPage(hit[0]);},250);   // after the pages are laid out
 }
 // on the book's page, once it is unlocked
 async function addPicsBox(){
@@ -1378,10 +1410,10 @@ async function addPicsBox(){
   let left=ds.filter(d=>!have.has(picURL(d)));
   if(!hero||!hero.isConnected||view.querySelector('.pics-off'))return;
   const f=document.createElement('div');f.className='pics-off';hero.after(f);
-  const done=()=>{f.textContent='All pictures are saved. The whole book opens offline.';};
+  const done=()=>{f.textContent=`All ${b.scan?'pages':'pictures'} are saved. The whole book opens offline.`;};
   if(!left.length)return done();
-  f.innerHTML='<span aria-live="polite">The words open offline. Pictures are saved as you open each chapter.</span><button type="button"></button>';
-  const msg=f.querySelector('span'),btn=f.querySelector('button');btn.textContent=`Save all pictures (${b.picsMB} MB)`;
+  f.innerHTML='<span aria-live="polite">'+(b.scan?'These are the printed pages. They are':'The words open offline. Pictures are')+' saved as you open each chapter.</span><button type="button"></button>';
+  const msg=f.querySelector('span'),btn=f.querySelector('button');btn.textContent=`Save all ${b.scan?'pages':'pictures'} (${b.picsMB} MB)`;
   btn.onclick=async()=>{
     btn.disabled=true;if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
     try{
@@ -1604,7 +1636,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 const SHELVES=[
   ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal','barlow-text']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
-  ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
+  ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','singh-text','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
 function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0]:ARCH.has(key)?'Old version':SHELVES[SHELVES.length-1][0];}
 // cover colours: each book's own, dark enough for white type (the six that shared the blue fallback get their own)
@@ -1751,6 +1783,7 @@ function openDoc(d){
   const cols=colsForViewport();
   if(cols>=1) renderBookReader(d,cols);
   else renderScrollReader(d);
+  addScanNav(d);
   loadPics(d);
   setTitle(cleanTitle(d.title));
   renderNav();closeNav();

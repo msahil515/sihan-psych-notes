@@ -337,8 +337,7 @@
   };
 
   // A.K. Singh: graph paper, a normal curve and a measuring rule
-  B["singh-research-methods"] = function (ctx, R) {
-    var sand = "#ecdfc2", ink = "#2a1b0b", terra = "#c4552b", gridc = "#cdb88e";
+  function singhCover(sand, ink, terra, gridc, line) { return function (ctx, R) {
     ctx.fillStyle = sand; ctx.fillRect(0, 0, W, H);
     for (var gx = 40; gx < W; gx += 20) { ctx.fillStyle = hex(gridc, gx % 100 === 0 ? 0.9 : 0.4); ctx.fillRect(gx, 480, 1, 560); }
     for (var gy = 480; gy <= 1040; gy += 20) { ctx.fillStyle = hex(gridc, gy % 100 === 80 ? 0.9 : 0.4); ctx.fillRect(40, gy, W - 80, 1); }
@@ -353,11 +352,14 @@
     for (var i = 0; i < 26; i++) { var px = 120 + R() * 560, py = 560 + R() * 120; ctx.beginPath(); ctx.arc(px, py - (px - 120) * 0.12, 5, 0, 7); ctx.fillStyle = hex(terra, 0.85); ctx.fill(); }
     ctx.strokeStyle = terra; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(110, 690); ctx.lineTo(700, 600); ctx.stroke();
     var y = text(ctx, "Tests, Measurements and Research Methods", { x: X0, y: 150, w: X1 - X0, weight: 700, max: 66, family: "Baskerville", color: ink, lines: 3, lh: 1.02 });
-    text(ctx, "in Behavioural Sciences", { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 34, family: "Baskerville", style: "italic", color: hex(ink, 0.75), lines: 1 });
+    text(ctx, line, { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 34, family: "Baskerville", style: "italic", color: hex(ink, 0.75), lines: 1 });
     ctx.fillStyle = terra; ctx.fillRect(0, 1070, W, 130);
     caps(ctx, "Arun Kumar Singh", { x: X0, y: 1132, w: 440, weight: 700, max: 24, family: "'Avenir Next'", color: "#fff", track: 0.22, lines: 1 });
     imprint(ctx, X1, 1132, "rgba(255,255,255,.75)", "right");
-  };
+  }; }
+  B["singh-research-methods"] = singhCover("#ecdfc2", "#2a1b0b", "#c4552b", "#cdb88e", "in Behavioural Sciences");
+  // the real book: the same graph paper in blue
+  B["singh-text"] = singhCover("#d5e2ee", "#0d2036", "#2a62a3", "#9db6cf", "The full book, every page as printed");
 
   // Sharf: two people, two circles, and the space where they meet
   function sharfCover(bg1, bg2, green, cream, peach, line, ed) { return function (ctx, R) {

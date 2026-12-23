@@ -38,6 +38,7 @@ items = list(man.items()); pos = [k for k, _ in items].index(after) + 1
 book = {"title": title, "subject": subject, "pages": int(pages), "locked": name,
         "chapters": [{"num": c["num"], "title": c["title"], "start": c["start"], **({"part": c["part"]} if "part" in c else {}),
                       **({"pics": pf[str(c["num"])]} if str(c["num"]) in pf else {})} for c in ch]}
+if any('<div class="pgs">' in c["html"] for c in ch): book["scan"] = True   # pictures of the printed pages, see goPage() in the app
 if pf: book["picsMB"] = round(sum((lp / f).stat().st_size for f in pf.values()) / 1e6)
 M.write_text(json.dumps(collections.OrderedDict(items[:pos] + [(key, book)] + items[pos:]), indent=2, ensure_ascii=False) + "\n")
 print(name, len(ch), "chapters", round(len(blob) / 1024), "KB")
