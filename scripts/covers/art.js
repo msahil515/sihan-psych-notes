@@ -234,9 +234,8 @@
   };
 
   // Baron & Branscombe: people as points, pulled into groups
-  B["baron-social-psychology"] = function (ctx, R) {
-    var navy = "#0f1f47", amber = "#f6a623", ink = "#13213f", sky = "#9cc3ff";
-    fillBg(ctx, "#18306a", "#070f26", 420, 360);
+  function baronCover(navy, amber, ink, sky, bg1, bg2, line) { return function (ctx, R) {
+    fillBg(ctx, bg1, bg2, 420, 360);
     var hubs = [[250, 300], [560, 230], [470, 560], [180, 600]], nodes = [];
     for (var i = 0; i < 170; i++) {
       var h = hubs[Math.floor(R() * hubs.length)], spread = R() < 0.25 ? 300 : 105, a = R() * 7, r = Math.sqrt(R()) * spread;
@@ -256,10 +255,14 @@
     ctx.globalAlpha = 1;
     ctx.fillStyle = amber; ctx.fillRect(0, 780, W, H - 780);
     var y = text(ctx, "Social Psychology", { x: X0, y: 900, w: X1 - X0 - 130, weight: 800, max: 86, family: "'Avenir Next'", color: ink, lines: 2, lh: 0.98, track: -0.03 });
+    if (line) text(ctx, line, { x: X0, y: 1060, w: X1 - X0, weight: 500, max: 32, family: "'Avenir Next'", color: hex(ink, 0.85), lines: 1 });
     caps(ctx, "Robert A. Baron  ·  Nyla R. Branscombe", { x: X0, y: 1110, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: ink, lines: 1 });
     roundel(ctx, 664, 780, 62, "13th", navy, "#fff", "rgba(255,255,255,.35)");
     imprint(ctx, X0, 1158, hex(ink, 0.7));
-  };
+  }; }
+  B["baron-social-psychology"] = baronCover("#0f1f47", "#f6a623", "#13213f", "#9cc3ff", "#18306a", "#070f26");
+  // the real book: the same crowd in green and rose
+  B["baron-text"] = baronCover("#0b3b34", "#f59bb0", "#3b0f1e", "#9ff0dc", "#0f5a4e", "#041a17", "The full text, word for word");
 
   // Pinel & Barnes: the brain made of points of light (the same brain as the app icons)
   function pinelCover(blue, bg1, bg2, ink, line) { return function (ctx, R) {

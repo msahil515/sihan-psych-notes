@@ -12154,6 +12154,180 @@
       }
     ]
   },
+  "baron-text": {
+    "title": "Social Psychology, the Real Book, Word for Word (Baron and Branscombe, 13th edition, 2012)",
+    "subject": "Social Psychology, full text",
+    "pages": 539,
+    "locked": "baron-text-50debe40b1.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright page",
+        "start": "",
+        "part": "Front matter",
+        "pics": "baron-text-front-5f89b203ae.bin"
+      },
+      {
+        "num": "C",
+        "title": "Brief Contents, Contents and Special Features",
+        "start": "vii",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "xix",
+        "part": "Front matter",
+        "pics": "baron-text-P-3664674e75.bin"
+      },
+      {
+        "num": "A",
+        "title": "Acknowledgments; About the Authors",
+        "start": "xxvii",
+        "part": "Front matter",
+        "pics": "baron-text-A-d5fdb1d5bd.bin"
+      },
+      {
+        "num": 1,
+        "title": "Social Psychology: The Science of the Social Side of Life",
+        "start": "2",
+        "part": "Chapters",
+        "pics": "baron-text-1-fd39ab4861.bin"
+      },
+      {
+        "num": 2,
+        "title": "Social Cognition: How We Think About the Social World",
+        "start": "34",
+        "part": "Chapters",
+        "pics": "baron-text-2-ee9c8ee02d.bin"
+      },
+      {
+        "num": 3,
+        "title": "Social Perception: Perceiving and Understanding Others",
+        "start": "68",
+        "part": "Chapters",
+        "pics": "baron-text-3-71dc65a204.bin"
+      },
+      {
+        "num": 4,
+        "title": "The Self: Answering the Question “Who Am I?”",
+        "start": "102",
+        "part": "Chapters",
+        "pics": "baron-text-4-ea968798cf.bin"
+      },
+      {
+        "num": 5,
+        "title": "Attitudes: Evaluating and Responding to the Social World",
+        "start": "138",
+        "part": "Chapters",
+        "pics": "baron-text-5-a442832ffd.bin"
+      },
+      {
+        "num": 6,
+        "title": "The Causes, Effects, and Cures of Stereotyping, Prejudice, and Discrimination",
+        "start": "176",
+        "part": "Chapters",
+        "pics": "baron-text-6-64dcbbe995.bin"
+      },
+      {
+        "num": 7,
+        "title": "Interpersonal Attraction, Close Relationships, and Love",
+        "start": "214",
+        "part": "Chapters",
+        "pics": "baron-text-7-06abd86ce6.bin"
+      },
+      {
+        "num": 8,
+        "title": "Social Influence: Changing Others’ Behavior",
+        "start": "252",
+        "part": "Chapters",
+        "pics": "baron-text-8-570df32eb7.bin"
+      },
+      {
+        "num": 9,
+        "title": "Prosocial Behavior: Helping Others",
+        "start": "288",
+        "part": "Chapters",
+        "pics": "baron-text-9-aa81d63c40.bin"
+      },
+      {
+        "num": 10,
+        "title": "Aggression: Its Nature, Causes, and Control",
+        "start": "320",
+        "part": "Chapters",
+        "pics": "baron-text-10-7171e8ac7e.bin"
+      },
+      {
+        "num": 11,
+        "title": "Groups and Individuals: The Consequences of Belonging",
+        "start": "358",
+        "part": "Chapters",
+        "pics": "baron-text-11-e2676e3162.bin"
+      },
+      {
+        "num": 12,
+        "title": "Social Psychology: A Guide to Dealing with Adversity and Achieving a Happy Life",
+        "start": "396",
+        "part": "Chapters",
+        "pics": "baron-text-12-925caa8542.bin"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "429",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R1",
+        "title": "References, pages 437 to 446",
+        "start": "437",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R2",
+        "title": "References, pages 447 to 456",
+        "start": "447",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R3",
+        "title": "References, pages 457 to 466",
+        "start": "457",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R4",
+        "title": "References, pages 467 to 476",
+        "start": "467",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R5",
+        "title": "References, pages 477 to 482",
+        "start": "477",
+        "part": "Back of the book"
+      },
+      {
+        "num": "CR",
+        "title": "Photo Credits",
+        "start": "483",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Name Index",
+        "start": "485",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "499",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 9
+  },
   "pinel-biopsychology": {
     "title": "Biopsychology (Pinel & Barnes, 11th ed.)",
     "file": "Biopsychology8thEdi-pinel.pdf",
