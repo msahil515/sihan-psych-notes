@@ -27,7 +27,7 @@ def build_docs():
         for c in b["chapters"]:
             if b.get("locked"):  # paid book: only the names are public, the text is in docs/locked/ (scripts/lock_book.py)
                 docs.append({"book": key, "bookTitle": b["title"], "subject": b["subject"],
-                             "num": c["num"], "title": c["title"], "html": None, "text": ""})
+                             "num": c["num"], "title": c["title"], "html": None, "text": "", **({"part": c["part"]} if "part" in c else {})})
                 continue
             f = NOTES / key / (c["slug"] + ".md")
             fh = NOTES / key / (c["slug"] + ".html")

@@ -309,6 +309,16 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd .rb-dl dd{margin:.25em 0 0}
 .cd .rb-ix p{margin:.25em 0!important;padding-left:1.4em;text-indent:-1.4em}
 .cd .rb-ix p.s{padding-left:2.8em}
+.cd .rb-ix p.s2{padding-left:4.2em}
+.cd .rb-m{padding-left:2em;margin:.45em 0}
+.cd .rb-m.l1{margin-left:1.6em}
+.cd .rb-m.l2{margin-left:3.2em}
+.cd .rb-m .m{display:inline-block;min-width:2em;margin-left:-2em}
+.cd .rb-by{text-align:right;font-size:.92em}
+.cd p>img{display:block;max-width:100%;height:auto;margin:1.2em auto .4em;border-radius:8px;background:#fff}
+@media(min-width:720px){.cd .wide table{table-layout:auto!important}.cd .wide :is(td,th){padding:.4em .4em!important;font-size:.8em!important;overflow-wrap:normal!important;word-break:normal!important}.cd .wide :is(td,th) p{overflow-wrap:normal!important}}
+.cd p:has(>img){break-inside:avoid;break-after:avoid;-webkit-column-break-after:avoid}
+.openbook .cd p>img{max-height:var(--pg-imgmax,80%);width:auto}
 .lockbox{border:1px solid var(--line2);border-radius:14px;background:var(--panel2);padding:18px 20px;margin:0 0 24px;font-family:var(--sans);color:var(--ink)}
 .lockbox b{display:block;font-size:19px;color:var(--ink-strong)}
 .lockbox p{margin:6px 0 14px;font-size:15px;line-height:1.5;color:var(--ink2)}
@@ -1180,6 +1190,7 @@ const THEME={
   "sims-symptoms":{c:"52,211,153",cl:"4,120,87",ic:"🪞"},
   "fish-psychopathology":{c:"56,189,248",cl:"3,105,161",ic:"🔎"},
   "fish-text":{c:"125,211,252",cl:"2,82,128",ic:"🔎"},
+  "sims-text":{c:"125,211,252",cl:"2,82,128",ic:"🪞"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
@@ -1490,7 +1501,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];

@@ -182,12 +182,12 @@
   B["fish-text"] = fishCover("#123f78", "#050f24", "#7cc8ff", "#1b5fa8", true);
 
   // Sims: an iris, looking in
-  B["sims-symptoms"] = function (ctx, R) {
-    var gold = "#f6c76e", rose = "#d6557c", cream = "#fcefdc";
-    fillBg(ctx, "#4a1238", "#12030e", 420, 720);
+  function simsCover(top, deep, gold, rose, disc, full) { return function (ctx, R) {
+    var cream = "#fcefdc";
+    fillBg(ctx, top, deep, 420, 720);
     var cx = 420, cy = 700;
     for (var e = 0; e < 9; e++) { ctx.strokeStyle = hex(rose, 0.16 - e * 0.015); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(cx, cy, 330 + e * 34, 0, 7); ctx.stroke(); }
-    ctx.fillStyle = "#1a0614"; ctx.beginPath(); ctx.arc(cx, cy, 300, 0, 7); ctx.fill();
+    ctx.fillStyle = disc; ctx.beginPath(); ctx.arc(cx, cy, 300, 0, 7); ctx.fill();
     for (var i = 0; i < 1100; i++) {
       var a = R() * Math.PI * 2, r0 = 74 + R() * 30, r1 = 180 + R() * 118, bend = (R() - 0.5) * 0.18, t = R();
       ctx.strokeStyle = hex(mix(gold, rose, Math.min(1, (r1 - 180) / 118 * 0.8 + t * 0.3)), 0.22 + R() * 0.35);
@@ -209,7 +209,11 @@
     caps(ctx, "Femi Oyebode", { x: X0, y: 1118, w: 420, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.24 });
     imprint(ctx, X0, 1160, hex(cream, 0.55));
     roundel(ctx, 652, 1092, 62, "7th", gold, "#2a0820");
-  };
+    if (full) caps(ctx, "The full text, word for word", { x: X0, y: 1066, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: gold, track: 0.14 });
+  }; }
+  B["sims-symptoms"] = simsCover("#4a1238", "#12030e", "#f6c76e", "#d6557c", "#1a0614");
+  // the real Sims text: the same iris as the notes book, in blue
+  B["sims-text"] = simsCover("#123f78", "#050f24", "#ffd27a", "#4aa3ff", "#061530", true);
 
   // Schultz: three people in one head, overlapping
   B["schultz-personality"] = function (ctx, R) {

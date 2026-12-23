@@ -1901,6 +1901,185 @@
       }
     ]
   },
+  "sims-text": {
+    "title": "Sims' Symptoms in the Mind, the Real Book, Word for Word (Femi Oyebode, 7th edition, 2023)",
+    "subject": "Sims, full text",
+    "pages": 371,
+    "locked": "sims-text-480b4520ac.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, copyright page and contents",
+        "start": "i"
+      },
+      {
+        "num": "P",
+        "title": "Preface to the Seventh Edition",
+        "start": "vi"
+      },
+      {
+        "num": "M",
+        "title": "Additional Materials Within Accompanying Electronic Version",
+        "start": "vii"
+      },
+      {
+        "num": 1,
+        "title": "Fundamental Concepts of Descriptive Psychopathology",
+        "start": "3",
+        "part": "Section I: CONCEPTS AND METHOD"
+      },
+      {
+        "num": 2,
+        "title": "Eliciting the Symptoms of Mental Illness",
+        "start": "19",
+        "part": "Section I: CONCEPTS AND METHOD"
+      },
+      {
+        "num": 3,
+        "title": "Consciousness and Disturbed Consciousness",
+        "start": "31",
+        "part": "Section II: CONSCIOUSNESS AND COGNITION"
+      },
+      {
+        "num": 4,
+        "title": "Attention, Concentration, Orientation and Sleep",
+        "start": "43",
+        "part": "Section II: CONSCIOUSNESS AND COGNITION"
+      },
+      {
+        "num": 5,
+        "title": "Disturbance of Memory",
+        "start": "57",
+        "part": "Section II: CONSCIOUSNESS AND COGNITION"
+      },
+      {
+        "num": 6,
+        "title": "Disorder of Time",
+        "start": "73",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 7,
+        "title": "Pathology of Perception",
+        "start": "85",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 8,
+        "title": "Delusions and Other Erroneous Ideas",
+        "start": "111",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 9,
+        "title": "Disorder of the Thinking Process",
+        "start": "137",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 10,
+        "title": "Disorder of Speech and Language",
+        "start": "157",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 11,
+        "title": "Insight",
+        "start": "169",
+        "part": "Section III: AWARENESS OF REALITY: TIME, PERCEPTION AND JUDGEMENT"
+      },
+      {
+        "num": 12,
+        "title": "The Disordered Self",
+        "start": "181",
+        "part": "Section IV: SELF AND BODY"
+      },
+      {
+        "num": 13,
+        "title": "Depersonalization",
+        "start": "197",
+        "part": "Section IV: SELF AND BODY"
+      },
+      {
+        "num": 14,
+        "title": "Disorder of the Awareness of the Body",
+        "start": "207",
+        "part": "Section IV: SELF AND BODY"
+      },
+      {
+        "num": 15,
+        "title": "The Psychopathology of Pain",
+        "start": "231",
+        "part": "Section IV: SELF AND BODY"
+      },
+      {
+        "num": 16,
+        "title": "Affect and Emotional Disorders",
+        "start": "243",
+        "part": "Section V: EMOTIONS AND ACTION"
+      },
+      {
+        "num": 17,
+        "title": "Anxiety, Panic, Irritability, Phobia and Obsession",
+        "start": "265",
+        "part": "Section V: EMOTIONS AND ACTION"
+      },
+      {
+        "num": 18,
+        "title": "Disorders of Volition and Execution",
+        "start": "279",
+        "part": "Section V: EMOTIONS AND ACTION"
+      },
+      {
+        "num": 19,
+        "title": "Disorder of Aesthetic Perception and Praxis",
+        "start": "301",
+        "part": "Section V: EMOTIONS AND ACTION"
+      },
+      {
+        "num": 20,
+        "title": "The Expression of Disordered Personality",
+        "start": "315",
+        "part": "Section VI: VARIATIONS OF HUMAN NATURE"
+      },
+      {
+        "num": 21,
+        "title": "Psychopathology and Diagnosis",
+        "start": "329",
+        "part": "Section VII: DIAGNOSIS"
+      },
+      {
+        "num": "S1",
+        "title": "Self-Assessment 1",
+        "start": "339",
+        "part": "Self-assessment"
+      },
+      {
+        "num": "S2",
+        "title": "Self-Assessment 2",
+        "start": "345",
+        "part": "Self-assessment"
+      },
+      {
+        "num": "A1",
+        "title": "Self-Assessment 1: Answers",
+        "start": "349",
+        "part": "Self-assessment"
+      },
+      {
+        "num": "A2",
+        "title": "Self-Assessment 2: Answers",
+        "start": "357",
+        "part": "Self-assessment"
+      },
+      {
+        "num": "Ix",
+        "title": "Index",
+        "start": "363",
+        "part": "Index"
+      }
+    ]
+  },
   "icd11-cddr": {
     "title": "ICD-11 CDDR: Clinical Descriptions and Diagnostic Requirements (WHO, 2024)",
     "file": "WHO CDDR ICD-11 MBND (2024).pdf",

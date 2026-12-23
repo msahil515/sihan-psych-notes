@@ -4,7 +4,7 @@ This repo and its site are public, so only the encrypted file goes in: docs/lock
 AES-256-GCM(gzip(JSON [[num, html], ...])), under the Your files master key (~/.sihan-files/master.key). The app opens it
 with the key the M.Clin.Psy app keeps on the phone, or with the Your files passphrase. Never put the plain chapters here.
 Usage: lock_book.py <chapters.json> <key> <title> <subject> <pages> <put after this book>   then build.py
-chapters.json: [{num, title, start, html}]"""
+chapters.json: [{num, title, start, html, part (optional, a section heading in the chapter list)}]"""
 import base64, collections, gzip, hashlib, json, pathlib, secrets, sys
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 R = pathlib.Path(__file__).resolve().parent.parent
@@ -24,6 +24,6 @@ man = json.load(open(M), object_pairs_hook=collections.OrderedDict)
 man.pop(key, None)
 items = list(man.items()); pos = [k for k, _ in items].index(after) + 1
 book = {"title": title, "subject": subject, "pages": int(pages), "locked": name,
-        "chapters": [{"num": c["num"], "title": c["title"], "start": c["start"]} for c in ch]}
+        "chapters": [{"num": c["num"], "title": c["title"], "start": c["start"], **({"part": c["part"]} if "part" in c else {})} for c in ch]}
 M.write_text(json.dumps(collections.OrderedDict(items[:pos] + [(key, book)] + items[pos:]), indent=2, ensure_ascii=False) + "\n")
 print(name, len(ch), "chapters", round(len(blob) / 1024), "KB")
