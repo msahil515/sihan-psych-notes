@@ -25,6 +25,10 @@ def build_docs():
     docs = []
     for key, b in MAN.items():
         for c in b["chapters"]:
+            if b.get("locked"):  # paid book: only the names are public, the text is in docs/locked/ (scripts/lock_book.py)
+                docs.append({"book": key, "bookTitle": b["title"], "subject": b["subject"],
+                             "num": c["num"], "title": c["title"], "html": None, "text": ""})
+                continue
             f = NOTES / key / (c["slug"] + ".md")
             fh = NOTES / key / (c["slug"] + ".html")
             if fh.exists():
@@ -60,6 +64,8 @@ def main():
     for b in books:
         if MAN[b["key"]].get("archive"):  # old version of a replaced book: hidden shelf, never deleted
             b["archive"] = True
+        if MAN[b["key"]].get("locked"):
+            b["locked"] = MAN[b["key"]]["locked"]
         if (DOCS / "covers" / f'{b["key"]}.webp').exists():  # drawn cover (scripts/covers/render.cjs)
             b["cover"] = f'covers/{b["key"]}.webp'
     payload = json.dumps({"books": books, "docs": docs, "build": BUILD, "gloss": GLOSS}, ensure_ascii=False)
@@ -83,7 +89,8 @@ def main():
     figs = sorted(f"./figs/{p.name}" for p in (DOCS / "figs").glob("*.jpg"))
     core = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './fonts/inter-var.woff2']
     covers = sorted(f"./covers/{p.name}" for p in (DOCS / "covers").glob("*.webp"))
-    assets = json.dumps(core + figs + covers)
+    locked = sorted(f"./locked/{p.name}" for p in (DOCS / "locked").glob("*.bin"))
+    assets = json.dumps(core + figs + covers + locked)
     # cache name carries the build stamp so a new deploy installs a fresh SW,
     # which drops this app's old caches on activate -> the app self-updates, no reinstall needed.
     # Only psych-notes-* caches: every app on msahil515.github.io shares one CacheStorage,

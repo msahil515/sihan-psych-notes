@@ -711,6 +711,89 @@
       }
     ]
   },
+  "fish-text": {
+    "title": "Fish's Clinical Psychopathology, the Real Book, Word for Word (Casey and Kelly, 5th edition, 2024)",
+    "subject": "Fish, full text",
+    "pages": 152,
+    "locked": "fish-text-1912a98edb.bin",
+    "chapters": [
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "vii"
+      },
+      {
+        "num": 1,
+        "title": "Classification of Psychiatric Disorders",
+        "start": "1"
+      },
+      {
+        "num": 2,
+        "title": "What Is Psychopathology? Controversies in Classifying Psychiatric Disorder",
+        "start": "11"
+      },
+      {
+        "num": 3,
+        "title": "Disorders of Perception",
+        "start": "24"
+      },
+      {
+        "num": 4,
+        "title": "Disorders of Thought and Speech",
+        "start": "42"
+      },
+      {
+        "num": 5,
+        "title": "Disorders of Memory",
+        "start": "63"
+      },
+      {
+        "num": 6,
+        "title": "Disorders of Emotion",
+        "start": "71"
+      },
+      {
+        "num": 7,
+        "title": "Disorders of the Experience of Self",
+        "start": "80"
+      },
+      {
+        "num": 8,
+        "title": "Motor Disorders",
+        "start": "86"
+      },
+      {
+        "num": 9,
+        "title": "Disorders of Consciousness",
+        "start": "103"
+      },
+      {
+        "num": 10,
+        "title": "Personality Disorders",
+        "start": "108"
+      },
+      {
+        "num": "A1",
+        "title": "Appendix I Psychiatric Syndromes",
+        "start": "122"
+      },
+      {
+        "num": "A2",
+        "title": "Appendix II Defences and Distortions",
+        "start": "127"
+      },
+      {
+        "num": "Ix",
+        "title": "Index",
+        "start": "132"
+      },
+      {
+        "num": "©",
+        "title": "Cover, copyright page and contents",
+        "start": "i"
+      }
+    ]
+  },
   "sims-symptoms": {
     "title": "Sims' Symptoms in the Mind (Oyebode, 7th ed.)",
     "file": "Sims' Symptoms in the Mind 7e (2023).pdf",

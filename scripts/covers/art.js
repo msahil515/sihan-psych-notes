@@ -151,8 +151,8 @@
   var B = {};
 
   // Fish: psychopathology as a mind's contour map, the outer lines breaking up
-  B["fish-psychopathology"] = function (ctx, R) {
-    var top = "#0e3a44", deep = "#06191e", coral = "#ff8a5c", cream = "#fbe8cc", panel = "#f4ecdd", ink = "#0b2a31";
+  function fishCover(top, deep, coral, kicker, full) { return function (ctx, R) {
+    var cream = "#fbe8cc", panel = "#f4ecdd", ink = "#0b2a31";
     fillBg(ctx, top, deep, 520, 300);
     var cx = 395, cy = 380, sc = 600;
     for (var k = 0; k < 30; k++) {
@@ -169,13 +169,17 @@
     // the panel: cream, like a hardback's printed board
     ctx.fillStyle = panel; ctx.fillRect(0, 760, W, H - 760);
     rule(ctx, 0, 760, W, coral, 10);
-    caps(ctx, "Fish's", { x: X0, y: 836, w: 400, weight: 700, max: 26, family: "'Avenir Next'", color: "#d0532b", track: 0.3 });
+    caps(ctx, "Fish's", { x: X0, y: 836, w: 400, weight: 700, max: 26, family: "'Avenir Next'", color: kicker, track: 0.3 });
     var y = text(ctx, "Clinical Psychopathology", { x: X0, y: 910, w: X1 - X0 - 20, weight: 700, max: 78, family: "Baskerville", color: ink, lines: 2, lh: 1.02 });
     y = text(ctx, "Signs and Symptoms in Psychiatry", { x: X0, y: y + 44, w: X1 - X0, weight: 400, max: 32, family: "Baskerville", style: "italic", color: "#3a5960", lines: 1 });
     caps(ctx, "Patricia Casey  ·  Brendan Kelly", { x: X0, y: 1140, w: 560, weight: 600, max: 20, family: "'Avenir Next'", color: ink, track: 0.14 });
     roundel(ctx, 664, 760, 64, "5th", coral, "#fff", "rgba(255,255,255,.5)");
+    if (full) caps(ctx, "The full text, word for word", { x: X0, y: 1086, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: kicker, track: 0.14 });
     imprint(ctx, X1, 1140, "#8aa0a3", "right");
-  };
+  }; }
+  B["fish-psychopathology"] = fishCover("#0e3a44", "#06191e", "#ff8a5c", "#d0532b");
+  // the real Fish text: the same map as the notes book, in blue
+  B["fish-text"] = fishCover("#123f78", "#050f24", "#7cc8ff", "#1b5fa8", true);
 
   // Sims: an iris, looking in
   B["sims-symptoms"] = function (ctx, R) {

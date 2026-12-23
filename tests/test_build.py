@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Build verification tests for the Psych Notes PWA.
 Run: python3 tests/test_build.py  (builds first, then asserts). Exit 0 = all pass."""
-import json, re, subprocess, sys, pathlib
+import collections, json, math, re, subprocess, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 NOTES = ROOT / "notes"
-EXPECT = {"icd11-cddr-text": 247, "india-mental-health": 10, "who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
+EXPECT = {"fish-text": 15, "icd11-cddr-text": 247, "india-mental-health": 10, "who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
 
 fails = []
 def check(name, cond, detail=""):
@@ -19,7 +19,14 @@ r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py")], capture
 check("build runs cleanly", r.returncode == 0, r.stderr[-300:])
 
 # source notes present and full-length
+LOCK = {k: v for k, v in json.load(open(NOTES / "manifest.json")).items() if v.get("locked")}
 for book, n in EXPECT.items():
+    if book in LOCK:  # paid book: names in the manifest, text only in the encrypted file
+        blob = (DOCS / "locked" / LOCK[book]["locked"]).read_bytes()
+        check(f"{book} has {n} chapters, no plain copy", len(LOCK[book]["chapters"]) == n and not (NOTES / book).exists())
+        check(f"{book} file is encrypted", b"<p>" not in blob and blob[:2] != b"\x1f\x8b" and 7.9 < -sum(c / len(blob) * math.log2(c / len(blob)) for c in collections.Counter(blob).values()))
+        check(f"{book} saved for offline", LOCK[book]["locked"] in (DOCS / "sw.js").read_text())
+        continue
     mds = sorted((NOTES / book).glob("ch*.md")) + sorted((NOTES / book).glob("ch*.html"))
     check(f"{book} has {n} chapter notes", len(mds) == n, f"found {len(mds)}")
     # 8KB catches a generation dud in the .md notes; the .html chapters are the Library's own
@@ -37,6 +44,7 @@ if (DOCS / "index.html").exists():
     check("index.html has no external script src", "src=\"http" not in html and "src='http" not in html)
     ndocs=sum(EXPECT.values()); check(f"index.html embeds {ndocs} docs", html.count('"title":') == ndocs + len(EXPECT), f'count={html.count(chr(34)+"title"+chr(34))}')  # docs + books
     check("index.html registers service worker", "serviceWorker" in html)
+    check("locked books carry no text", all(d["html"] is None and not d["text"] for d in json.JSONDecoder().raw_decode(html, html.index('const DATA = ') + 13)[0]["docs"] if d["book"] in LOCK))
     check("index.html has search box", 'id="q"' in html)
     # old versions of replaced books are kept on the hidden Archive shelf, flagged so the app hides them
     man = json.load(open(NOTES / "manifest.json"))

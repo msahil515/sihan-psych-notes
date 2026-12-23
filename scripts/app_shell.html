@@ -301,6 +301,22 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd .cd-fn{font-size:.86em;color:var(--ink2)}
 .cd .cd-bad{display:block;font-family:var(--sans);font-size:.74em;line-height:1.5;color:var(--muted);border-left:3px solid #c2701a;padding-left:.7em;margin:.2em 0 .8em}
 .cd .cd-t td p,.cd .cd-t th p{margin:.3em 0}
+.cd :is(p,dd,dt,h2,h3,h4,h5)>.cd-p{float:right;font-weight:400;margin:.35em 0 0 .8em}
+/* ---- the real paid books (lock_book.py): references, term lists, index, and the passphrase box ---- */
+.cd .rb-ref{font-size:.9em;padding-left:1.4em;text-indent:-1.4em;margin:.5em 0}
+.cd .rb-ref>.cd-p{text-indent:0}
+.cd .rb-dl dt{font-weight:700;color:var(--ink-strong);margin-top:1.1em;break-after:avoid;-webkit-column-break-after:avoid}
+.cd .rb-dl dd{margin:.25em 0 0}
+.cd .rb-ix p{margin:.25em 0!important;padding-left:1.4em;text-indent:-1.4em}
+.cd .rb-ix p.s{padding-left:2.8em}
+.lockbox{border:1px solid var(--line2);border-radius:14px;background:var(--panel2);padding:18px 20px;margin:0 0 24px;font-family:var(--sans);color:var(--ink)}
+.lockbox b{display:block;font-size:19px;color:var(--ink-strong)}
+.lockbox p{margin:6px 0 14px;font-size:15px;line-height:1.5;color:var(--ink2)}
+.lockbox input[type=text]{display:block;width:100%;box-sizing:border-box;height:50px;padding:0 14px;font:500 17px var(--sans);color:var(--ink-strong);background:var(--bg);border:1px solid var(--line2);border-radius:10px}
+.lockbox label{display:flex;align-items:center;gap:10px;min-height:48px;font-size:15px}
+.lockbox label input{width:20px;height:20px}
+.lockbox button{height:50px;padding:0 28px;border:0;border-radius:999px;background:#ff7b47;color:#000;font:600 17px var(--sans)}
+.lockbox .lk-msg{margin:12px 0 0;min-height:1.5em}
 .cd .cd-t td ul,.cd .cd-t th ul{margin:.3em 0;padding-left:1.1em}
 @media (max-width:719px){
   .cd .stack table,.cd .stack tbody,.cd .stack tr,.cd .stack td{display:block;border:0}
@@ -1163,6 +1179,7 @@ const DATA = __PAYLOAD__;
 const THEME={
   "sims-symptoms":{c:"52,211,153",cl:"4,120,87",ic:"🪞"},
   "fish-psychopathology":{c:"56,189,248",cl:"3,105,161",ic:"🔎"},
+  "fish-text":{c:"125,211,252",cl:"2,82,128",ic:"🔎"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
@@ -1235,6 +1252,66 @@ function setCollapsed(v){document.body.classList.toggle('side-collapsed',v);try{
 if(sidetoggle)sidetoggle.onclick=()=>setCollapsed(true);
 if(reopen)reopen.onclick=()=>setCollapsed(false);
 try{if(localStorage.getItem('sideCollapsed')==='1')document.body.classList.add('side-collapsed');}catch(e){}
+
+// ---- locked books (22 Dec 2026) ----
+// The paid textbooks, word for word. The site is public, so their text is only in locked/*.bin, encrypted under the key of
+// "Your files" in the M.Clin.Psy app. Same site, so a phone that remembers Your files opens them by itself; else the same
+// passphrase does it here (once, with internet). The files are saved with the app, so after that they open offline.
+const FILES_IDX='https://raw.githubusercontent.com/msahil515/sihan-files/main/index.json',FKEY='yf-key';
+const LOCKED=DATA.books.filter(b=>b.locked);
+let LK_BUSY=null,LK_WANT=null;   // the unlock under way; the chapter he tapped while the book was locked
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const shut=k=>LOCKED.some(b=>b.key===k&&!b.open);
+const aes=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+async function openLocked(raw){
+  const key=await aes(raw);
+  for(const b of LOCKED){
+    if(b.open)continue;
+    const r=await fetch('locked/'+b.locked);if(!r.ok)throw new TypeError('locked file '+r.status);
+    const buf=await r.arrayBuffer(),pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},key,new Uint8Array(buf,12));
+    const ch=JSON.parse(await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+    const docs=DATA.docs.filter(d=>d.book===b.key),un=document.createElement('textarea');
+    ch.forEach(([num,html])=>{
+      const d=docs.find(x=>String(x.num)===String(num));d.html=html;
+      un.innerHTML=html.replace(/<[^>]+>/g,' ');d.text=un.value.replace(/\s+/g,' ').toLowerCase();
+    });
+    b.open=true;
+  }
+}
+async function unlockWith(pass){
+  const r=await fetch(FILES_IDX,{cache:'no-cache'});if(!r.ok)throw new TypeError('index '+r.status);
+  const L=(await r.json()).lock;
+  const p=pass.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).join(' ');
+  const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveBits']);
+  const kek=await aes(await crypto.subtle.deriveBits({name:'PBKDF2',salt:unb64(L.salt),iterations:L.iter,hash:'SHA-256'},k,256));
+  return crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(L.kiv)},kek,unb64(L.key));
+}
+// on the book's own page, under its title
+function addLockBox(){
+  if(!shut(activeBook)||LK_BUSY)return;
+  const f=document.createElement('form');f.className='lockbox';
+  f.innerHTML='<b>This book is locked</b><p>It is the full paid book. It opens with the Your files passphrase, the 4 words I sent you on WhatsApp. Needs internet this once; after that it opens offline.</p>'
+    +'<input type="text" aria-label="Passphrase" placeholder="Passphrase" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">'
+    +'<label><input type="checkbox" checked> Remember on this phone</label><button type="submit">Unlock</button><p class="lk-msg" aria-live="polite"></p>';
+  view.querySelector('.bkhero,.ihead').after(f);
+  const inp=f.querySelector('input[type=text]'),msg=f.querySelector('.lk-msg');
+  f.onsubmit=async e=>{
+    e.preventDefault();if(!inp.value.trim())return;
+    msg.textContent='Checking...';
+    try{
+      const raw=await unlockWith(inp.value);await openLocked(raw);
+      if(f.querySelector('label input').checked)try{localStorage.setItem(FKEY,btoa(String.fromCharCode(...new Uint8Array(raw))));}catch(x){}
+      const d=LK_WANT;LK_WANT=null;
+      if(d)openDoc(d);else if(!current)renderHome();
+    }catch(x){msg.textContent=x instanceof TypeError?"Couldn't reach the book. Check your internet and try again.":"That passphrase doesn't match. Check the one I sent you on WhatsApp.";}
+  };
+  if(LK_WANT){f.scrollIntoView({block:'center'});inp.focus();}
+}
+(()=>{
+  let k=null;try{k=localStorage.getItem(FKEY);}catch(e){}
+  if(!k||!LOCKED.length)return;
+  LK_BUSY=openLocked(unb64(k)).catch(()=>{}).then(()=>{LK_BUSY=null;if(!current&&LOCKED.some(b=>b.key===activeBook))renderHome();});
+})();
 
 // ---- filter pills ----
 function buildPills(){
@@ -1350,7 +1427,7 @@ function renderHome(){
     const al=view.querySelector('#archLink');
     if(al)al.onclick=()=>{activeBook='archive';buildPills();renderNav();renderHome();};
   } else {
-    if(UP){renderBookDash();return;}
+    if(UP){renderBookDash();addLockBox();return;}
     const b=DATA.books.find(x=>x.key===activeBook),m=meta(activeBook);
     const docs=DATA.docs.filter(d=>d.book===activeBook);
     let cells='';
@@ -1364,6 +1441,7 @@ function renderHome(){
     view.querySelectorAll('.icell').forEach(c=>c.onclick=()=>{
       const d=docs.find(x=>String(x.num)===c.dataset.num);if(d)openDoc(d);
     });
+    addLockBox();
   }
 }
 
@@ -1412,7 +1490,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
@@ -1455,7 +1533,7 @@ function renderShelfDash(arch){
     :continueHTML(p);
   const tile=(b,i)=>{
     const s=bookStats(b.key,p),fin=s.n&&s.done===s.n;
-    const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'%':'Started'):'New';
+    const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'%':'Started'):shut(b.key)&&!LK_BUSY?'Locked':'New';
     return `<button class="tile" data-book="${b.key}" style="--i:${Math.min(i,12)}" aria-label="${escHTML(b.subject)}">${coverHTML(b,s)}`
       +`<span class="tile-s${fin?' done':s.started?' on':''}">${lab}</span></button>`;
   };
@@ -1551,6 +1629,10 @@ function clearReaderMode(keepFs){
 }
 
 function openDoc(d){
+  if(d.html==null){   // a locked book: wait for the unlock under way, else ask for the passphrase on the book's page
+    if(LK_BUSY){LK_BUSY.then(()=>openDoc(d));return;}
+    LK_WANT=d;activeBook=d.book;buildPills();renderHome();renderNav();closeNav();return;
+  }
   current=d;activeBook=d.book;NAV_ALL=false;buildPills();
   const s=siblings(d);RPREV=s.prev;RNEXT=s.next;
   const cols=colsForViewport();
@@ -1561,6 +1643,8 @@ function openDoc(d){
   saveLast();pushRecent(d.book);
 }
 
+// the locked books' preface, appendices and index aren't numbered chapters
+const chLab=d=>/^Glossary/.test(d.title)?'Glossary':/^\D/.test(d.num)&&LOCKED.some(b=>b.key===d.book)?escHTML(d.title.split(' ').slice(0,/^Appendix/.test(d.title)?2:1).join(' ').replace(/,$/,'')):'Ch '+d.num;
 // ---- scroll reader (phone) — the original presentation, untouched -------
 function renderScrollReader(d){
   clearReaderMode(true);document.body.classList.add('pn-scrollread');
@@ -1569,7 +1653,7 @@ function renderScrollReader(d){
     ? `<a class="${cls}" data-num="${item.num}"><span class="lab">${lab}</span><span class="pt">${cleanTitle(item.title)}</span></a>`
     : `<a class="${cls} empty"></a>`;
   view.className='wrap reader';view.setAttribute('style',bookVars(d.book));
-  view.innerHTML=`<article class="art"><div class="crumb"><span class="bk-ic">${m.ic}</span>${d.subject}<span class="sep">›</span>${/^Glossary/.test(d.title)?"Glossary":"Ch "+d.num}</div>`
+  view.innerHTML=`<article class="art"><div class="crumb"><span class="bk-ic">${m.ic}</span>${d.subject}<span class="sep">›</span>${chLab(d)}</div>`
     +'<h1>'+cleanTitle(d.title)+'</h1>'+d.html
     +`<nav class="pn">${pn(prev,'prev','‹ Previous')}${pn(next,'next','Next ›')}</nav></article>`
     +`<aside class="toc" id="toc"></aside>`;
@@ -1616,7 +1700,7 @@ function renderBookReader(d,cols){
       +'<button class="foot-nav" id="prevCh"'+(prev?'':' disabled')+'>&#8249; '+(prev?escHTML(cleanTitle(prev.title)):'Start')+'</button>'
       +'<div class="foot-mid"><div class="pagelabel" id="pageLabel">&nbsp;</div>'
         +'<div class="progbar"><span id="progBar"></span></div>'
-        +'<div class="booklabel">'+(UP?'':m.ic+' ')+escHTML(d.subject)+' &middot; Ch '+d.num+'</div></div>'
+        +'<div class="booklabel">'+(UP?'':m.ic+' ')+escHTML(d.subject)+' &middot; '+chLab(d)+'</div></div>'
       +'<button class="foot-nav" id="nextCh"'+(next?'':' disabled')+'>'+(next?escHTML(cleanTitle(next.title)):'End')+' &#8250;</button>'
     +'</div>';
 
@@ -1954,7 +2038,9 @@ function resumeLast(){
   if(!last)return false;
   const d=DATA.docs.find(x=>x.book===last.book&&String(x.num)===String(last.num));
   if(!d)return false;
+  if(d.html==null&&LK_BUSY){LK_BUSY.then(()=>d.html==null?openDoc(d):resumeLast());return true;}
   openDoc(d);
+  if(!current)return true;
   const y=+last.y||0;
   if(y>0){
     // wait for layout (figures/tables) to settle before restoring scroll
