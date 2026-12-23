@@ -10318,6 +10318,192 @@
       }
     ]
   },
+  "schultz-text": {
+    "title": "Theories of Personality, the Real Book, Word for Word (Schultz and Schultz, 11th edition, 2017)",
+    "subject": "Personality, full text",
+    "pages": 516,
+    "locked": "schultz-text-7d78838ee4.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright page",
+        "start": "",
+        "part": "Front matter",
+        "pics": "schultz-text-front-f8d9b9f214.bin"
+      },
+      {
+        "num": "C",
+        "title": "Brief Contents and Contents",
+        "start": "v",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface to the Eleventh Edition",
+        "start": "xiii",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "Personality: What It Is and Why You Should Care",
+        "start": "1",
+        "part": "Introduction",
+        "pics": "schultz-text-1-1c8c719507.bin"
+      },
+      {
+        "num": 2,
+        "title": "Sigmund Freud: Psychoanalysis",
+        "start": "35",
+        "part": "The Psychoanalytic Approach",
+        "pics": "schultz-text-2-04c53e1eec.bin"
+      },
+      {
+        "num": 3,
+        "title": "Carl Jung: Analytical Psychology",
+        "start": "79",
+        "part": "The Neo-psychoanalytic Approach",
+        "pics": "schultz-text-3-6e4d8400ea.bin"
+      },
+      {
+        "num": 4,
+        "title": "Alfred Adler: Individual Psychology",
+        "start": "108",
+        "part": "The Neo-psychoanalytic Approach",
+        "pics": "schultz-text-4-7a8cbb6fa5.bin"
+      },
+      {
+        "num": 5,
+        "title": "Karen Horney: Neurotic Needs and Trends",
+        "start": "135",
+        "part": "The Neo-psychoanalytic Approach",
+        "pics": "schultz-text-5-2a78963bb1.bin"
+      },
+      {
+        "num": 6,
+        "title": "Erik Erikson: Identity Theory",
+        "start": "157",
+        "part": "The Life-Span Approach",
+        "pics": "schultz-text-6-519377d08f.bin"
+      },
+      {
+        "num": 7,
+        "title": "Gordon Allport: Motivation and Personality",
+        "start": "191",
+        "part": "The Genetics Approach",
+        "pics": "schultz-text-7-e48fcc37f1.bin"
+      },
+      {
+        "num": 8,
+        "title": "Raymond Cattell, Hans Eysenck, The Five-Factor Theory, HEXACO, and the Dark Triad",
+        "start": "213",
+        "part": "The Genetics Approach",
+        "pics": "schultz-text-8-f73c6858d0.bin"
+      },
+      {
+        "num": 9,
+        "title": "Abraham Maslow: Needs-Hierarchy Theory",
+        "start": "245",
+        "part": "The Humanistic Approach",
+        "pics": "schultz-text-9-e0dfd20272.bin"
+      },
+      {
+        "num": 10,
+        "title": "Carl Rogers: Self-Actualization Theory",
+        "start": "271",
+        "part": "The Humanistic Approach",
+        "pics": "schultz-text-10-f0af6d93a7.bin"
+      },
+      {
+        "num": 11,
+        "title": "George Kelly: Personal Construct Theory",
+        "start": "291",
+        "part": "The Cognitive Approach",
+        "pics": "schultz-text-11-683298a6a5.bin"
+      },
+      {
+        "num": 12,
+        "title": "B. F. Skinner: Reinforcement Theory",
+        "start": "315",
+        "part": "The Behavioral Approach",
+        "pics": "schultz-text-12-933adbc7fc.bin"
+      },
+      {
+        "num": 13,
+        "title": "Albert Bandura: Modeling Theory",
+        "start": "339",
+        "part": "The Social-Learning Approach",
+        "pics": "schultz-text-13-ac21e71810.bin"
+      },
+      {
+        "num": 14,
+        "title": "Facets of Personality: Taking Control, Taking Chances, and Finding Happiness",
+        "start": "369",
+        "part": "The Limited-Domain Approach",
+        "pics": "schultz-text-14-0e1d4706de.bin"
+      },
+      {
+        "num": 15,
+        "title": "Personality in Perspective",
+        "start": "407",
+        "part": "The Limited-Domain Approach"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "419",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R1",
+        "title": "References, pages 425 to 434",
+        "start": "425",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R2",
+        "title": "References, pages 435 to 444",
+        "start": "435",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R3",
+        "title": "References, pages 445 to 454",
+        "start": "445",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R4",
+        "title": "References, pages 455 to 464",
+        "start": "455",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R5",
+        "title": "References, pages 465 to 474",
+        "start": "465",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Name Index",
+        "start": "475",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "492",
+        "part": "Back of the book"
+      },
+      {
+        "num": "W",
+        "title": "Personality around the World",
+        "start": "",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 2
+  },
   "baron-social-psychology": {
     "title": "Social Psychology (Baron & Branscombe, 13th ed.)",
     "file": "social-psychology-baron.pdf",

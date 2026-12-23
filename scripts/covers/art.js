@@ -216,11 +216,10 @@
   B["sims-text"] = simsCover("#123f78", "#050f24", "#ffd27a", "#4aa3ff", "#061530", true);
 
   // Schultz: three people in one head, overlapping
-  B["schultz-personality"] = function (ctx, R) {
-    var paper = "#efe5d0", ink = "#1b1712";
+  function schultzCover(paper, ink, cols, line) { return function (ctx, R) {
     ctx.fillStyle = paper; ctx.fillRect(0, 0, W, H);
     ctx.save(); ctx.globalCompositeOperation = "multiply";
-    [["#e2483d", 150, 520, false], ["#2f6fd6", 300, 560, true], ["#f2b21b", 250, 470, false]].forEach(function (h) {
+    [[cols[0], 150, 520, false], [cols[1], 300, 560, true], [cols[2], 250, 470, false]].forEach(function (h) {
       ctx.fillStyle = h[0]; ctx.globalAlpha = 0.92;
       poly(ctx, head(h[1] - 40, h[2], 470, h[3]).concat([[h[3] ? h[1] + 470 - 0.36 * 470 - 40 : h[1] + 0.36 * 470 - 40, 1300]]), true); ctx.fill();
     });
@@ -229,9 +228,13 @@
     caps(ctx, "Duane P. Schultz  ·  Sydney Ellen Schultz", { x: X0, y: 112, w: X1 - X0, weight: 600, max: 20, family: "'Avenir Next'", color: ink, track: 0.16, lines: 1 });
     rule(ctx, X0, 140, X1 - X0, ink, 3);
     text(ctx, "Theories of\nPersonality", { x: X0, y: 250, w: X1 - X0, weight: 700, max: 104, family: "Futura", color: ink, lines: 2, lh: 0.98, breaks: true, track: -0.02 });
+    if (line) caps(ctx, line, { x: X0, y: 448, w: 520, weight: 700, max: 20, family: "'Avenir Next'", color: ink, track: 0.14 });
     roundel(ctx, 664, 1100, 60, "11th", ink, paper);
     imprint(ctx, X0, 1150, ink);
-  };
+  }; }
+  B["schultz-personality"] = schultzCover("#efe5d0", "#1b1712", ["#e2483d", "#2f6fd6", "#f2b21b"]);
+  // the real book: the same three heads in green, violet and sky
+  B["schultz-text"] = schultzCover("#e6eef5", "#101a2b", ["#19a37f", "#7a5be0", "#4db5ee"], "The full text, word for word");
 
   // Baron & Branscombe: people as points, pulled into groups
   function baronCover(navy, amber, ink, sky, bg1, bg2, line) { return function (ctx, R) {
