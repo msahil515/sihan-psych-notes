@@ -21185,6 +21185,208 @@
       }
     ]
   },
+  "barlow-text": {
+    "title": "Abnormal Psychology: An Integrative Approach, the Real Book, Word for Word (Barlow and Durand, 7th edition, 2015)",
+    "subject": "Abnormal Psychology, full text",
+    "pages": 792,
+    "locked": "barlow-text-1af81f081a.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page, copyright page and dedication",
+        "start": "",
+        "part": "Front matter",
+        "pics": "barlow-text-front-fc3df65f4a.bin"
+      },
+      {
+        "num": "A",
+        "title": "About the Authors",
+        "start": "vi",
+        "part": "Front matter",
+        "pics": "barlow-text-A-b5b88b3875.bin"
+      },
+      {
+        "num": "C",
+        "title": "Brief Contents and Contents",
+        "start": "ix",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "xxi",
+        "part": "Front matter",
+        "pics": "barlow-text-P-11452cc2bf.bin"
+      },
+      {
+        "num": 1,
+        "title": "Abnormal Behavior in Historical Context",
+        "start": "0",
+        "part": "Chapters",
+        "pics": "barlow-text-1-f38d5f6067.bin"
+      },
+      {
+        "num": 2,
+        "title": "An Integrative Approach to Psychopathology",
+        "start": "28",
+        "part": "Chapters",
+        "pics": "barlow-text-2-fbbe8454ef.bin"
+      },
+      {
+        "num": 3,
+        "title": "Clinical Assessment and Diagnosis",
+        "start": "68",
+        "part": "Chapters",
+        "pics": "barlow-text-3-d218395e7a.bin"
+      },
+      {
+        "num": 4,
+        "title": "Research Methods",
+        "start": "98",
+        "part": "Chapters",
+        "pics": "barlow-text-4-3f109b4038.bin"
+      },
+      {
+        "num": 5,
+        "title": "Anxiety, Trauma- and Stressor-Related, and Obsessive-Compulsive and Related Disorders",
+        "start": "122",
+        "part": "Chapters",
+        "pics": "barlow-text-5-cbf17fc7b4.bin"
+      },
+      {
+        "num": 6,
+        "title": "Somatic Symptom and Related Disorders and Dissociative Disorders",
+        "start": "180",
+        "part": "Chapters",
+        "pics": "barlow-text-6-e35c8fc402.bin"
+      },
+      {
+        "num": 7,
+        "title": "Mood Disorders and Suicide",
+        "start": "212",
+        "part": "Chapters",
+        "pics": "barlow-text-7-8cb683dbe9.bin"
+      },
+      {
+        "num": 8,
+        "title": "Eating and Sleep–Wake Disorders",
+        "start": "268",
+        "part": "Chapters",
+        "pics": "barlow-text-8-fe86298685.bin"
+      },
+      {
+        "num": 9,
+        "title": "Physical Disorders and Health Psychology",
+        "start": "316",
+        "part": "Chapters",
+        "pics": "barlow-text-9-7d2f589e88.bin"
+      },
+      {
+        "num": 10,
+        "title": "Sexual Dysfunctions, Paraphilic Disorders, and Gender Dysphoria",
+        "start": "354",
+        "part": "Chapters",
+        "pics": "barlow-text-10-d1026b654c.bin"
+      },
+      {
+        "num": 11,
+        "title": "Substance-Related, Addictive, and Impulse-Control Disorders",
+        "start": "396",
+        "part": "Chapters",
+        "pics": "barlow-text-11-326450acc2.bin"
+      },
+      {
+        "num": 12,
+        "title": "Personality Disorders",
+        "start": "440",
+        "part": "Chapters",
+        "pics": "barlow-text-12-a2d4ae807c.bin"
+      },
+      {
+        "num": 13,
+        "title": "Schizophrenia Spectrum and Other Psychotic Disorders",
+        "start": "476",
+        "part": "Chapters",
+        "pics": "barlow-text-13-794e2a0256.bin"
+      },
+      {
+        "num": 14,
+        "title": "Neurodevelopmental Disorders",
+        "start": "510",
+        "part": "Chapters",
+        "pics": "barlow-text-14-f1c6313c1d.bin"
+      },
+      {
+        "num": 15,
+        "title": "Neurocognitive Disorders",
+        "start": "542",
+        "part": "Chapters",
+        "pics": "barlow-text-15-49b8514a86.bin"
+      },
+      {
+        "num": 16,
+        "title": "Mental Health Services: Legal and Ethical Issues",
+        "start": "570",
+        "part": "Chapters",
+        "pics": "barlow-text-16-936e751bcd.bin"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "G-1",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R1",
+        "title": "References, pages R-1 to R-22",
+        "start": "R-1",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R2",
+        "title": "References, pages R-23 to R-44",
+        "start": "R-23",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R3",
+        "title": "References, pages R-45 to R-66",
+        "start": "R-45",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R4",
+        "title": "References, pages R-67 to R-88",
+        "start": "R-67",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R5",
+        "title": "References, pages R-89 to R-108",
+        "start": "R-89",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Name Index",
+        "start": "I-1",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "I-28",
+        "part": "Back of the book"
+      },
+      {
+        "num": "D5",
+        "title": "DSM-5 Classifications (inside back cover)",
+        "start": "",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 13
+  },
   "amity": {
     "title": "Amity Entrance: Master Syllabus (RCI / NIMHANS pattern)",
     "subject": "Amity Prep",

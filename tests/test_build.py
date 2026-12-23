@@ -6,7 +6,7 @@ import collections, json, math, re, subprocess, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 NOTES = ROOT / "notes"
-EXPECT = {"dsm5tr-text": 347, "ksph-text": 37, "sims-text": 29, "fish-text": 15, "icd11-cddr-text": 247, "india-mental-health": 10, "who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
+EXPECT = {"barlow-text": 29, "dsm5tr-text": 347, "ksph-text": 37, "sims-text": 29, "fish-text": 15, "icd11-cddr-text": 247, "india-mental-health": 10, "who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
 
 fails = []
 def check(name, cond, detail=""):
@@ -26,6 +26,11 @@ for book, n in EXPECT.items():
         check(f"{book} has {n} chapters, no plain copy", len(LOCK[book]["chapters"]) == n and not (NOTES / book).exists())
         check(f"{book} file is encrypted", b"<p>" not in blob and blob[:2] != b"\x1f\x8b" and 7.9 < -sum(c / len(blob) * math.log2(c / len(blob)) for c in collections.Counter(blob).values()))
         check(f"{book} saved for offline", LOCK[book]["locked"] in (DOCS / "sw.js").read_text())
+        pics = [c["pics"] for c in LOCK[book]["chapters"] if "pics" in c]
+        if pics:  # fetched chapter by chapter: there, encrypted, and not saved on every visitor's phone
+            blobs = [(DOCS / "lockpics" / f).read_bytes() for f in pics]
+            check(f"{book} pictures are encrypted, not precached", not any(b"WEBP" in b for b in blobs) and "lockpics/" not in (DOCS / "sw.js").read_text()
+                  and {f.name for f in (DOCS / "lockpics").glob(f"{book}-*")} == set(pics))
         continue
     mds = sorted((NOTES / book).glob("ch*.md")) + sorted((NOTES / book).glob("ch*.html"))
     check(f"{book} has {n} chapter notes", len(mds) == n, f"found {len(mds)}")

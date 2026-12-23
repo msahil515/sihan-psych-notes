@@ -434,8 +434,7 @@
   };
 
   // Barlow & Durand: steady waves that come apart, the normal-to-abnormal continuum
-  B["barlow-durand-abnormal"] = function (ctx, R) {
-    var bg1 = "#2c1150", bg2 = "#0c0418", teal = "#4fd8c8", pink = "#ff4f9e", panel = "#c2185b";
+  function barlowCover(bg1, bg2, teal, pink, panel, line) { return function (ctx, R) {
     fillBg(ctx, bg1, bg2, 500, 360);
     var g = ctx.createLinearGradient(60, 0, 760, 0); g.addColorStop(0, teal); g.addColorStop(0.55, "#a77bff"); g.addColorStop(1, pink);
     ctx.strokeStyle = g; ctx.lineWidth = 2.4;
@@ -453,10 +452,13 @@
     ctx.globalAlpha = 1;
     ctx.fillStyle = panel; ctx.fillRect(0, 790, W, H - 790);
     var y = text(ctx, "Abnormal Psychology", { x: X0, y: 896, w: X1 - X0, weight: 800, max: 80, family: "'Avenir Next'", color: "#fff", lines: 2, lh: 0.98, track: -0.03 });
-    text(ctx, "An Integrative Approach", { x: X0, y: y + 38, w: X1 - X0, weight: 500, max: 32, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
+    text(ctx, line, { x: X0, y: y + 38, w: X1 - X0, weight: 500, max: 32, family: "'Avenir Next'", color: "rgba(255,255,255,.8)", lines: 1 });
     caps(ctx, "David H. Barlow  ·  V. Mark Durand", { x: X0, y: 1126, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: "#fff", lines: 1 });
     imprint(ctx, X0, 1168, "rgba(255,255,255,.6)");
-  };
+  }; }
+  B["barlow-durand-abnormal"] = barlowCover("#2c1150", "#0c0418", "#4fd8c8", "#ff4f9e", "#c2185b", "An Integrative Approach");
+  // the real book: the same waves on blue
+  B["barlow-text"] = barlowCover("#0f2f6b", "#040b1c", "#ffd27a", "#ff6b5b", "#1d4ed8", "The full text, word for word");
 
   // DSM-5-TR exam cut: 81 disorders as a 9 x 9 grid, coloured by family
   function dsmCover(top, deep, sub, line) { return function (ctx, R) {

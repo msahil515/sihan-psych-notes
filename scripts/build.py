@@ -27,7 +27,7 @@ def build_docs():
         for c in b["chapters"]:
             if b.get("locked"):  # paid book: only the names are public, the text is in docs/locked/ (scripts/lock_book.py)
                 docs.append({"book": key, "bookTitle": b["title"], "subject": b["subject"],
-                             "num": c["num"], "title": c["title"], "html": None, "text": "", **({"part": c["part"]} if "part" in c else {})})
+                             "num": c["num"], "title": c["title"], "html": None, "text": "", **{k: c[k] for k in ("part", "pics") if k in c}})
                 continue
             f = NOTES / key / (c["slug"] + ".md")
             fh = NOTES / key / (c["slug"] + ".html")
@@ -66,6 +66,8 @@ def main():
             b["archive"] = True
         if MAN[b["key"]].get("locked"):
             b["locked"] = MAN[b["key"]]["locked"]
+            if "picsMB" in MAN[b["key"]]:  # its pictures (docs/lockpics/) are fetched chapter by chapter, not precached
+                b["picsMB"] = MAN[b["key"]]["picsMB"]
         if (DOCS / "covers" / f'{b["key"]}.webp').exists():  # drawn cover (scripts/covers/render.cjs)
             b["cover"] = f'covers/{b["key"]}.webp'
     payload = json.dumps({"books": books, "docs": docs, "build": BUILD, "gloss": GLOSS}, ensure_ascii=False)

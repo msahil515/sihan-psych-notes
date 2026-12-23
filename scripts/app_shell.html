@@ -339,6 +339,18 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 @media(min-width:720px){.cd .wide table{table-layout:auto!important}.cd .wide :is(td,th){padding:.4em .4em!important;font-size:.8em!important;overflow-wrap:normal!important;word-break:normal!important}.cd .wide :is(td,th) p{overflow-wrap:normal!important}}
 .cd p:has(>img){break-inside:avoid;break-after:avoid;-webkit-column-break-after:avoid}
 .openbook .cd p>img{max-height:var(--pg-imgmax,80%);width:auto}
+.cd .cd-box p>img{margin-top:.8em}
+.cd .cd-cap2{font-family:var(--sans);font-size:.84em;line-height:1.5;color:var(--ink2)}
+.cd .cd-cr{font-family:var(--sans);font-size:.72em;color:var(--muted)}
+.cd .rb-case{border-left:3px solid var(--bk)}
+.cd .rb-in.rb-i2{padding-left:2.2em}
+.cd tr.rb-th th{text-align:left;background:var(--panel2)}
+.cd img[data-lk]{cursor:zoom-in}
+.lkview{position:fixed;inset:0;z-index:90;overflow:auto;background:#fff;cursor:zoom-out}
+.lkview img{display:block;width:max(100%,1000px);max-width:none;height:auto;margin:auto}
+@media(min-width:1000px){.lkview img{width:auto;max-width:100%;max-height:100vh}}
+.pics-off{margin:0 0 24px;font:15px/1.5 var(--sans);color:var(--ink2);display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.pics-off button{height:48px;padding:0 22px;border:1px solid var(--line2);border-radius:999px;background:var(--panel2);color:var(--ink-strong);font:600 15px var(--sans)}
 .lockbox{border:1px solid var(--line2);border-radius:14px;background:var(--panel2);padding:18px 20px;margin:0 0 24px;font-family:var(--sans);color:var(--ink)}
 .lockbox b{display:block;font-size:19px;color:var(--ink-strong)}
 .lockbox p{margin:6px 0 14px;font-size:15px;line-height:1.5;color:var(--ink2)}
@@ -355,7 +367,8 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
   .cd .cfi table,.cd .cfi tbody,.cd .cfi tr,.cd .cfi :is(td,th){display:block;width:auto;border:0}
   .cd .cfi tr{border-bottom:1px solid var(--line2)}
   .cd .cfi td:first-child:not(.full){font-size:.86em;color:var(--ink2)}
-  .cd :is(.qn,.cod){overflow-x:auto}
+  .cd :is(.qn,.cod,.wide:not(.stack)){overflow-x:auto}
+  .cd .cd-t:not(.stack) :is(td,th),.cd .cd-t:not(.stack) :is(td,th) :is(p,li){overflow-wrap:break-word;word-break:normal}
   .cd .cod :is(td,th){padding:.5em .55em!important}
   .cd .wide:not(.stack) table{min-width:600px}
   .cd .qn table{min-width:640px}
@@ -1221,6 +1234,7 @@ const THEME={
   "sims-text":{c:"125,211,252",cl:"2,82,128",ic:"🪞"},
   "ksph-text":{c:"125,211,252",cl:"2,82,128",ic:"🩺"},
   "dsm5tr-text":{c:"252,165,165",cl:"153,27,27",ic:"📕"},
+  "barlow-text":{c:"216,180,254",cl:"107,33,168",ic:"🧠"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
@@ -1300,12 +1314,12 @@ try{if(localStorage.getItem('sideCollapsed')==='1')document.body.classList.add('
 // passphrase does it here (once, with internet). The files are saved with the app, so after that they open offline.
 const FILES_IDX='https://raw.githubusercontent.com/msahil515/sihan-files/main/index.json',FKEY='yf-key';
 const LOCKED=DATA.books.filter(b=>b.locked);
-let LK_BUSY=null,LK_WANT=null;   // the unlock under way; the chapter he tapped while the book was locked
+let LKEY=null,LK_BUSY=null,LK_WANT=null;   // the unlock under way; the chapter he tapped while the book was locked
 const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const shut=k=>LOCKED.some(b=>b.key===k&&!b.open);
 const aes=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
 async function openLocked(raw){
-  const key=await aes(raw);
+  const key=LKEY=await aes(raw);
   for(const b of LOCKED){
     if(b.open)continue;
     const r=await fetch('locked/'+b.locked);if(!r.ok)throw new TypeError('locked file '+r.status);
@@ -1313,11 +1327,67 @@ async function openLocked(raw){
     const ch=JSON.parse(await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
     const docs=DATA.docs.filter(d=>d.book===b.key),un=document.createElement('textarea');
     ch.forEach(([num,html])=>{
-      const d=docs.find(x=>String(x.num)===String(num));d.html=html;
+      const d=docs.find(x=>String(x.num)===String(num));
+      d.html=d.pics?html.replace(/<img (data-lk="\d+")([^>]*?) width="(\d+)" height="(\d+)"/g,(m,a,b,w,h)=>`<img ${a}${b} width="${w}" height="${h}" src="${lkBlank(w,h,'')}"`):html;
       un.innerHTML=html.replace(/<[^>]+>/g,' ');d.text=un.value.replace(/\s+/g,' ').toLowerCase();
     });
     b.open=true;
   }
+}
+// A book with many pictures keeps them in one encrypted file per chapter, fetched when the chapter is opened and kept
+// after that; the button on the book's page saves them all, for places with no internet. Until a chapter's file is here
+// each picture is a blank of the same size, so the page doesn't move.
+const IMGC='psych-notes-img',LK_OFF='Open this chapter once with internet to get its pictures';
+const lkBlank=(w,h,t)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="100%" height="100%" fill="#e9e9ee"/><text x="50%" y="50%" text-anchor="middle" font-family="sans-serif" font-size="${Math.min(30,w/28)}" fill="#55555f">${t}</text></svg>`);
+const picURL=d=>new URL('lockpics/'+d.pics,location.href).href;
+async function picFile(d){
+  const u=picURL(d),c=await caches.open(IMGC),hit=await c.match(u);
+  if(hit)return hit;
+  const r=await fetch(u);if(!r.ok)throw new TypeError('pictures '+r.status);
+  const old=picURL(d).replace(/[0-9a-f]{10}\.bin$/,'');   // an earlier version of this chapter's file
+  for(const k of await c.keys())if(k.url.startsWith(old))await c.delete(k);
+  await c.put(u,r.clone());return r;
+}
+let LK_URLS=[];
+async function loadPics(d){
+  LK_URLS.forEach(u=>URL.revokeObjectURL(u));LK_URLS=[];
+  if(!d.pics)return;
+  const im=[...view.querySelectorAll('img[data-lk]')];
+  try{
+    const buf=await (await picFile(d)).arrayBuffer();
+    const b=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},LKEY,new Uint8Array(buf,12)),v=new DataView(b),n=v.getUint32(0,true);
+    if(current!==d||!im.length||!im[0].isConnected)return;   // he has turned to another chapter
+    let at=4*(n+1);const urls=[];
+    for(let i=0;i<n;i++){const z=v.getUint32(4*(i+1),true);urls.push(URL.createObjectURL(new Blob([new Uint8Array(b,at,z)],{type:'image/webp'})));at+=z;}
+    LK_URLS=urls;
+    im.forEach(e=>{e.src=urls[+e.dataset.lk];e.setAttribute('role','button');e.onclick=ev=>{ev.stopPropagation();zoomPic(e.src,e.alt);};});
+  }catch(x){if(current===d)im.forEach(e=>{e.src=lkBlank(e.getAttribute('width'),e.getAttribute('height'),LK_OFF);});}
+}
+function zoomPic(src,alt){
+  const z=document.createElement('div');z.className='lkview';z.innerHTML='<img>';z.firstChild.src=src;z.firstChild.alt=alt;
+  const esc=e=>{if(e.key==='Escape')z.onclick();};
+  z.onclick=()=>{z.remove();removeEventListener('keydown',esc);};addEventListener('keydown',esc);
+  document.body.appendChild(z);
+}
+// on the book's page, once it is unlocked
+async function addPicsBox(){
+  const b=DATA.books.find(x=>x.key===activeBook);if(!b||!b.picsMB||!b.open)return;
+  const ds=DATA.docs.filter(d=>d.book===b.key&&d.pics),hero=view.querySelector('.bkhero');
+  const c=await caches.open(IMGC),have=new Set((await c.keys()).map(k=>k.url));
+  let left=ds.filter(d=>!have.has(picURL(d)));
+  if(!hero||!hero.isConnected||view.querySelector('.pics-off'))return;
+  const f=document.createElement('div');f.className='pics-off';hero.after(f);
+  const done=()=>{f.textContent='All pictures are saved. The whole book opens offline.';};
+  if(!left.length)return done();
+  f.innerHTML='<span aria-live="polite">The words open offline. Pictures are saved as you open each chapter.</span><button type="button"></button>';
+  const msg=f.querySelector('span'),btn=f.querySelector('button');btn.textContent=`Save all pictures (${b.picsMB} MB)`;
+  btn.onclick=async()=>{
+    btn.disabled=true;if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
+    try{
+      while(left.length){msg.textContent=`Saving pictures: ${ds.length-left.length} of ${ds.length} chapters`;await picFile(left[0]);left.shift();}
+      done();
+    }catch(x){msg.textContent=`Stopped at ${ds.length-left.length} of ${ds.length} chapters. Check your internet and press it again.`;btn.disabled=false;}
+  };
 }
 async function unlockWith(pass){
   const r=await fetch(FILES_IDX,{cache:'no-cache'});if(!r.ok)throw new TypeError('index '+r.status);
@@ -1531,7 +1601,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal','barlow-text']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
@@ -1627,6 +1697,7 @@ function renderBookDash(){
     if(c.classList.contains('here')&&resumeLast())return;   // back to the exact place, not the top of the chapter
     const d=docs.find(x=>String(x.num)===c.dataset.num);if(d)openDoc(d);
   });
+  addPicsBox();
 }
 // the page's callouts as cards: a quote that opens on a bold label ("Trap.", "Key Point:") gets that label as its
 // header and the colour of its kind
@@ -1679,6 +1750,7 @@ function openDoc(d){
   const cols=colsForViewport();
   if(cols>=1) renderBookReader(d,cols);
   else renderScrollReader(d);
+  loadPics(d);
   setTitle(cleanTitle(d.title));
   renderNav();closeNav();
   saveLast();pushRecent(d.book);
