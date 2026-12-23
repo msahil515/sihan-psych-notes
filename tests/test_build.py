@@ -6,7 +6,7 @@ import json, re, subprocess, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 NOTES = ROOT / "notes"
-EXPECT = {"who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
+EXPECT = {"india-mental-health": 10, "who-prevention": 8, "kaplan-sadock-pocket": 33, "icd11-cddr": 25, "sims-symptoms": 21, "fish-psychopathology": 11, "final-textbook": 115, "statistics-research": 28, "dsm5tr-exam-cut": 21, "psycho-didi": 12, "rml-study-material": 15, "sgt-study-material": 15, "schultz-personality": 15, "baron-social-psychology": 12, "pinel-biopsychology": 19, "key-acts-law": 11, "cognitive-eysenck-keane": 22, "singh-research-methods": 24, "counselling-sharf": 16, "barlow-durand-abnormal": 16, "amity": 18, "archive-pinel-biopsychology": 18, "archive-schultz-personality": 15, "archive-key-acts-law": 1}
 
 fails = []
 def check(name, cond, detail=""):

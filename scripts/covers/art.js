@@ -406,6 +406,25 @@
     ctx.fillStyle = deep; ctx.textAlign = "center"; setFont(ctx, 800, 34, "'Avenir Next'"); ctx.fillText("2004", 664, 1104); ctx.textAlign = "left";
   };
 
+  // Mental Health in India: 100 people, about 14 of them lit (the NMHS lifetime figure, 13.7%)
+  B["india-mental-health"] = function (ctx, R) {
+    var ink = "#1c1030", saffron = "#ffb05c", cream = "#fff1dc", green = "#7fd6a4";
+    fillBg(ctx, "#3b2263", "#120820", 420, 760);
+    var lit = {}, n = 0; while (n < 14) { var q = Math.floor(R() * 100); if (!lit[q]) { lit[q] = 1; n++; } }
+    for (var i = 0; i < 100; i++) {
+      var x = 112 + (i % 10) * 64, y = 500 + Math.floor(i / 10) * 54, on = lit[i];
+      if (on) glowDot(ctx, x, y + 6, 34, saffron, 0.4);
+      ctx.fillStyle = on ? saffron : hex(cream, 0.26);
+      ctx.beginPath(); ctx.arc(x, y - 8, 8.5, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.roundRect(x - 13, y + 4, 26, 24, [13, 13, 4, 4]); ctx.fill();
+    }
+    caps(ctx, "India", { x: X0, y: 124, w: 300, weight: 700, max: 26, family: "'Avenir Next'", color: green, track: 0.4, lines: 1 });
+    var y0 = text(ctx, "Mental Health in India", { x: X0, y: 214, w: X1 - X0, weight: 700, max: 92, family: "Optima", color: cream, lines: 2, lh: 1 });
+    text(ctx, "Epidemiology, Policy and Programmes", { x: X0, y: y0 + 40, w: X1 - X0, weight: 400, max: 32, family: "Optima", style: "italic", color: hex(cream, 0.82), lines: 1 });
+    rule(ctx, X0, 1092, X1 - X0, hex(saffron, 0.6), 2);
+    caps(ctx, "NMHS  \u00b7  NMHP  \u00b7  DMHP  \u00b7  Tele MANAS", { x: X0, y: 1140, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: saffron, lines: 1 });
+  };
+
   // Barlow & Durand: steady waves that come apart, the normal-to-abnormal continuum
   B["barlow-durand-abnormal"] = function (ctx, R) {
     var bg1 = "#2c1150", bg2 = "#0c0418", teal = "#4fd8c8", pink = "#ff4f9e", panel = "#c2185b";

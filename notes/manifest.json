@@ -13671,6 +13671,883 @@
       }
     ]
   },
+  "india-mental-health": {
+    "title": "Mental Health in India: Epidemiology, Policy and Programmes",
+    "file": "(official reports: NIMHANS, MoHFW, DGHS, NHSRC, PIB)",
+    "subject": "Public mental health",
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Ch 1: Epidemiological Studies of Mental Disorders in India before the NMHS",
+        "slug": "ch01-epidemiological-studies-of-mental-disorders-in-i",
+        "sections": [
+          {
+            "level": 2,
+            "title": "1.1 Why national estimates were needed, and the official guesses before the surveys"
+          },
+          {
+            "level": 2,
+            "title": "1.2 The fifteen studies and how they were done"
+          },
+          {
+            "level": 2,
+            "title": "1.3 Rural and urban rates from paired studies (Table 1)"
+          },
+          {
+            "level": 2,
+            "title": "1.4 National rates for all mental disorders (Table 2) and the world comparison"
+          },
+          {
+            "level": 2,
+            "title": "1.5 National rates for five specific disorders (Table 3)"
+          },
+          {
+            "level": 2,
+            "title": "1.6 Rural versus urban: the difference depends on the disorder (Table 4)"
+          },
+          {
+            "level": 2,
+            "title": "1.7 Urban industrial morbidity"
+          },
+          {
+            "level": 2,
+            "title": "1.8 Stability of schizophrenia rates"
+          },
+          {
+            "level": 2,
+            "title": "1.9 What 73 per 1000 means: Ganguli's conclusions, cautions and limitations"
+          },
+          {
+            "level": 2,
+            "title": "1.10 The NMHS introduction: why the early surveys mattered and why mental disorders are hard to count"
+          },
+          {
+            "level": 2,
+            "title": "1.11 Previous mental health surveys in India, as the NMHS summarises them"
+          },
+          {
+            "level": 2,
+            "title": "1.12 Instruments for epidemiological surveys in psychiatry"
+          },
+          {
+            "level": 2,
+            "title": "1.13 The NMHS annexure table: Indian psychiatric epidemiological studies"
+          },
+          {
+            "level": 2,
+            "title": "1.14 Socio-cultural correlates reported in these sources"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "title": "Ch 2: The National Mental Health Survey 2015-16: Why and How It Was Done",
+        "slug": "ch02-the-national-mental-health-survey-2015-16-why-an",
+        "sections": [
+          {
+            "level": 2,
+            "title": "2.1 Need for the NMHS"
+          },
+          {
+            "level": 2,
+            "title": "2.2 Scope"
+          },
+          {
+            "level": 2,
+            "title": "2.3 Objectives"
+          },
+          {
+            "level": 2,
+            "title": "2.4 Project management"
+          },
+          {
+            "level": 2,
+            "title": "2.5 The pilot study"
+          },
+          {
+            "level": 2,
+            "title": "2.6 The preparatory phase"
+          },
+          {
+            "level": 2,
+            "title": "2.7 Study instruments"
+          },
+          {
+            "level": 2,
+            "title": "2.8 Sampling methodology"
+          },
+          {
+            "level": 2,
+            "title": "2.9 Hand-held devices for data collection"
+          },
+          {
+            "level": 2,
+            "title": "2.10 Training for data collection"
+          },
+          {
+            "level": 2,
+            "title": "2.11 Data collection process"
+          },
+          {
+            "level": 2,
+            "title": "2.12 Record keeping"
+          },
+          {
+            "level": 2,
+            "title": "2.13 Monitoring and quality assurance"
+          },
+          {
+            "level": 2,
+            "title": "2.14 Data management"
+          },
+          {
+            "level": 2,
+            "title": "2.15 Ethical issues"
+          },
+          {
+            "level": 2,
+            "title": "2.16 Plan of analysis"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "title": "Ch 3: NMHS 2015-16: Prevalence and Patterns of Mental Disorders",
+        "slug": "ch03-nmhs-2015-16-prevalence-and-patterns-of-mental-d",
+        "sections": [
+          {
+            "level": 2,
+            "title": "3.1 The Findings at a Glance (Executive Summary)"
+          },
+          {
+            "level": 2,
+            "title": "3.2 The 12 States: General Characteristics"
+          },
+          {
+            "level": 2,
+            "title": "3.3 Sampling Framework Achieved"
+          },
+          {
+            "level": 2,
+            "title": "3.4 Socio-demographic Characteristics of the Sample"
+          },
+          {
+            "level": 2,
+            "title": "3.5 Overall Prevalence of Mental Disorders"
+          },
+          {
+            "level": 2,
+            "title": "3.6 Substance Use Disorders (F10 to F19)"
+          },
+          {
+            "level": 2,
+            "title": "3.7 Schizophrenia and Other Psychotic Disorders (F20 to F29)"
+          },
+          {
+            "level": 2,
+            "title": "3.8 Mood Disorders (F30 to F39)"
+          },
+          {
+            "level": 2,
+            "title": "3.9 Neurotic and Stress-related Disorders (F40 to F48)"
+          },
+          {
+            "level": 2,
+            "title": "3.10 Suicidal Risk"
+          },
+          {
+            "level": 2,
+            "title": "3.11 Mental Morbidity among Adolescents (13 to 17 Years)"
+          },
+          {
+            "level": 2,
+            "title": "3.12 Common and Severe Mental Morbidity"
+          },
+          {
+            "level": 2,
+            "title": "3.13 Comorbid Mental Disorders"
+          },
+          {
+            "level": 2,
+            "title": "3.14 Intellectual Disability"
+          },
+          {
+            "level": 2,
+            "title": "3.15 Epilepsy (GTCS Type)"
+          },
+          {
+            "level": 2,
+            "title": "3.16 Mental Morbidity by Gender"
+          },
+          {
+            "level": 2,
+            "title": "3.17 Mental Morbidity by Age"
+          },
+          {
+            "level": 2,
+            "title": "3.18 Mental Morbidity by Place of Residence"
+          },
+          {
+            "level": 2,
+            "title": "3.19 Mental Morbidity Across the NMHS States"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "title": "Ch 4: NMHS 2015-16: Treatment Gap, Services, Disability, Stigma and Impact",
+        "slug": "ch04-nmhs-2015-16-treatment-gap-services-disability-s",
+        "sections": [
+          {
+            "level": 2,
+            "title": "4.1 Treatment Gap"
+          },
+          {
+            "level": 2,
+            "title": "4.2 Service Utilisation Patterns"
+          },
+          {
+            "level": 2,
+            "title": "4.3 Homeless Mentally Ill Persons"
+          },
+          {
+            "level": 2,
+            "title": "4.4 Disabilities and Mental Morbidity"
+          },
+          {
+            "level": 2,
+            "title": "4.5 Socioeconomic Impact"
+          },
+          {
+            "level": 2,
+            "title": "4.6 National Estimates of Mental Morbidity"
+          },
+          {
+            "level": 2,
+            "title": "4.7 Stigma and Mental Health"
+          },
+          {
+            "level": 2,
+            "title": "4.8 Implications of the NMHS Results"
+          },
+          {
+            "level": 2,
+            "title": "4.9 Summary"
+          },
+          {
+            "level": 2,
+            "title": "4.10 Recommendations"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "title": "Ch 5: NMHS 2015-16: The Mental Health Systems Assessment",
+        "slug": "ch05-nmhs-2015-16-the-mental-health-systems-assessmen",
+        "sections": [
+          {
+            "level": 2,
+            "title": "5.1 The systems findings at a glance (Executive Summary)"
+          },
+          {
+            "level": 2,
+            "title": "5.2 The systems approach to mental health"
+          },
+          {
+            "level": 2,
+            "title": "5.3 Why India needed a mental health systems assessment"
+          },
+          {
+            "level": 2,
+            "title": "5.4 How the systems assessment was done"
+          },
+          {
+            "level": 2,
+            "title": "5.5 Population characteristics of the NMHS states"
+          },
+          {
+            "level": 2,
+            "title": "5.6 Health management information systems"
+          },
+          {
+            "level": 2,
+            "title": "5.7 Health care facilities"
+          },
+          {
+            "level": 2,
+            "title": "5.8 Health Human Resources"
+          },
+          {
+            "level": 2,
+            "title": "5.9 Coverage of the District Mental Health Programme"
+          },
+          {
+            "level": 2,
+            "title": "5.10 Mental Health Care Facilities and Resources"
+          },
+          {
+            "level": 2,
+            "title": "5.11 Mental Health Policy"
+          },
+          {
+            "level": 2,
+            "title": "5.12 Mental Health Action Plans"
+          },
+          {
+            "level": 2,
+            "title": "5.13 State Mental Health Coordination"
+          },
+          {
+            "level": 2,
+            "title": "5.14 Inpatient Care for Mental Disorders"
+          },
+          {
+            "level": 2,
+            "title": "5.15 Mental Health Legislation"
+          },
+          {
+            "level": 2,
+            "title": "5.16 Mental Health Financing"
+          },
+          {
+            "level": 2,
+            "title": "5.17 IEC Activities"
+          },
+          {
+            "level": 2,
+            "title": "5.18 Availability of Drugs"
+          },
+          {
+            "level": 2,
+            "title": "5.19 Intra and Inter-Sectoral Collaboration"
+          },
+          {
+            "level": 2,
+            "title": "5.20 Mental Health Monitoring"
+          },
+          {
+            "level": 2,
+            "title": "5.21 Mental Health System Performance across States"
+          },
+          {
+            "level": 2,
+            "title": "5.22 Implications"
+          },
+          {
+            "level": 2,
+            "title": "5.23 Summary and Recommendations"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "title": "Ch 6: The National Mental Health Programme (NMHP): 1982 to Now",
+        "slug": "ch06-the-national-mental-health-programme-nmhp-1982-t",
+        "sections": [
+          {
+            "level": 2,
+            "title": "6.1 Mental Health in India's Health System"
+          },
+          {
+            "level": 2,
+            "title": "6.2 Origin of the NMHP: The 1982 Programme"
+          },
+          {
+            "level": 2,
+            "title": "6.3 From Raipur Rani to Bellary: Proving It in a District"
+          },
+          {
+            "level": 2,
+            "title": "6.4 The DMHP (1996) and the Five-Year-Plan Phases"
+          },
+          {
+            "level": 2,
+            "title": "6.5 Challenges in Implementing the NMHP"
+          },
+          {
+            "level": 2,
+            "title": "6.6 Reviews and Evaluations, 1997 to 2005"
+          },
+          {
+            "level": 2,
+            "title": "6.7 Reviews and Evaluations, 2008 to 2016"
+          },
+          {
+            "level": 2,
+            "title": "6.8 The Current Scenario (as of 2016)"
+          },
+          {
+            "level": 2,
+            "title": "6.9 The 12th Plan Guidelines (2015): Purpose and the Rs 753 Crore Outlay"
+          },
+          {
+            "level": 2,
+            "title": "6.10 Manpower Development: Scheme A, Centres of Excellence"
+          },
+          {
+            "level": 2,
+            "title": "6.11 Manpower Development: Scheme B, PG Departments"
+          },
+          {
+            "level": 2,
+            "title": "6.12 Upgrading the Two Central Institutes: Tezpur and Ranchi"
+          },
+          {
+            "level": 2,
+            "title": "6.13 Support for the Central and State Mental Health Authorities"
+          },
+          {
+            "level": 2,
+            "title": "6.14 The Central Mental Health Team"
+          },
+          {
+            "level": 2,
+            "title": "6.15 Training, Research, IEC and Monitoring"
+          },
+          {
+            "level": 2,
+            "title": "6.16 The NMHP Today: The DGHS Page (2026)"
+          },
+          {
+            "level": 2,
+            "title": "6.17 Putting It Together: The Timeline"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "title": "Ch 7: The District Mental Health Programme (DMHP)",
+        "slug": "ch07-the-district-mental-health-programme-dmhp",
+        "sections": [
+          {
+            "level": 2,
+            "title": "7.1 The 2015 letter and the 12th Plan outlay"
+          },
+          {
+            "level": 2,
+            "title": "7.2 What the DMHP is for: objectives, components and the outline plan"
+          },
+          {
+            "level": 2,
+            "title": "7.3 The DMHP team and the staff at CHC and PHC level"
+          },
+          {
+            "level": 2,
+            "title": "7.4 Services at the district hospital: outpatient and inpatient care"
+          },
+          {
+            "level": 2,
+            "title": "7.5 Psychotropic drugs: what must be stocked and how it is dispensed"
+          },
+          {
+            "level": 2,
+            "title": "7.6 Psychosocial interventions and referral linkages"
+          },
+          {
+            "level": 2,
+            "title": "7.7 Outreach, CHC and PHC services, drugs closer to home, and ambulances"
+          },
+          {
+            "level": 2,
+            "title": "7.8 Training"
+          },
+          {
+            "level": 2,
+            "title": "7.9 Community awareness (IEC)"
+          },
+          {
+            "level": 2,
+            "title": "7.10 Inter-sectoral linkages: schools, out-of-school children and colleges"
+          },
+          {
+            "level": 2,
+            "title": "7.11 Financial guidelines and the cost of one DMHP"
+          },
+          {
+            "level": 2,
+            "title": "7.12 How a state asks for a DMHP: the State PIP"
+          },
+          {
+            "level": 2,
+            "title": "7.13 The public-private partnership (PPP) model"
+          },
+          {
+            "level": 2,
+            "title": "7.14 Day care centres for persons with mental illness"
+          },
+          {
+            "level": 2,
+            "title": "7.15 Residential and long-term residential continuing care centres"
+          },
+          {
+            "level": 2,
+            "title": "7.16 Mental health services through medical colleges, and the helpline"
+          },
+          {
+            "level": 2,
+            "title": "7.17 Annexure 1: terms of reference for every post"
+          },
+          {
+            "level": 2,
+            "title": "7.18 The clinical psychologist in the DMHP: everything the guidelines say"
+          },
+          {
+            "level": 2,
+            "title": "7.19 Annexure 2: the quarterly monitoring proformas"
+          },
+          {
+            "level": 2,
+            "title": "7.20 The DMHP on the DGHS NMHP page (2026)"
+          },
+          {
+            "level": 2,
+            "title": "7.21 Services at each level today (DGHS)"
+          },
+          {
+            "level": 2,
+            "title": "7.22 Tertiary care and Tele MANAS on the same page (DGHS)"
+          },
+          {
+            "level": 2,
+            "title": "7.23 Where the 2015 guidelines and the 2026 page differ"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "title": "Ch 8: The National Mental Health Policy 2014",
+        "slug": "ch08-the-national-mental-health-policy-2014",
+        "sections": [
+          {
+            "level": 2,
+            "title": "8.1 The Document, the Minister's Message and the Secretary's Foreword"
+          },
+          {
+            "level": 2,
+            "title": "8.2 Terminology"
+          },
+          {
+            "level": 2,
+            "title": "8.3 Preamble"
+          },
+          {
+            "level": 2,
+            "title": "8.4 Executive Summary"
+          },
+          {
+            "level": 2,
+            "title": "8.5 Vision (Section 1)"
+          },
+          {
+            "level": 2,
+            "title": "8.6 Values and Principles (Section 2)"
+          },
+          {
+            "level": 2,
+            "title": "8.7 Goals and Objectives (Section 3)"
+          },
+          {
+            "level": 2,
+            "title": "8.8 Cross-cutting Issues (Section 4)"
+          },
+          {
+            "level": 2,
+            "title": "8.9 Strategic Directions (Section 5) and Area 5.1: Effective Governance and Accountability"
+          },
+          {
+            "level": 2,
+            "title": "8.10 Area 5.2: Promotion of Mental Health"
+          },
+          {
+            "level": 2,
+            "title": "8.11 Area 5.3: Preventing Mental Illness, Suicide and Attempted Suicide"
+          },
+          {
+            "level": 2,
+            "title": "8.12 Area 5.4: Universal Access to Mental Health Services"
+          },
+          {
+            "level": 2,
+            "title": "8.13 Area 5.5: Human Resources for Mental Health"
+          },
+          {
+            "level": 2,
+            "title": "8.14 Area 5.6: Community Participation for Mental Health and Development"
+          },
+          {
+            "level": 2,
+            "title": "8.15 Area 5.7: Research"
+          },
+          {
+            "level": 2,
+            "title": "8.16 Monitoring and Evaluation, and What the Policy Does Not Contain"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "title": "Ch 9: The National Suicide Prevention Strategy 2022",
+        "slug": "ch09-the-national-suicide-prevention-strategy-2022",
+        "sections": [
+          {
+            "level": 2,
+            "title": "9.1 The Messages and the Technical Committee"
+          },
+          {
+            "level": 2,
+            "title": "9.2 Executive Summary"
+          },
+          {
+            "level": 2,
+            "title": "9.3 Introduction and the Global Scenario"
+          },
+          {
+            "level": 2,
+            "title": "9.4 The Indian Scenario: How Common Suicide Is"
+          },
+          {
+            "level": 2,
+            "title": "9.5 Vulnerable Groups"
+          },
+          {
+            "level": 2,
+            "title": "9.6 Methods of Suicide and Reasons for Suicide"
+          },
+          {
+            "level": 2,
+            "title": "9.7 Risk and Protective Factors"
+          },
+          {
+            "level": 2,
+            "title": "9.8 Suicide Surveillance"
+          },
+          {
+            "level": 2,
+            "title": "9.9 Ongoing Global Initiatives"
+          },
+          {
+            "level": 2,
+            "title": "9.10 National Policy and Law before the Strategy"
+          },
+          {
+            "level": 2,
+            "title": "9.11 National Programmes"
+          },
+          {
+            "level": 2,
+            "title": "9.12 The Strategy: Goal, the REDS Path and the Three Objectives"
+          },
+          {
+            "level": 2,
+            "title": "9.13 The Action Framework: How the Plan Is Laid Out"
+          },
+          {
+            "level": 2,
+            "title": "9.14 Objective 1: Reinforce Leadership, Partnerships and Institutional Capacity"
+          },
+          {
+            "level": 2,
+            "title": "9.15 Objective 2: Enhance the Capacity of Health Services"
+          },
+          {
+            "level": 2,
+            "title": "9.16 Objective 3: Develop Community Resilience and Reduce Stigma"
+          },
+          {
+            "level": 2,
+            "title": "9.17 Objective 4: Strengthen Surveillance and Evidence Generation"
+          },
+          {
+            "level": 2,
+            "title": "9.18 The Implementation Framework: Who Runs It"
+          },
+          {
+            "level": 2,
+            "title": "9.19 Preventing Suicide during COVID-19"
+          },
+          {
+            "level": 2,
+            "title": "9.20 Challenges and Opportunities"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "title": "Ch 10: Tele MANAS: The National Tele Mental Health Programme",
+        "slug": "ch10-tele-manas-the-national-tele-mental-health-progr",
+        "sections": [
+          {
+            "level": 2,
+            "title": "10.1 Background and Rationale"
+          },
+          {
+            "level": 2,
+            "title": "10.2 Aim and Objectives"
+          },
+          {
+            "level": 2,
+            "title": "10.3 Organisational Framework"
+          },
+          {
+            "level": 2,
+            "title": "10.4 Service Delivery Framework"
+          },
+          {
+            "level": 2,
+            "title": "10.5 Human Resources and Capacity Building"
+          },
+          {
+            "level": 2,
+            "title": "10.6 Information Technology Architecture, Technology Teams and Equipment"
+          },
+          {
+            "level": 2,
+            "title": "10.7 Monitoring Mechanisms"
+          },
+          {
+            "level": 2,
+            "title": "10.8 Ethical and Legal Considerations"
+          },
+          {
+            "level": 2,
+            "title": "10.9 Integration with National Health Programmes"
+          },
+          {
+            "level": 2,
+            "title": "10.10 Financial Mechanisms and the Budget"
+          },
+          {
+            "level": 2,
+            "title": "10.11 Tele MANAS Cells and Mentoring Institutes, State by State"
+          },
+          {
+            "level": 2,
+            "title": "10.12 Tele MANAS by 2024 to 2026"
+          },
+          {
+            "level": 2,
+            "title": "Key terms"
+          },
+          {
+            "level": 2,
+            "title": "Traps and look-alikes"
+          },
+          {
+            "level": 2,
+            "title": "Exam angles"
+          }
+        ]
+      }
+    ]
+  },
   "key-acts-law": {
     "title": "Mental Health Law, Rights and Ethics (India)",
     "file": "(official texts: India Code, Gazette, UN, RCI, APA)",
