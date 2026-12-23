@@ -1248,6 +1248,7 @@ const THEME={
   "dsm5tr-text":{c:"252,165,165",cl:"153,27,27",ic:"📕"},
   "sharf-text":{c:"110,231,183",cl:"6,95,70",ic:"💬"},
   "singh-text":{c:"147,197,253",cl:"30,64,120",ic:"📐"},
+  "pinel-text":{c:"251,146,96",cl:"154,72,20",ic:"🧠"},
   "barlow-text":{c:"216,180,254",cl:"107,33,168",ic:"🧠"},
   "final-textbook":{c:"129,140,248",cl:"67,56,202",ic:"📚"},
   "schultz-personality":{c:"167,139,250",cl:"124,93,230",ic:"🧩"},
@@ -1635,7 +1636,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
   ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','barlow-durand-abnormal','barlow-text']],
-  ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
+  ['Core psychology',['pinel-biopsychology','pinel-text','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','singh-text','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
 function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0]:ARCH.has(key)?'Old version':SHELVES[SHELVES.length-1][0];}

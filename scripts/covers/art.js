@@ -262,9 +262,9 @@
   };
 
   // Pinel & Barnes: the brain made of points of light (the same brain as the app icons)
-  B["pinel-biopsychology"] = function (ctx, R) {
-    var blue = [92, 156, 255], cream = "#eaf2ff";
-    fillBg(ctx, "#0d2350", "#02050d", 400, 660);
+  function pinelCover(blue, bg1, bg2, ink, line) { return function (ctx, R) {
+    var cream = "#eaf2ff";
+    fillBg(ctx, bg1, bg2, 400, 660);
     var cv = document.getElementById("brain");   // a 1600 px canvas in the page (brain.js sizes itself from the DOM)
     if (window.Brain && cv) {
       var Bn = window.Brain.create(cv); Bn.view(-0.12, 0.1); Bn.focus(null, 0); Bn.set({ cx: 0.5, cy: 0.5, scale: 0.5 }); Bn.draw();
@@ -280,10 +280,14 @@
     }
     caps(ctx, "Pinel  &  Barnes", { x: X0, y: 116, w: 400, weight: 700, max: 26, family: "'Avenir Next'", color: "rgb(" + blue.join(",") + ")", track: 0.34 });
     text(ctx, "Biopsychology", { x: X0, y: 214, w: X1 - X0, weight: 800, max: 104, family: "'Avenir Next'", color: cream, lines: 1, track: -0.035 });
+    if (line) text(ctx, line, { x: X0, y: 274, w: X1 - X0, weight: 500, max: 32, family: "'Avenir Next'", color: hex(cream, 0.78), lines: 1 });
     caps(ctx, "John P. J. Pinel  ·  Steven J. Barnes", { x: X0, y: 1118, w: 470, weight: 600, max: 21, min: 12, family: "'Avenir Next'", color: cream, lines: 1, track: 0.1 });
     imprint(ctx, X0, 1162, hex(cream, 0.5));
-    roundel(ctx, 664, 1092, 60, "11th", "rgb(" + blue.join(",") + ")", "#04112b");
-  };
+    roundel(ctx, 664, 1092, 60, "11th", "rgb(" + blue.join(",") + ")", ink);
+  }; }
+  B["pinel-biopsychology"] = pinelCover([92, 156, 255], "#0d2350", "#02050d", "#04112b");
+  // the real book: the same brain in amber
+  B["pinel-text"] = pinelCover([255, 176, 84], "#4a1f0a", "#0d0502", "#2b1204", "The full text, word for word");
 
   // Key Acts: the court's columns, in gold on oxblood
   B["key-acts-law"] = function (ctx, R) {

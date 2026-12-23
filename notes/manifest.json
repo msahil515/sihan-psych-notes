@@ -15864,6 +15864,227 @@
       }
     ]
   },
+  "pinel-text": {
+    "title": "Biopsychology, the Real Book, Word for Word (Pinel and Barnes, 11th Global edition, 2022)",
+    "subject": "Biopsychology, full text",
+    "pages": 621,
+    "locked": "pinel-text-7bdb15fbe9.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright page",
+        "start": "",
+        "part": "Front matter",
+        "pics": "pinel-text-front-4e779be9a0.bin"
+      },
+      {
+        "num": "C",
+        "title": "Brief Contents and Contents",
+        "start": "3",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "16",
+        "part": "Front matter"
+      },
+      {
+        "num": "A",
+        "title": "To the Student; About the Authors",
+        "start": "22",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "Biopsychology as a Neuroscience",
+        "start": "25",
+        "part": "Part One: What Is Biopsychology?",
+        "pics": "pinel-text-1-9b8df2a83f.bin"
+      },
+      {
+        "num": 2,
+        "title": "Evolution, Genetics, and Experience",
+        "start": "44",
+        "part": "Part Two: Foundations of Biopsychology",
+        "pics": "pinel-text-2-3a13224f20.bin"
+      },
+      {
+        "num": 3,
+        "title": "Anatomy of the Nervous System",
+        "start": "72",
+        "part": "Part Two: Foundations of Biopsychology",
+        "pics": "pinel-text-3-27fdd63465.bin"
+      },
+      {
+        "num": 4,
+        "title": "Neural Conduction and Synaptic Transmission",
+        "start": "97",
+        "part": "Part Two: Foundations of Biopsychology",
+        "pics": "pinel-text-4-f5640c5996.bin"
+      },
+      {
+        "num": 5,
+        "title": "The Research Methods of Biopsychology",
+        "start": "121",
+        "part": "Part Two: Foundations of Biopsychology",
+        "pics": "pinel-text-5-5f13e14c53.bin"
+      },
+      {
+        "num": 6,
+        "title": "The Visual System",
+        "start": "151",
+        "part": "Part Three: Sensory and Motor Systems",
+        "pics": "pinel-text-6-25f7820bdf.bin"
+      },
+      {
+        "num": 7,
+        "title": "Sensory Systems, Perception, and Attention",
+        "start": "183",
+        "part": "Part Three: Sensory and Motor Systems",
+        "pics": "pinel-text-7-90060c0fb8.bin"
+      },
+      {
+        "num": 8,
+        "title": "The Sensorimotor System",
+        "start": "212",
+        "part": "Part Three: Sensory and Motor Systems",
+        "pics": "pinel-text-8-dba0140551.bin"
+      },
+      {
+        "num": 9,
+        "title": "Development of the Nervous System",
+        "start": "236",
+        "part": "Part Four: Brain Plasticity",
+        "pics": "pinel-text-9-3e73c52c34.bin"
+      },
+      {
+        "num": 10,
+        "title": "Brain Damage and Neuroplasticity",
+        "start": "258",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-10-1a5ce03c6f.bin"
+      },
+      {
+        "num": 11,
+        "title": "Learning, Memory, and Amnesia",
+        "start": "287",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-11-d633c6b372.bin"
+      },
+      {
+        "num": 12,
+        "title": "Hunger, Eating, and Health",
+        "start": "316",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-12-d8e307b197.bin"
+      },
+      {
+        "num": 13,
+        "title": "Hormones and Sex",
+        "start": "344",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-13-946c35c877.bin"
+      },
+      {
+        "num": 14,
+        "title": "Sleep, Dreaming, and Circadian Rhythms",
+        "start": "371",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-14-fb070150dd.bin"
+      },
+      {
+        "num": 15,
+        "title": "Drug Use, Drug Addiction, and the Brain’s Reward Circuits",
+        "start": "404",
+        "part": "Part Five: Biopsychology of Motivation",
+        "pics": "pinel-text-15-829df1df96.bin"
+      },
+      {
+        "num": 16,
+        "title": "Lateralization, Language, and the Split Brain",
+        "start": "431",
+        "part": "Part Six: Disorders of Cognition and Emotion",
+        "pics": "pinel-text-16-604eb9e82d.bin"
+      },
+      {
+        "num": 17,
+        "title": "Biopsychology of Emotion, Stress, and Health",
+        "start": "461",
+        "part": "Part Six: Disorders of Cognition and Emotion",
+        "pics": "pinel-text-17-a53ab058b2.bin"
+      },
+      {
+        "num": 18,
+        "title": "Biopsychology of Psychiatric Disorders",
+        "start": "484",
+        "part": "Part Six: Disorders of Cognition and Emotion",
+        "pics": "pinel-text-18-a966367ee5.bin"
+      },
+      {
+        "num": "E",
+        "title": "Epilogue and Appendixes",
+        "start": "509",
+        "part": "Back of the book",
+        "pics": "pinel-text-E-81f9ca4ba0.bin"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "513",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R1",
+        "title": "References, pages 535 to 544",
+        "start": "535",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R2",
+        "title": "References, pages 545 to 554",
+        "start": "545",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R3",
+        "title": "References, pages 555 to 564",
+        "start": "555",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R4",
+        "title": "References, pages 565 to 574",
+        "start": "565",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R5",
+        "title": "References, pages 575 to 584",
+        "start": "575",
+        "part": "Back of the book"
+      },
+      {
+        "num": "CR",
+        "title": "Credits",
+        "start": "585",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Name Index",
+        "start": "588",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "604",
+        "part": "Back of the book"
+      }
+    ],
+    "picsMB": 14
+  },
   "india-mental-health": {
     "title": "Mental Health in India: Epidemiology, Policy and Programmes",
     "file": "(official reports: NIMHANS, MoHFW, DGHS, NHSRC, PIB)",
