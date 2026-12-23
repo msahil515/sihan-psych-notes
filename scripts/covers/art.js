@@ -319,9 +319,8 @@
   };
 
   // Eysenck & Keane: the mind as a maze of paths
-  B["cognitive-eysenck-keane"] = function (ctx, R) {
-    var mint = "#86ecc0", deep = "#062a20", panel = "#e9f3ee", ink = "#08352a";
-    fillBg(ctx, "#0f4a39", deep, 400, 380);
+  function mazeCover(mint, bg, deep, panel, ink, sub, line) { return function (ctx, R) {
+    fillBg(ctx, bg, deep, 400, 380);
     var cx = 400, cy = 390, rings = 11, step = 30;
     ctx.lineCap = "round"; ctx.strokeStyle = mint;
     for (var k = 1; k <= rings; k++) {
@@ -340,11 +339,15 @@
     ctx.globalAlpha = 1; glowDot(ctx, cx, cy, 90, mint, 0.75); ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(cx, cy, 9, 0, 7); ctx.fill();
     ctx.fillStyle = panel; ctx.fillRect(0, 780, W, H - 780); rule(ctx, 0, 780, W, mint, 10);
     var y = text(ctx, "Cognitive Psychology", { x: X0, y: 890, w: X1 - X0 - 110, weight: 700, max: 80, family: "'Gill Sans'", color: ink, lines: 2, lh: 0.98 });
-    text(ctx, "A Student's Handbook", { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 32, family: "'Gill Sans'", style: "italic", color: "#3c6b5d", lines: 1 });
+    text(ctx, "A Student's Handbook", { x: X0, y: y + 40, w: X1 - X0, weight: 400, max: 32, family: "'Gill Sans'", style: "italic", color: sub, lines: 1 });
+    if (line) caps(ctx, line, { x: X0, y: y + 84, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: ink, track: 0.14, lines: 1 });
     caps(ctx, "Michael W. Eysenck  ·  Mark T. Keane", { x: X0, y: 1130, w: X1 - X0, weight: 600, max: 21, family: "'Avenir Next'", color: ink, lines: 1 });
     roundel(ctx, 664, 780, 62, "7th", ink, "#fff", hex(mint, 0.6));
     imprint(ctx, X0, 1170, hex(ink, 0.6));
-  };
+  }; }
+  B["cognitive-eysenck-keane"] = mazeCover("#86ecc0", "#0f4a39", "#062a20", "#e9f3ee", "#08352a", "#3c6b5d");
+  // the real book: the same maze in amber on plum
+  B["eysenck-text"] = mazeCover("#ffb35c", "#4a1f4d", "#1e0a24", "#f7ecdf", "#35143a", "#7a5276", "The full text, word for word");
 
   // A.K. Singh: graph paper, a normal curve and a measuring rule
   function singhCover(sand, ink, terra, gridc, line) { return function (ctx, R) {

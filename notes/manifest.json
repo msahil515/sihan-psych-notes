@@ -19446,6 +19446,200 @@
       }
     ]
   },
+  "eysenck-text": {
+    "title": "Cognitive Psychology, the Real Book, Word for Word (Eysenck and Keane, 7th edition, 2015)",
+    "subject": "Cognitive psychology, full text",
+    "pages": 652,
+    "locked": "eysenck-text-66c8c1009d.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Title page, copyright page and contents",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "P",
+        "title": "Preface",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": "VT",
+        "title": "Visual tour (how to use this book)",
+        "start": "",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "Approaches to human cognition",
+        "start": "1",
+        "part": "Introduction"
+      },
+      {
+        "num": "I",
+        "title": "Part I, opening pages",
+        "start": "35",
+        "part": "Part I: Visual perception and attention"
+      },
+      {
+        "num": 2,
+        "title": "Basic processes in visual perception",
+        "start": "37",
+        "part": "Part I: Visual perception and attention"
+      },
+      {
+        "num": 3,
+        "title": "Object and face recognition",
+        "start": "81",
+        "part": "Part I: Visual perception and attention"
+      },
+      {
+        "num": 4,
+        "title": "Perception, motion and action",
+        "start": "",
+        "part": "Part I: Visual perception and attention"
+      },
+      {
+        "num": 5,
+        "title": "Attention and performance",
+        "start": "155",
+        "part": "Part I: Visual perception and attention"
+      },
+      {
+        "num": "II",
+        "title": "Part II, opening pages",
+        "start": "207",
+        "part": "Part II: Memory"
+      },
+      {
+        "num": 6,
+        "title": "Learning, memory and forgetting",
+        "start": "209",
+        "part": "Part II: Memory"
+      },
+      {
+        "num": 7,
+        "title": "Long-term memory systems",
+        "start": "",
+        "part": "Part II: Memory"
+      },
+      {
+        "num": 8,
+        "title": "Everyday memory",
+        "start": "302",
+        "part": "Part II: Memory"
+      },
+      {
+        "num": "III",
+        "title": "Part III, opening pages",
+        "start": "344",
+        "part": "Part III: Language"
+      },
+      {
+        "num": 9,
+        "title": "Reading and speech perception",
+        "start": "",
+        "part": "Part III: Language"
+      },
+      {
+        "num": 10,
+        "title": "Language comprehension",
+        "start": "402",
+        "part": "Part III: Language"
+      },
+      {
+        "num": 11,
+        "title": "Language production",
+        "start": "",
+        "part": "Part III: Language"
+      },
+      {
+        "num": "IV",
+        "title": "Part IV, opening pages",
+        "start": "498",
+        "part": "Part IV: Thinking and reasoning"
+      },
+      {
+        "num": 12,
+        "title": "Problem solving and expertise",
+        "start": "501",
+        "part": "Part IV: Thinking and reasoning"
+      },
+      {
+        "num": 13,
+        "title": "Judgement and decision making",
+        "start": "",
+        "part": "Part IV: Thinking and reasoning"
+      },
+      {
+        "num": 14,
+        "title": "Reasoning and hypothesis testing",
+        "start": "",
+        "part": "Part IV: Thinking and reasoning"
+      },
+      {
+        "num": "V",
+        "title": "Part V, opening pages",
+        "start": "631",
+        "part": "Part V: Broadening horizons"
+      },
+      {
+        "num": 15,
+        "title": "Cognition and emotion",
+        "start": "634",
+        "part": "Part V: Broadening horizons"
+      },
+      {
+        "num": 16,
+        "title": "Consciousness",
+        "start": "683",
+        "part": "Part V: Broadening horizons"
+      },
+      {
+        "num": "G",
+        "title": "Glossary",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R1",
+        "title": "References, Aarts to Eysenck",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R2",
+        "title": "References, Eysenck to LePort",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R3",
+        "title": "References, Lerner to Schiffer",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "R4",
+        "title": "References, Schindler to Zwitserlood",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "N",
+        "title": "Author Index",
+        "start": "",
+        "part": "Back of the book"
+      },
+      {
+        "num": "S",
+        "title": "Subject Index",
+        "start": "",
+        "part": "Back of the book"
+      }
+    ]
+  },
   "singh-research-methods": {
     "title": "Tests, Measurements & Research Methods (A.K. Singh)",
     "file": "AK Singh - Tests, Measurements and Research Methods in Behavioural Sciences",
