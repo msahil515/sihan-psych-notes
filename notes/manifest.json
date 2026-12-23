@@ -3936,6 +3936,1744 @@
       }
     ]
   },
+  "icd11-cddr-text": {
+    "title": "ICD-11 CDDR, the Real Book, Word for Word (WHO, 2024)",
+    "file": "WHO CDDR ICD-11 MBND (2024).pdf",
+    "subject": "ICD-11 CDDR, full text",
+    "pages": 834,
+    "fulltext": true,
+    "chapters": [
+      {
+        "num": 1,
+        "title": "Acknowledgements",
+        "part": "Acknowledgements",
+        "slug": "ch001-acknowledgements",
+        "start": -1
+      },
+      {
+        "num": 2,
+        "title": "Overview: Introduction",
+        "part": "Introduction",
+        "slug": "ch002-overview-introduction",
+        "start": 1
+      },
+      {
+        "num": 3,
+        "title": "A brief history of the CDDR",
+        "part": "Introduction",
+        "slug": "ch003-a-brief-history-of-the-cddr",
+        "start": 2
+      },
+      {
+        "num": 4,
+        "title": "Intended users of the CDDR",
+        "part": "Introduction",
+        "slug": "ch004-intended-users-of-the-cddr",
+        "start": 2
+      },
+      {
+        "num": 5,
+        "title": "Development of the MMS and the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders",
+        "part": "Introduction",
+        "slug": "ch005-development-of-the-mms-and-the-cddr-for-icd-11-m",
+        "start": 3
+      },
+      {
+        "num": 6,
+        "title": "Key approaches to classifying mental, behavioural and neurodevelopmental disorders",
+        "part": "Introduction",
+        "slug": "ch006-key-approaches-to-classifying-mental-behavioural",
+        "start": 9
+      },
+      {
+        "num": 7,
+        "title": "Using the CDDR in research",
+        "part": "Introduction",
+        "slug": "ch007-using-the-cddr-in-research",
+        "start": 12
+      },
+      {
+        "num": 8,
+        "title": "Conclusion",
+        "part": "Introduction",
+        "slug": "ch008-conclusion",
+        "start": 15
+      },
+      {
+        "num": 9,
+        "title": "References",
+        "part": "Introduction",
+        "slug": "ch009-references",
+        "start": 16
+      },
+      {
+        "num": 10,
+        "title": "Overview: Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch010-overview-using-the-cddr-for-icd-11-mental-behavi",
+        "start": 21
+      },
+      {
+        "num": 11,
+        "title": "Components of the CDDR",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch011-components-of-the-cddr",
+        "start": 21
+      },
+      {
+        "num": 12,
+        "title": "Making an ICD-11 diagnosis using the CDDR",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch012-making-an-icd-11-diagnosis-using-the-cddr",
+        "start": 23
+      },
+      {
+        "num": 13,
+        "title": "Other specified and unspecified categories",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch013-other-specified-and-unspecified-categories",
+        "start": 26
+      },
+      {
+        "num": 14,
+        "title": "Other ICD-11 chapters relevant to diagnostic formulation of mental, behavioural and neurodevelopmental disorders",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch014-other-icd-11-chapters-relevant-to-diagnostic-for",
+        "start": 27
+      },
+      {
+        "num": 15,
+        "title": "ICD-11 diagnostic coding",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch015-icd-11-diagnostic-coding",
+        "start": 30
+      },
+      {
+        "num": 16,
+        "title": "Secondary parenting",
+        "part": "Using the CDDR for ICD-11 mental, behavioural and neurodevelopmental disorders in clinical settings",
+        "slug": "ch016-secondary-parenting",
+        "start": 33
+      },
+      {
+        "num": 17,
+        "title": "Overview: List of categories",
+        "part": "List of categories",
+        "slug": "ch017-overview-list-of-categories",
+        "start": 35
+      },
+      {
+        "num": 18,
+        "title": "ICD-11 Mental, behavioural and neurodevelopmental disorders",
+        "part": "List of categories",
+        "slug": "ch018-icd-11-mental-behavioural-and-neurodevelopmental",
+        "start": 35
+      },
+      {
+        "num": 19,
+        "title": "Neurodevelopmental disorders",
+        "part": "List of categories",
+        "slug": "ch019-neurodevelopmental-disorders",
+        "start": 35
+      },
+      {
+        "num": 20,
+        "title": "Schizophrenia and other primary psychotic disorders",
+        "part": "List of categories",
+        "slug": "ch020-schizophrenia-and-other-primary-psychotic-disord",
+        "start": 38
+      },
+      {
+        "num": 21,
+        "title": "Catatonia",
+        "part": "List of categories",
+        "slug": "ch021-catatonia",
+        "start": 43
+      },
+      {
+        "num": 22,
+        "title": "Mood disorders",
+        "part": "List of categories",
+        "slug": "ch022-mood-disorders",
+        "start": 44
+      },
+      {
+        "num": 23,
+        "title": "Bipolar and related disorders",
+        "part": "List of categories",
+        "slug": "ch023-bipolar-and-related-disorders",
+        "start": 44
+      },
+      {
+        "num": 24,
+        "title": "Anxiety and fear-related disorders",
+        "part": "List of categories",
+        "slug": "ch024-anxiety-and-fear-related-disorders",
+        "start": 51
+      },
+      {
+        "num": 25,
+        "title": "Obsessive-compulsive and related disorders",
+        "part": "List of categories",
+        "slug": "ch025-obsessive-compulsive-and-related-disorders",
+        "start": 54
+      },
+      {
+        "num": 26,
+        "title": "Disorders specifically associated with stress",
+        "part": "List of categories",
+        "slug": "ch026-disorders-specifically-associated-with-stress",
+        "start": 56
+      },
+      {
+        "num": 27,
+        "title": "Dissociative disorders",
+        "part": "List of categories",
+        "slug": "ch027-dissociative-disorders",
+        "start": 57
+      },
+      {
+        "num": 28,
+        "title": "Feeding and eating disorders",
+        "part": "List of categories",
+        "slug": "ch028-feeding-and-eating-disorders",
+        "start": 58
+      },
+      {
+        "num": 29,
+        "title": "Elimination disorders",
+        "part": "List of categories",
+        "slug": "ch029-elimination-disorders",
+        "start": 59
+      },
+      {
+        "num": 30,
+        "title": "Disorders of bodily distress or bodily experience",
+        "part": "List of categories",
+        "slug": "ch030-disorders-of-bodily-distress-or-bodily-experienc",
+        "start": 60
+      },
+      {
+        "num": 31,
+        "title": "Disorders due to substance use and addictive behaviours",
+        "part": "List of categories",
+        "slug": "ch031-disorders-due-to-substance-use-and-addictive-beh",
+        "start": 60
+      },
+      {
+        "num": 32,
+        "title": "Impulse control disorders",
+        "part": "List of categories",
+        "slug": "ch032-impulse-control-disorders",
+        "start": 76
+      },
+      {
+        "num": 33,
+        "title": "Disruptive behaviour and dissocial disorders",
+        "part": "List of categories",
+        "slug": "ch033-disruptive-behaviour-and-dissocial-disorders",
+        "start": 78
+      },
+      {
+        "num": 34,
+        "title": "Personality disorders and related traits",
+        "part": "List of categories",
+        "slug": "ch034-personality-disorders-and-related-traits",
+        "start": 79
+      },
+      {
+        "num": 35,
+        "title": "Paraphilic disorders",
+        "part": "List of categories",
+        "slug": "ch035-paraphilic-disorders",
+        "start": 80
+      },
+      {
+        "num": 36,
+        "title": "Factitious disorders",
+        "part": "List of categories",
+        "slug": "ch036-factitious-disorders",
+        "start": 80
+      },
+      {
+        "num": 37,
+        "title": "Neurocognitive disorders",
+        "part": "List of categories",
+        "slug": "ch037-neurocognitive-disorders",
+        "start": 81
+      },
+      {
+        "num": 38,
+        "title": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium",
+        "part": "List of categories",
+        "slug": "ch038-mental-and-behavioural-disorders-associated-with",
+        "start": 84
+      },
+      {
+        "num": 39,
+        "title": "Psychological or behavioural factors affecting disorders and diseases classified elsewhere",
+        "part": "List of categories",
+        "slug": "ch039-psychological-or-behavioural-factors-affecting-d",
+        "start": 84
+      },
+      {
+        "num": 40,
+        "title": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "part": "List of categories",
+        "slug": "ch040-secondary-mental-or-behavioural-syndromes-associ",
+        "start": 85
+      },
+      {
+        "num": 41,
+        "title": "Mental, behavioural and neurodevelopmental disorders",
+        "part": "Mental, behavioural and neurodevelopmental disorders",
+        "slug": "ch041-mental-behavioural-and-neurodevelopmental-disord",
+        "start": 89
+      },
+      {
+        "num": 42,
+        "title": "Overview: Neurodevelopmental disorders",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch042-overview-neurodevelopmental-disorders",
+        "start": 91
+      },
+      {
+        "num": 43,
+        "title": "Disorders of intellectual development (6A00)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch043-disorders-of-intellectual-development-6a00",
+        "start": 92
+      },
+      {
+        "num": 44,
+        "title": "Developmental speech and language disorders (6A01)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch044-developmental-speech-and-language-disorders-6a01",
+        "start": 112
+      },
+      {
+        "num": 45,
+        "title": "Autism spectrum disorder (6A02)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch045-autism-spectrum-disorder-6a02",
+        "start": 124
+      },
+      {
+        "num": 46,
+        "title": "Developmental learning disorder (6A03)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch046-developmental-learning-disorder-6a03",
+        "start": 134
+      },
+      {
+        "num": 47,
+        "title": "Developmental motor coordination disorder (6A04)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch047-developmental-motor-coordination-disorder-6a04",
+        "start": 139
+      },
+      {
+        "num": 48,
+        "title": "Attention deficit hyperactivity disorder (6A05)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch048-attention-deficit-hyperactivity-disorder-6a05",
+        "start": 142
+      },
+      {
+        "num": 49,
+        "title": "Stereotyped movement disorder (6A06)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch049-stereotyped-movement-disorder-6a06",
+        "start": 149
+      },
+      {
+        "num": 50,
+        "title": "Primary tics and tic disorders (8A05.0)",
+        "part": "Neurodevelopmental disorders",
+        "slug": "ch050-primary-tics-and-tic-disorders-8a05-0",
+        "start": 153
+      },
+      {
+        "num": 51,
+        "title": "Overview: Schizophrenia and other primary psychotic disorders",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch051-overview-schizophrenia-and-other-primary-psychot",
+        "start": 161
+      },
+      {
+        "num": 52,
+        "title": "Schizophrenia (6A20)",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch052-schizophrenia-6a20",
+        "start": 162
+      },
+      {
+        "num": 53,
+        "title": "Schizoaffective disorder (6A21)",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch053-schizoaffective-disorder-6a21",
+        "start": 170
+      },
+      {
+        "num": 54,
+        "title": "Schizotypal disorder (6A22)",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch054-schizotypal-disorder-6a22",
+        "start": 177
+      },
+      {
+        "num": 55,
+        "title": "Acute and transient psychotic disorder (6A23)",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch055-acute-and-transient-psychotic-disorder-6a23",
+        "start": 180
+      },
+      {
+        "num": 56,
+        "title": "Delusional disorder (6A24)",
+        "part": "Schizophrenia and other primary psychotic disorders",
+        "slug": "ch056-delusional-disorder-6a24",
+        "start": 185
+      },
+      {
+        "num": 57,
+        "title": "Specifier scales for symptomatic manifestations of primary psychotic disorders",
+        "part": "Specifier scales for symptomatic manifestations of primary psychotic disorders",
+        "slug": "ch057-specifier-scales-for-symptomatic-manifestations",
+        "start": 191
+      },
+      {
+        "num": 58,
+        "title": "Overview: Catatonia",
+        "part": "Catatonia",
+        "slug": "ch058-overview-catatonia",
+        "start": 201
+      },
+      {
+        "num": 59,
+        "title": "General diagnostic requirements for catatonia",
+        "part": "Catatonia",
+        "slug": "ch059-general-diagnostic-requirements-for-catatonia",
+        "start": 202
+      },
+      {
+        "num": 60,
+        "title": "Catatonia associated with another mental disorder (6A40)",
+        "part": "Catatonia",
+        "slug": "ch060-catatonia-associated-with-another-mental-disorde",
+        "start": 203
+      },
+      {
+        "num": 61,
+        "title": "Catatonia induced by substances or medications (6A41)",
+        "part": "Catatonia",
+        "slug": "ch061-catatonia-induced-by-substances-or-medications-6",
+        "start": 204
+      },
+      {
+        "num": 62,
+        "title": "Secondary catatonia syndrome (6E69)",
+        "part": "Catatonia",
+        "slug": "ch062-secondary-catatonia-syndrome-6e69",
+        "start": 205
+      },
+      {
+        "num": 63,
+        "title": "Overview: Mood disorders",
+        "part": "Mood disorders",
+        "slug": "ch063-overview-mood-disorders",
+        "start": 211
+      },
+      {
+        "num": 64,
+        "title": "Mood episode descriptions",
+        "part": "Mood disorders",
+        "slug": "ch064-mood-episode-descriptions",
+        "start": 212
+      },
+      {
+        "num": 65,
+        "title": "Depressive episode",
+        "part": "Mood disorders",
+        "slug": "ch065-depressive-episode",
+        "start": 212
+      },
+      {
+        "num": 66,
+        "title": "Manic episode",
+        "part": "Mood disorders",
+        "slug": "ch066-manic-episode",
+        "start": 217
+      },
+      {
+        "num": 67,
+        "title": "Mixed episode",
+        "part": "Mood disorders",
+        "slug": "ch067-mixed-episode",
+        "start": 220
+      },
+      {
+        "num": 68,
+        "title": "Hypomanic episode",
+        "part": "Mood disorders",
+        "slug": "ch068-hypomanic-episode",
+        "start": 222
+      },
+      {
+        "num": 69,
+        "title": "Bipolar and related disorders",
+        "part": "Mood disorders",
+        "slug": "ch069-bipolar-and-related-disorders",
+        "start": 225
+      },
+      {
+        "num": 70,
+        "title": "Bipolar type I disorder (6A60)",
+        "part": "Mood disorders",
+        "slug": "ch070-bipolar-type-i-disorder-6a60",
+        "start": 225
+      },
+      {
+        "num": 71,
+        "title": "Bipolar type II disorder (6A61)",
+        "part": "Mood disorders",
+        "slug": "ch071-bipolar-type-ii-disorder-6a61",
+        "start": 230
+      },
+      {
+        "num": 72,
+        "title": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium, with psychotic symptoms (6E21)",
+        "part": "Mood disorders",
+        "slug": "ch072-mental-and-behavioural-disorders-associated-with",
+        "start": 236
+      },
+      {
+        "num": 73,
+        "title": "Cyclothymic disorder (6A62)",
+        "part": "Mood disorders",
+        "slug": "ch073-cyclothymic-disorder-6a62",
+        "start": 240
+      },
+      {
+        "num": 74,
+        "title": "Depressive disorders",
+        "part": "Mood disorders",
+        "slug": "ch074-depressive-disorders",
+        "start": 244
+      },
+      {
+        "num": 75,
+        "title": "Single episode depressive disorder (6A70)",
+        "part": "Mood disorders",
+        "slug": "ch075-single-episode-depressive-disorder-6a70",
+        "start": 244
+      },
+      {
+        "num": 76,
+        "title": "Recurrent depressive disorder (6A71)",
+        "part": "Mood disorders",
+        "slug": "ch076-recurrent-depressive-disorder-6a71",
+        "start": 246
+      },
+      {
+        "num": 77,
+        "title": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium, with psychotic symptoms (6E21)",
+        "part": "Mood disorders",
+        "slug": "ch077-mental-and-behavioural-disorders-associated-with",
+        "start": 250
+      },
+      {
+        "num": 78,
+        "title": "Dysthymic disorder (6A72)",
+        "part": "Mood disorders",
+        "slug": "ch078-dysthymic-disorder-6a72",
+        "start": 255
+      },
+      {
+        "num": 79,
+        "title": "Mixed depressive and anxiety disorder (6A73)",
+        "part": "Mood disorders",
+        "slug": "ch079-mixed-depressive-and-anxiety-disorder-6a73",
+        "start": 258
+      },
+      {
+        "num": 80,
+        "title": "Overview: Anxiety and fear-related disorders",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch080-overview-anxiety-and-fear-related-disorders",
+        "start": 265
+      },
+      {
+        "num": 81,
+        "title": "Generalized anxiety disorder (6B00)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch081-generalized-anxiety-disorder-6b00",
+        "start": 266
+      },
+      {
+        "num": 82,
+        "title": "Panic disorder (6B01)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch082-panic-disorder-6b01",
+        "start": 271
+      },
+      {
+        "num": 83,
+        "title": "Agoraphobia (6B02)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch083-agoraphobia-6b02",
+        "start": 275
+      },
+      {
+        "num": 84,
+        "title": "Specific phobia (6B03)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch084-specific-phobia-6b03",
+        "start": 280
+      },
+      {
+        "num": 85,
+        "title": "Social anxiety disorder (6B04)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch085-social-anxiety-disorder-6b04",
+        "start": 284
+      },
+      {
+        "num": 86,
+        "title": "Separation anxiety disorder (6B05)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch086-separation-anxiety-disorder-6b05",
+        "start": 289
+      },
+      {
+        "num": 87,
+        "title": "Selective mutism (6B06)",
+        "part": "Anxiety and fear-related disorders",
+        "slug": "ch087-selective-mutism-6b06",
+        "start": 293
+      },
+      {
+        "num": 88,
+        "title": "Overview: Obsessive-compulsive and related disorders",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch088-overview-obsessive-compulsive-and-related-disord",
+        "start": 299
+      },
+      {
+        "num": 89,
+        "title": "Obsessive-compulsive disorder (6B20)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch089-obsessive-compulsive-disorder-6b20",
+        "start": 300
+      },
+      {
+        "num": 90,
+        "title": "Body dysmorphic disorder (6B21)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch090-body-dysmorphic-disorder-6b21",
+        "start": 308
+      },
+      {
+        "num": 91,
+        "title": "Olfactory reference disorder (6B22)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch091-olfactory-reference-disorder-6b22",
+        "start": 314
+      },
+      {
+        "num": 92,
+        "title": "Hypochondriasis (health anxiety disorder) (6B23)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch092-hypochondriasis-health-anxiety-disorder-6b23",
+        "start": 317
+      },
+      {
+        "num": 93,
+        "title": "Hoarding disorder (6B24)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch093-hoarding-disorder-6b24",
+        "start": 322
+      },
+      {
+        "num": 94,
+        "title": "Body-focused repetitive behaviour disorders (6B25)",
+        "part": "Obsessive-compulsive and related disorders",
+        "slug": "ch094-body-focused-repetitive-behaviour-disorders-6b25",
+        "start": 327
+      },
+      {
+        "num": 95,
+        "title": "Overview: Disorders specifically associated with stress",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch095-overview-disorders-specifically-associated-with",
+        "start": 337
+      },
+      {
+        "num": 96,
+        "title": "Post-traumatic stress disorder (6B40)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch096-post-traumatic-stress-disorder-6b40",
+        "start": 339
+      },
+      {
+        "num": 97,
+        "title": "Complex post-traumatic stress disorder (6B41)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch097-complex-post-traumatic-stress-disorder-6b41",
+        "start": 344
+      },
+      {
+        "num": 98,
+        "title": "Prolonged grief disorder (6B42)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch098-prolonged-grief-disorder-6b42",
+        "start": 348
+      },
+      {
+        "num": 99,
+        "title": "Adjustment disorder (6B43)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch099-adjustment-disorder-6b43",
+        "start": 352
+      },
+      {
+        "num": 100,
+        "title": "Reactive attachment disorder (6B44)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch100-reactive-attachment-disorder-6b44",
+        "start": 355
+      },
+      {
+        "num": 101,
+        "title": "Disinhibited social engagement disorder (6B45)",
+        "part": "Disorders specifically associated with stress",
+        "slug": "ch101-disinhibited-social-engagement-disorder-6b45",
+        "start": 358
+      },
+      {
+        "num": 102,
+        "title": "Overview: Dissociative disorders",
+        "part": "Dissociative disorders",
+        "slug": "ch102-overview-dissociative-disorders",
+        "start": 365
+      },
+      {
+        "num": 103,
+        "title": "Dissociative neurological symptom disorder (6B60)",
+        "part": "Dissociative disorders",
+        "slug": "ch103-dissociative-neurological-symptom-disorder-6b60",
+        "start": 366
+      },
+      {
+        "num": 104,
+        "title": "Dissociative amnesia (6B61)",
+        "part": "Dissociative disorders",
+        "slug": "ch104-dissociative-amnesia-6b61",
+        "start": 373
+      },
+      {
+        "num": 105,
+        "title": "Trance disorder (6B62)",
+        "part": "Dissociative disorders",
+        "slug": "ch105-trance-disorder-6b62",
+        "start": 378
+      },
+      {
+        "num": 106,
+        "title": "Possession trance disorder (6B63)",
+        "part": "Dissociative disorders",
+        "slug": "ch106-possession-trance-disorder-6b63",
+        "start": 378
+      },
+      {
+        "num": 107,
+        "title": "Dissociative identity disorder (6B64)",
+        "part": "Dissociative disorders",
+        "slug": "ch107-dissociative-identity-disorder-6b64",
+        "start": 382
+      },
+      {
+        "num": 108,
+        "title": "Partial dissociative identity disorder (6B65)",
+        "part": "Dissociative disorders",
+        "slug": "ch108-partial-dissociative-identity-disorder-6b65",
+        "start": 387
+      },
+      {
+        "num": 109,
+        "title": "Depersonalization-derealization disorder (6B66)",
+        "part": "Dissociative disorders",
+        "slug": "ch109-depersonalization-derealization-disorder-6b66",
+        "start": 391
+      },
+      {
+        "num": 110,
+        "title": "Overview: Feeding and eating disorders",
+        "part": "Feeding and eating disorders",
+        "slug": "ch110-overview-feeding-and-eating-disorders",
+        "start": 397
+      },
+      {
+        "num": 111,
+        "title": "Anorexia nervosa (6B80)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch111-anorexia-nervosa-6b80",
+        "start": 398
+      },
+      {
+        "num": 112,
+        "title": "Bulimia nervosa (6B81)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch112-bulimia-nervosa-6b81",
+        "start": 404
+      },
+      {
+        "num": 113,
+        "title": "Binge-eating disorder (6B82)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch113-binge-eating-disorder-6b82",
+        "start": 407
+      },
+      {
+        "num": 114,
+        "title": "Avoidant-restrictive food intake disorder (6B83)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch114-avoidant-restrictive-food-intake-disorder-6b83",
+        "start": 410
+      },
+      {
+        "num": 115,
+        "title": "Pica (6B84)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch115-pica-6b84",
+        "start": 414
+      },
+      {
+        "num": 116,
+        "title": "Rumination-regurgitation disorder (6B85)",
+        "part": "Feeding and eating disorders",
+        "slug": "ch116-rumination-regurgitation-disorder-6b85",
+        "start": 416
+      },
+      {
+        "num": 117,
+        "title": "Overview: Elimination disorders",
+        "part": "Elimination disorders",
+        "slug": "ch117-overview-elimination-disorders",
+        "start": 421
+      },
+      {
+        "num": 118,
+        "title": "Enuresis (6C00)",
+        "part": "Elimination disorders",
+        "slug": "ch118-enuresis-6c00",
+        "start": 421
+      },
+      {
+        "num": 119,
+        "title": "Encopresis (6C01)",
+        "part": "Elimination disorders",
+        "slug": "ch119-encopresis-6c01",
+        "start": 424
+      },
+      {
+        "num": 120,
+        "title": "Overview: Disorders of bodily distress or bodily experience",
+        "part": "Disorders of bodily distress or bodily experience",
+        "slug": "ch120-overview-disorders-of-bodily-distress-or-bodily",
+        "start": 429
+      },
+      {
+        "num": 121,
+        "title": "Bodily distress disorder (6C20)",
+        "part": "Disorders of bodily distress or bodily experience",
+        "slug": "ch121-bodily-distress-disorder-6c20",
+        "start": 429
+      },
+      {
+        "num": 122,
+        "title": "Body integrity dysphoria (6C21)",
+        "part": "Disorders of bodily distress or bodily experience",
+        "slug": "ch122-body-integrity-dysphoria-6c21",
+        "start": 435
+      },
+      {
+        "num": 123,
+        "title": "Overview: Disorders due to substance use or addictive behaviours",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch123-overview-disorders-due-to-substance-use-or-addic",
+        "start": 441
+      },
+      {
+        "num": 124,
+        "title": "Disorders due to substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch124-disorders-due-to-substance-use",
+        "start": 441
+      },
+      {
+        "num": 125,
+        "title": "Substance classes",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch125-substance-classes",
+        "start": 442
+      },
+      {
+        "num": 126,
+        "title": "Diagnostic categories that apply to the various classes of psychoactive substances",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch126-diagnostic-categories-that-apply-to-the-various",
+        "start": 449
+      },
+      {
+        "num": 127,
+        "title": "Diagnostic requirements for disorders due to substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch127-diagnostic-requirements-for-disorders-due-to-sub",
+        "start": 455
+      },
+      {
+        "num": 128,
+        "title": "Episode of harmful psychoactive substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch128-episode-of-harmful-psychoactive-substance-use",
+        "start": 455
+      },
+      {
+        "num": 129,
+        "title": "Harmful pattern of psychoactive substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch129-harmful-pattern-of-psychoactive-substance-use",
+        "start": 458
+      },
+      {
+        "num": 130,
+        "title": "Substance dependence",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch130-substance-dependence",
+        "start": 463
+      },
+      {
+        "num": 131,
+        "title": "Substance intoxication",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch131-substance-intoxication",
+        "start": 469
+      },
+      {
+        "num": 132,
+        "title": "Substance withdrawal",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch132-substance-withdrawal",
+        "start": 479
+      },
+      {
+        "num": 133,
+        "title": "Substance-induced mental disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch133-substance-induced-mental-disorders",
+        "start": 488
+      },
+      {
+        "num": 134,
+        "title": "Substance-induced delirium",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch134-substance-induced-delirium",
+        "start": 489
+      },
+      {
+        "num": 135,
+        "title": "Substance-induced psychotic disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch135-substance-induced-psychotic-disorders",
+        "start": 489
+      },
+      {
+        "num": 136,
+        "title": "Substance-induced mood disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch136-substance-induced-mood-disorders",
+        "start": 491
+      },
+      {
+        "num": 137,
+        "title": "Substance-induced anxiety disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch137-substance-induced-anxiety-disorders",
+        "start": 493
+      },
+      {
+        "num": 138,
+        "title": "Substance-induced obsessive-compulsive and related disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch138-substance-induced-obsessive-compulsive-and-relat",
+        "start": 494
+      },
+      {
+        "num": 139,
+        "title": "Substance-induced impulse control disorders",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch139-substance-induced-impulse-control-disorders",
+        "start": 495
+      },
+      {
+        "num": 140,
+        "title": "Substance-induced mental disorders listed in other groupings",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch140-substance-induced-mental-disorders-listed-in-oth",
+        "start": 498
+      },
+      {
+        "num": 141,
+        "title": "Other specified disorder due to psychoactive substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch141-other-specified-disorder-due-to-psychoactive-sub",
+        "start": 498
+      },
+      {
+        "num": 142,
+        "title": "Disorders due to psychoactive substance use, unspecified",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch142-disorders-due-to-psychoactive-substance-use-unsp",
+        "start": 499
+      },
+      {
+        "num": 143,
+        "title": "Disorders due to use of non-psychoactive substances (6C4H)",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch143-disorders-due-to-use-of-non-psychoactive-substan",
+        "start": 500
+      },
+      {
+        "num": 144,
+        "title": "Hazardous substance use",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch144-hazardous-substance-use",
+        "start": 505
+      },
+      {
+        "num": 145,
+        "title": "Disorders due to addictive behaviours",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch145-disorders-due-to-addictive-behaviours",
+        "start": 506
+      },
+      {
+        "num": 146,
+        "title": "Gambling disorder (6C50)",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch146-gambling-disorder-6c50",
+        "start": 507
+      },
+      {
+        "num": 147,
+        "title": "Gaming disorder (6C51)",
+        "part": "Disorders due to substance use or addictive behaviours",
+        "slug": "ch147-gaming-disorder-6c51",
+        "start": 511
+      },
+      {
+        "num": 148,
+        "title": "Overview: Impulse control disorders",
+        "part": "Impulse control disorders",
+        "slug": "ch148-overview-impulse-control-disorders",
+        "start": 519
+      },
+      {
+        "num": 149,
+        "title": "Pyromania (6C70)",
+        "part": "Impulse control disorders",
+        "slug": "ch149-pyromania-6c70",
+        "start": 520
+      },
+      {
+        "num": 150,
+        "title": "Kleptomania (6C71)",
+        "part": "Impulse control disorders",
+        "slug": "ch150-kleptomania-6c71",
+        "start": 523
+      },
+      {
+        "num": 151,
+        "title": "Compulsive sexual behaviour disorder (6C72)",
+        "part": "Impulse control disorders",
+        "slug": "ch151-compulsive-sexual-behaviour-disorder-6c72",
+        "start": 526
+      },
+      {
+        "num": 152,
+        "title": "Intermittent explosive disorder (6C73)",
+        "part": "Impulse control disorders",
+        "slug": "ch152-intermittent-explosive-disorder-6c73",
+        "start": 530
+      },
+      {
+        "num": 153,
+        "title": "Overview: Disruptive behaviour and dissocial disorders",
+        "part": "Disruptive behaviour and dissocial disorders",
+        "slug": "ch153-overview-disruptive-behaviour-and-dissocial-diso",
+        "start": 537
+      },
+      {
+        "num": 154,
+        "title": "Oppositional defiant disorder (6C90)",
+        "part": "Disruptive behaviour and dissocial disorders",
+        "slug": "ch154-oppositional-defiant-disorder-6c90",
+        "start": 538
+      },
+      {
+        "num": 155,
+        "title": "Conduct-dissocial disorder (6C91)",
+        "part": "Disruptive behaviour and dissocial disorders",
+        "slug": "ch155-conduct-dissocial-disorder-6c91",
+        "start": 544
+      },
+      {
+        "num": 156,
+        "title": "Personality disorders and related traits",
+        "part": "Personality disorders and related traits",
+        "slug": "ch156-personality-disorders-and-related-traits",
+        "start": 553
+      },
+      {
+        "num": 157,
+        "title": "Overview: Paraphilic disorders",
+        "part": "Paraphilic disorders",
+        "slug": "ch157-overview-paraphilic-disorders",
+        "start": 571
+      },
+      {
+        "num": 158,
+        "title": "Exhibitionistic disorder (6D30)",
+        "part": "Paraphilic disorders",
+        "slug": "ch158-exhibitionistic-disorder-6d30",
+        "start": 572
+      },
+      {
+        "num": 159,
+        "title": "Voyeuristic disorder (6D31)",
+        "part": "Paraphilic disorders",
+        "slug": "ch159-voyeuristic-disorder-6d31",
+        "start": 575
+      },
+      {
+        "num": 160,
+        "title": "Paedophilic disorder (6D32)",
+        "part": "Paraphilic disorders",
+        "slug": "ch160-paedophilic-disorder-6d32",
+        "start": 577
+      },
+      {
+        "num": 161,
+        "title": "Coercive sexual sadism disorder (6D33)",
+        "part": "Paraphilic disorders",
+        "slug": "ch161-coercive-sexual-sadism-disorder-6d33",
+        "start": 580
+      },
+      {
+        "num": 162,
+        "title": "Frotteuristic disorder (6D34)",
+        "part": "Paraphilic disorders",
+        "slug": "ch162-frotteuristic-disorder-6d34",
+        "start": 583
+      },
+      {
+        "num": 163,
+        "title": "Other paraphilic disorder involving non-consenting individuals (6D35)",
+        "part": "Paraphilic disorders",
+        "slug": "ch163-other-paraphilic-disorder-involving-non-consenti",
+        "start": 585
+      },
+      {
+        "num": 164,
+        "title": "Paraphilic disorder involving solitary behaviour or consenting individuals (6D36)",
+        "part": "Paraphilic disorders",
+        "slug": "ch164-paraphilic-disorder-involving-solitary-behaviour",
+        "start": 588
+      },
+      {
+        "num": 165,
+        "title": "Overview: Factitious disorders",
+        "part": "Factitious disorders",
+        "slug": "ch165-overview-factitious-disorders",
+        "start": 593
+      },
+      {
+        "num": 166,
+        "title": "Factitious disorder imposed on self (6D50)",
+        "part": "Factitious disorders",
+        "slug": "ch166-factitious-disorder-imposed-on-self-6d50",
+        "start": 593
+      },
+      {
+        "num": 167,
+        "title": "Factitious disorder imposed on another (6D51)",
+        "part": "Factitious disorders",
+        "slug": "ch167-factitious-disorder-imposed-on-another-6d51",
+        "start": 596
+      },
+      {
+        "num": 168,
+        "title": "Overview: Neurocognitive disorders",
+        "part": "Neurocognitive disorders",
+        "slug": "ch168-overview-neurocognitive-disorders",
+        "start": 599
+      },
+      {
+        "num": 169,
+        "title": "Delirium (6D70)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch169-delirium-6d70",
+        "start": 602
+      },
+      {
+        "num": 170,
+        "title": "Mild neurocognitive disorder (6D71)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch170-mild-neurocognitive-disorder-6d71",
+        "start": 608
+      },
+      {
+        "num": 171,
+        "title": "Amnestic disorder (6D72)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch171-amnestic-disorder-6d72",
+        "start": 612
+      },
+      {
+        "num": 172,
+        "title": "Dementia",
+        "part": "Neurocognitive disorders",
+        "slug": "ch172-dementia",
+        "start": 617
+      },
+      {
+        "num": 173,
+        "title": "Dementia due to Alzheimer disease (6D80)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch173-dementia-due-to-alzheimer-disease-6d80",
+        "start": 621
+      },
+      {
+        "num": 174,
+        "title": "Dementia due to cerebrovascular disease (6D81)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch174-dementia-due-to-cerebrovascular-disease-6d81",
+        "start": 623
+      },
+      {
+        "num": 175,
+        "title": "Dementia due to Lewy body disease (6D82)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch175-dementia-due-to-lewy-body-disease-6d82",
+        "start": 624
+      },
+      {
+        "num": 176,
+        "title": "Frontotemporal dementia (6D83)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch176-frontotemporal-dementia-6d83",
+        "start": 625
+      },
+      {
+        "num": 177,
+        "title": "Dementia due to psychoactive substances, including medications (6D84)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch177-dementia-due-to-psychoactive-substances-includin",
+        "start": 626
+      },
+      {
+        "num": 178,
+        "title": "Dementia due to diseases classified elsewhere (6D85)",
+        "part": "Neurocognitive disorders",
+        "slug": "ch178-dementia-due-to-diseases-classified-elsewhere-6d",
+        "start": 626
+      },
+      {
+        "num": 179,
+        "title": "Overview: Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium",
+        "part": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium",
+        "slug": "ch179-overview-mental-and-behavioural-disorders-associ",
+        "start": 639
+      },
+      {
+        "num": 180,
+        "title": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium, without psychotic symptoms (6E20)",
+        "part": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium",
+        "slug": "ch180-mental-and-behavioural-disorders-associated-with",
+        "start": 640
+      },
+      {
+        "num": 181,
+        "title": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium, with psychotic symptoms (6E21)",
+        "part": "Mental and behavioural disorders associated with pregnancy, childbirth or the puerperium",
+        "slug": "ch181-mental-and-behavioural-disorders-associated-with",
+        "start": 642
+      },
+      {
+        "num": 182,
+        "title": "Overview: Psychological or behavioural factors affecting disorders and diseases classified elsewhere",
+        "part": "Psychological or behavioural factors affecting disorders and diseases classified elsewhere",
+        "slug": "ch182-overview-psychological-or-behavioural-factors-af",
+        "start": 645
+      },
+      {
+        "num": 183,
+        "title": "Psychological or behavioural factors affecting disorders and diseases classified elsewhere (6E40)",
+        "part": "Psychological or behavioural factors affecting disorders and diseases classified elsewhere",
+        "slug": "ch183-psychological-or-behavioural-factors-affecting-d",
+        "start": 645
+      },
+      {
+        "num": 184,
+        "title": "Overview: Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch184-overview-secondary-mental-or-behavioural-syndrom",
+        "start": 651
+      },
+      {
+        "num": 185,
+        "title": "Secondary neurodevelopmental syndrome (6E60)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch185-secondary-neurodevelopmental-syndrome-6e60",
+        "start": 652
+      },
+      {
+        "num": 186,
+        "title": "Secondary psychotic syndrome (6E61)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch186-secondary-psychotic-syndrome-6e61",
+        "start": 656
+      },
+      {
+        "num": 187,
+        "title": "Secondary mood syndrome (6E62)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch187-secondary-mood-syndrome-6e62",
+        "start": 659
+      },
+      {
+        "num": 188,
+        "title": "Secondary anxiety syndrome (6E63)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch188-secondary-anxiety-syndrome-6e63",
+        "start": 663
+      },
+      {
+        "num": 189,
+        "title": "Secondary obsessive-compulsive or related syndrome (6E64)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch189-secondary-obsessive-compulsive-or-related-syndro",
+        "start": 665
+      },
+      {
+        "num": 190,
+        "title": "Secondary dissociative syndrome (6E65)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch190-secondary-dissociative-syndrome-6e65",
+        "start": 667
+      },
+      {
+        "num": 191,
+        "title": "Secondary impulse control syndrome (6E66)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch191-secondary-impulse-control-syndrome-6e66",
+        "start": 668
+      },
+      {
+        "num": 192,
+        "title": "Secondary neurocognitive syndrome (6E67)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch192-secondary-neurocognitive-syndrome-6e67",
+        "start": 670
+      },
+      {
+        "num": 193,
+        "title": "Secondary personality change (6E68)",
+        "part": "Secondary mental or behavioural syndromes associated with disorders and diseases classified elsewhere",
+        "slug": "ch193-secondary-personality-change-6e68",
+        "start": 672
+      },
+      {
+        "num": 194,
+        "title": "Overview: Mental or behavioural symptoms, signs or clinical findings",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch194-overview-mental-or-behavioural-symptoms-signs-or",
+        "start": 677
+      },
+      {
+        "num": 195,
+        "title": "Symptoms, signs or clinical findings involving consciousness (MB20)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch195-symptoms-signs-or-clinical-findings-involving-co",
+        "start": 678
+      },
+      {
+        "num": 196,
+        "title": "Symptoms, signs or clinical findings involving cognition (MB21)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch196-symptoms-signs-or-clinical-findings-involving-co",
+        "start": 679
+      },
+      {
+        "num": 197,
+        "title": "Symptoms or signs involving motivation or energy (MB22)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch197-symptoms-or-signs-involving-motivation-or-energy",
+        "start": 682
+      },
+      {
+        "num": 198,
+        "title": "Symptoms or signs involving appearance or behaviour (MB23)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch198-symptoms-or-signs-involving-appearance-or-behavi",
+        "start": 684
+      },
+      {
+        "num": 199,
+        "title": "Symptoms or signs involving mood or affect (MB24)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch199-symptoms-or-signs-involving-mood-or-affect-mb24",
+        "start": 688
+      },
+      {
+        "num": 200,
+        "title": "Symptoms or signs involving form of thought (MB25)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch200-symptoms-or-signs-involving-form-of-thought-mb25",
+        "start": 691
+      },
+      {
+        "num": 201,
+        "title": "Symptoms or signs involving content of thought (MB26)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch201-symptoms-or-signs-involving-content-of-thought-m",
+        "start": 693
+      },
+      {
+        "num": 202,
+        "title": "Symptoms or signs involving perceptual disturbance (MB27)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch202-symptoms-or-signs-involving-perceptual-disturban",
+        "start": 697
+      },
+      {
+        "num": 203,
+        "title": "Symptoms or signs related to personality features (MB28)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch203-symptoms-or-signs-related-to-personality-feature",
+        "start": 699
+      },
+      {
+        "num": 204,
+        "title": "Symptoms or signs involving eating and related behaviour (MB29)",
+        "part": "Mental or behavioural symptoms, signs or clinical findings",
+        "slug": "ch204-symptoms-or-signs-involving-eating-and-related-b",
+        "start": 702
+      },
+      {
+        "num": 205,
+        "title": "Overview: Relationship problems and maltreatment",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch205-overview-relationship-problems-and-maltreatment",
+        "start": 707
+      },
+      {
+        "num": 206,
+        "title": "Maltreatment as a cause of injury or death",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch206-maltreatment-as-a-cause-of-injury-or-death",
+        "start": 708
+      },
+      {
+        "num": 207,
+        "title": "Relationship problems and maltreatment as factors influencing health status or contact with health services",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch207-relationship-problems-and-maltreatment-as-factor",
+        "start": 709
+      },
+      {
+        "num": 208,
+        "title": "CDDR for common forms of relationship problems and maltreatment",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch208-cddr-for-common-forms-of-relationship-problems-a",
+        "start": 711
+      },
+      {
+        "num": 209,
+        "title": "Relationship distress and current or past maltreatment by spouse or partner",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch209-relationship-distress-and-current-or-past-maltre",
+        "start": 711
+      },
+      {
+        "num": 210,
+        "title": "Physical maltreatment, spouse or partner, or history of spouse or partner violence, physical (PJ20 / QE51.10)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch210-physical-maltreatment-spouse-or-partner-or-histo",
+        "start": 714
+      },
+      {
+        "num": 211,
+        "title": "Sexual maltreatment, spouse or partner, or history of spouse or partner violence, sexual (PJ21/ QE51.12)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch211-sexual-maltreatment-spouse-or-partner-or-history",
+        "start": 716
+      },
+      {
+        "num": 212,
+        "title": "Psychological maltreatment, spouse or partner, or history of spouse or partner violence, psychological (PJ22/ QE51.11)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch212-psychological-maltreatment-spouse-or-partner-or",
+        "start": 717
+      },
+      {
+        "num": 213,
+        "title": "Assault by neglect or history of spouse or partner violence, neglect (PF1B / QE51.13)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch213-assault-by-neglect-or-history-of-spouse-or-partn",
+        "start": 719
+      },
+      {
+        "num": 214,
+        "title": "Problems in relationship between child and current or former caregiver and current or past child maltreatment",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch214-problems-in-relationship-between-child-and-curre",
+        "start": 720
+      },
+      {
+        "num": 215,
+        "title": "Caregiver–child relationship problem (QE52.0)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch215-caregiver-child-relationship-problem-qe52-0",
+        "start": 721
+      },
+      {
+        "num": 216,
+        "title": "Physical maltreatment of child or personal history of physical abuse as a child (PJ20 / QE82.0)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch216-physical-maltreatment-of-child-or-personal-histo",
+        "start": 723
+      },
+      {
+        "num": 217,
+        "title": "Sexual maltreatment of child or personal history of sexual abuse as child (PJ21/ QE82.1)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch217-sexual-maltreatment-of-child-or-personal-history",
+        "start": 725
+      },
+      {
+        "num": 218,
+        "title": "Psychological maltreatment of child or personal history of psychological abuse as child (PJ22 / QE82.2)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch218-psychological-maltreatment-of-child-or-personal",
+        "start": 727
+      },
+      {
+        "num": 219,
+        "title": "Assault by neglect or personal history of neglect as a child (PF1B / QE82.3)",
+        "part": "Relationship problems and maltreatment",
+        "slug": "ch219-assault-by-neglect-or-personal-history-of-neglec",
+        "start": 729
+      },
+      {
+        "num": 220,
+        "title": "Overview: Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch220-overview-factors-influencing-health-status-or-co",
+        "start": 733
+      },
+      {
+        "num": 221,
+        "title": "Reasons for contact with mental health services",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch221-reasons-for-contact-with-mental-health-services",
+        "start": 734
+      },
+      {
+        "num": 222,
+        "title": "Problems associated with relationships",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch222-problems-associated-with-relationships",
+        "start": 734
+      },
+      {
+        "num": 223,
+        "title": "Problems associated with absence, loss or death of others",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch223-problems-associated-with-absence-loss-or-death-o",
+        "start": 735
+      },
+      {
+        "num": 224,
+        "title": "Problems related to primary support group, including family circumstances",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch224-problems-related-to-primary-support-group-includ",
+        "start": 736
+      },
+      {
+        "num": 225,
+        "title": "Problems associated with upbringing",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch225-problems-associated-with-upbringing",
+        "start": 737
+      },
+      {
+        "num": 226,
+        "title": "Problems associated with harmful or traumatic events",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch226-problems-associated-with-harmful-or-traumatic-ev",
+        "start": 738
+      },
+      {
+        "num": 227,
+        "title": "Problems associated with social or cultural environment",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch227-problems-associated-with-social-or-cultural-envi",
+        "start": 739
+      },
+      {
+        "num": 228,
+        "title": "Problems associated with employment or unemployment",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch228-problems-associated-with-employment-or-unemploym",
+        "start": 740
+      },
+      {
+        "num": 229,
+        "title": "Problems associated with education",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch229-problems-associated-with-education",
+        "start": 741
+      },
+      {
+        "num": 230,
+        "title": "Other reasons for contact with mental health services",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch230-other-reasons-for-contact-with-mental-health-ser",
+        "start": 741
+      },
+      {
+        "num": 231,
+        "title": "Problems associated with health behaviours",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch231-problems-associated-with-health-behaviours",
+        "start": 742
+      },
+      {
+        "num": 232,
+        "title": "Hazardous drug use (QE11)",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch232-hazardous-drug-use-qe11",
+        "start": 743
+      },
+      {
+        "num": 233,
+        "title": "Hazardous gambling or gaming",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch233-hazardous-gambling-or-gaming",
+        "start": 744
+      },
+      {
+        "num": 234,
+        "title": "Other problems associated with health behaviours",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch234-other-problems-associated-with-health-behaviours",
+        "start": 745
+      },
+      {
+        "num": 235,
+        "title": "Contact with health services for counselling",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch235-contact-with-health-services-for-counselling",
+        "start": 745
+      },
+      {
+        "num": 236,
+        "title": "Contact with health services for reasons associated with reproduction",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch236-contact-with-health-services-for-reasons-associa",
+        "start": 747
+      },
+      {
+        "num": 237,
+        "title": "Problems associated with social insurance or welfare",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch237-problems-associated-with-social-insurance-or-wel",
+        "start": 747
+      },
+      {
+        "num": 238,
+        "title": "Problems associated with the justice system",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch238-problems-associated-with-the-justice-system",
+        "start": 748
+      },
+      {
+        "num": 239,
+        "title": "Problems associated with finances",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch239-problems-associated-with-finances",
+        "start": 748
+      },
+      {
+        "num": 240,
+        "title": "Problems associated with inadequate drinking-water or nutrition",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch240-problems-associated-with-inadequate-drinking-wat",
+        "start": 749
+      },
+      {
+        "num": 241,
+        "title": "Problems associated with the environment",
+        "part": "Factors influencing health status or contact with health services particularly relevant to mental health services",
+        "slug": "ch241-problems-associated-with-the-environment",
+        "start": 749
+      },
+      {
+        "num": 242,
+        "title": "Crosswalk from ICD-11 mental, behavioural and neurodevelopmental disorders to ICD-10 for clinician use",
+        "part": "Crosswalk from ICD-11 mental, behavioural and neurodevelopmental disorders to ICD-10 for clinician use",
+        "slug": "ch242-crosswalk-from-icd-11-mental-behavioural-and-neu",
+        "start": 753
+      },
+      {
+        "num": 243,
+        "title": "Overview: Contributors",
+        "part": "Contributors",
+        "slug": "ch243-overview-contributors",
+        "start": 811
+      },
+      {
+        "num": 244,
+        "title": "Working groups for ICD-11 mental, behavioural and neurodevelopmental disorders",
+        "part": "Contributors",
+        "slug": "ch244-working-groups-for-icd-11-mental-behavioural-and",
+        "start": 814
+      },
+      {
+        "num": 245,
+        "title": "Field studies",
+        "part": "Contributors",
+        "slug": "ch245-field-studies",
+        "start": 821
+      },
+      {
+        "num": 246,
+        "title": "Disorders due to substance use or addictive behaviours",
+        "part": "Contributors",
+        "slug": "ch246-disorders-due-to-substance-use-or-addictive-beha",
+        "start": 828
+      },
+      {
+        "num": 247,
+        "title": "Source, licence and WHO misprints",
+        "part": "About this copy",
+        "slug": "ch247-source-licence-and-who-misprints",
+        "start": 834
+      }
+    ]
+  },
   "kaplan-sadock-pocket": {
     "title": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry (6th ed., 2019)",
     "file": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry 6e (2019).pdf",

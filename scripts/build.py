@@ -47,7 +47,7 @@ def build_docs():
                 "book": key, "bookTitle": b["title"], "subject": b["subject"],
                 "num": c["num"], "title": c["title"],
                 "html": html,
-                "text": re.sub(r'\s+', ' ', search_src).lower()[:20000],
+                "text": re.sub(r'\s+', ' ', search_src).lower()[:None if b.get("fulltext") else 20000],
             }
             if "part" in c:  # the Final Textbook groups its sections by subject
                 doc["part"] = c["part"]

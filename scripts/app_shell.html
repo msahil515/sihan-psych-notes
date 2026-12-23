@@ -277,6 +277,40 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .nb .pd-off a{display:none}
 .nb .pd-off figcaption{margin-top:0}
 .nb .pd-off figcaption::after{content:"This diagram loads the first time you open it with internet, then it stays offline.";display:block;margin-top:4px;color:var(--muted)}
+/* ---- the real CDDR text (import_cddr_text.py, wrapped in .cd): WHO's words, only laid out here ---- */
+.cd p,.cd li{overflow-wrap:anywhere}
+.cd .cd-row>span{min-width:0}
+.cd .cd-src{font-family:var(--sans);font-size:.76em;color:var(--muted);margin:.6em 0 1.2em}
+.cd h2{border-top:2px solid var(--bk);padding-top:.7em}
+.cd h3{font-size:1.16em;color:var(--head);margin:1.7em 0 .5em}
+.cd h4{font-size:1.04em;margin:1.5em 0 .4em;color:var(--ink-strong)}
+.cd h5{font-size:1em;margin:1.3em 0 .3em;color:var(--bk)}
+.cd h2,.cd h3,.cd h4,.cd h5,.cd .cd-pp{break-after:avoid;-webkit-column-break-after:avoid}
+.cd .cd-c{font-family:var(--mono);font-size:.86em;font-weight:650;color:var(--bk)}
+.cd h2 .cd-c,.cd h4 .cd-c{display:block}
+.cd .cd-pp{text-align:right;line-height:1;margin:.9em 0 .3em}
+.cd .cd-p{font-family:var(--sans);font-size:.7em;color:var(--muted)}
+.cd li>.cd-p{float:right;margin:.3em 0 0 .8em}
+.cd li ul{margin:.3em 0}
+.cd li.cd-n{list-style:none}
+.cd .cd-box{border:1px solid var(--line2);border-radius:10px;background:var(--panel2);padding:.2em 1.1em;margin:1.2em 0}
+.cd .cd-row{display:flex;gap:.8em;margin:.45em 0}
+.cd .cd-row .cd-c{flex:none;min-width:5em}
+.cd .cd-row.pl{font-weight:700;border-top:1px solid var(--line2);padding-top:.5em;margin-top:.9em}
+.cd .cd-cap{font-weight:700;margin-top:1.6em}
+.cd .cd-fn{font-size:.86em;color:var(--ink2)}
+.cd .cd-bad{display:block;font-family:var(--sans);font-size:.74em;line-height:1.5;color:var(--muted);border-left:3px solid #c2701a;padding-left:.7em;margin:.2em 0 .8em}
+.cd .cd-t td p,.cd .cd-t th p{margin:.3em 0}
+.cd .cd-t td ul,.cd .cd-t th ul{margin:.3em 0;padding-left:1.1em}
+@media (max-width:719px){
+  .cd .stack table,.cd .stack tbody,.cd .stack tr,.cd .stack td{display:block;border:0}
+  .cd .stack tr:first-child{display:none}
+  .cd .stack tr{border:1px solid var(--line2);border-radius:10px;margin:0 0 .8em;padding:.4em .9em}
+  .cd .stack td{padding:.35em 0;background:none!important}
+  .cd .stack td:first-child{font-weight:700}
+  .cd .stack td:not([data-h]):not(:first-child){display:none}
+  .cd .stack td[data-h]::before{content:attr(data-h);display:block;font-family:var(--sans);font-size:.78em;font-weight:650;color:var(--bk)}
+}
 /* ---- the Final Exam Textbook (import_library_books.py, wrapped in .tbk) ----
    Ported from the prep site's notes-app/textbook.css; accent = the book colour. */
 .tbk .tb-opener { margin: 0 0 1.4em; }
@@ -1135,6 +1169,7 @@ const THEME={
   "pinel-biopsychology":{c:"251,191,114",cl:"176,116,18",ic:"🧠"},
   "statistics-research":{c:"96,165,250",cl:"37,99,235",ic:"📊"},
   "icd11-cddr":{c:"45,212,191",cl:"15,118,110",ic:"🌐"},
+  "icd11-cddr-text":{c:"94,190,255",cl:"0,93,150",ic:"📘"},
   "kaplan-sadock-pocket":{c:"124,196,255",cl:"22,58,107",ic:"🩺"},
   "india-mental-health":{c:"255,176,92",cl:"154,72,8",ic:"🇮🇳"},
   "who-prevention":{c:"94,234,212",cl:"17,94,89",ic:"🛡️"},
@@ -1377,7 +1412,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','kaplan-sadock-pocket','barlow-durand-abnormal']],
+  ['Psychopathology',['fish-psychopathology','sims-symptoms','dsm5tr-exam-cut','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','barlow-durand-abnormal']],
   ['Core psychology',['pinel-biopsychology','cognitive-eysenck-keane','schultz-personality','baron-social-psychology']],
   ['Therapy, methods and law',['counselling-sharf','who-prevention','singh-research-methods','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
