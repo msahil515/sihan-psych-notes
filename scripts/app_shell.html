@@ -344,6 +344,15 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .cd .cd-cr{font-family:var(--sans);font-size:.72em;color:var(--muted)}
 .cd .rb-case{border-left:3px solid var(--bk)}
 .cd .rb-in.rb-i2{padding-left:2.2em}
+.cd .rb-q{margin-top:1.8em;font-weight:600;break-after:avoid;-webkit-column-break-after:avoid}
+.cd .rb-al{margin:.6em 0;padding-left:2em}
+.cd .rb-al li{margin:.35em 0}
+.cd .rb-hh{list-style:none;padding:0}
+.cd .rb-hh li{display:inline-block;vertical-align:top;width:47%;margin:.2em 2% .2em 0;font-size:.94em;line-height:1.4;overflow-wrap:anywhere}
+.cd .rb-qa{margin:.7em 0 1.2em}
+.cd .rb-qa>summary{cursor:pointer;display:inline-block;list-style:none;padding:.45em 1em;border:1px solid var(--bk);border-radius:999px;font-family:var(--sans);font-size:.82em;font-weight:650;color:var(--bk)}
+.cd .rb-qa>summary::-webkit-details-marker{display:none}
+.cd .rb-qa[open]>summary{background:var(--panel2);border-color:var(--line2);color:var(--ink2)}
 .cd tr.rb-th th{text-align:left;background:var(--panel2)}
 .cd img[data-lk]{cursor:zoom-in}
 .pgs .pgt{display:none}
@@ -1255,6 +1264,7 @@ const THEME={
   "baron-social-psychology":{c:"45,212,191",cl:"13,148,136",ic:"👥"},
   "eysenck-text":{c:"253,186,116",cl:"180,83,9",ic:"💡"},
   "schultz-text":{c:"110,231,183",cl:"4,120,87",ic:"🧩"},
+  "ksguide-text":{c:"253,186,140",cl:"166,68,16",ic:"❓"},
   "tripathi-text":{c:"94,234,212",cl:"15,95,89",ic:"📝"},
   "richards-text":{c:"243,195,67",cl:"150,100,10",ic:"🗂️"},
   "ewen-text":{c:"94,196,214",cl:"14,102,122",ic:"🧊"},
@@ -1641,7 +1651,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','tripathi-text','barlow-durand-abnormal','barlow-text']],
+  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','ksguide-text','tripathi-text','barlow-durand-abnormal','barlow-text']],
   ['Core psychology',['pinel-biopsychology','pinel-text','cognitive-eysenck-keane','eysenck-text','schultz-personality','schultz-text','ewen-text','baron-social-psychology','baron-text','richards-text']],
   ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','singh-text','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
@@ -1960,6 +1970,9 @@ function scheduleRemeasurePaged(){
     applyPaged();
   },420);
 }
+
+// an answer opened or closed in a question book (K&S Study Guide): the pages after it move, so count them again
+view.addEventListener('toggle',scheduleRemeasurePaged,true);
 
 function applyPaged(){
   const art=view.querySelector('.art');if(!art)return;

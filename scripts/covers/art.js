@@ -258,6 +258,26 @@
     imprint(ctx, X0, 1150, ice);
   };
 
+  // K&S Study Guide: one big question mark built from the five option letters
+  B["ksguide-text"] = function (ctx, R) {
+    var navy = "#12284f", pale = "#dfe9f7", hot = "#f28a3c";
+    fillBg(ctx, "#23508f", "#0a1730", 400, 760);
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.letterSpacing = "0px";
+    ctx.fillStyle = hot; ctx.font = "700 620px Futura"; ctx.fillText("?", 400, 790);
+    "ABCDE".split("").forEach(function (l, k) {
+      var x = 128 + k * 136, on = k === 4;
+      ctx.beginPath(); ctx.arc(x, 1070, 44, 0, 7); ctx.fillStyle = on ? pale : "rgba(0,0,0,.25)"; ctx.fill();
+      ctx.strokeStyle = pale; ctx.lineWidth = 3; ctx.stroke();
+      ctx.fillStyle = on ? navy : pale; ctx.font = "600 38px Futura"; ctx.fillText(l, x, 1073);
+    });
+    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    caps(ctx, "Kaplan & Sadock", { x: X0, y: 116, w: X1 - X0, weight: 600, max: 24, family: "'Avenir Next'", color: pale, track: 0.2, lines: 1 });
+    rule(ctx, X0, 142, X1 - X0, hot, 4);
+    text(ctx, "Study Guide\nin Psychiatry", { x: X0, y: 250, w: X1 - X0, weight: 700, max: 104, family: "Futura", color: "#fff", lines: 2, lh: 1.0, breaks: true, track: -0.02 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 440, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: hot, track: 0.12, lines: 1 });
+    imprint(ctx, X0, 1175, pale);
+  };
+
   // Tripathi: an answer sheet, one bubble filled in each row
   B["tripathi-text"] = function (ctx, R) {
     var ink = "#0c3b3a", bg = "#dff3ec", hot = "#e8553d", fill = [2, 0, 3, 1, 2, 1], L = "ABCD";

@@ -8489,6 +8489,368 @@
       }
     ]
   },
+  "ksguide-text": {
+    "title": "Study Guide and Self-Examination Review in Psychiatry, the Real Book, Word for Word (Kaplan and Sadock, 9th edition)",
+    "subject": "Kaplan & Sadock's Study Guide, full text",
+    "pages": 426,
+    "locked": "ksguide-text-8df16dad16.bin",
+    "chapters": [
+      {
+        "num": "1",
+        "title": "Neural Sciences",
+        "start": 1,
+        "part": "Chapters"
+      },
+      {
+        "num": "2",
+        "title": "Neuropsychiatry and Behavioral Neurology",
+        "start": 9,
+        "part": "Chapters"
+      },
+      {
+        "num": "3",
+        "title": "Contributions of the Psychosocial Sciences to Human Behavior",
+        "start": 13,
+        "part": "Chapters"
+      },
+      {
+        "num": "4",
+        "title": "Clinical Neuropsychological Testing",
+        "start": 25,
+        "part": "Chapters"
+      },
+      {
+        "num": "5",
+        "title": "Theories of Personality and Psychopathology",
+        "start": 35,
+        "part": "Chapters"
+      },
+      {
+        "num": "6",
+        "title": "The Patient-Doctor Relationship and the Psychiatric Interview",
+        "start": 45,
+        "part": "Chapters"
+      },
+      {
+        "num": "7",
+        "title": "Clinical Examination of the Psychiatric Patient",
+        "start": 55,
+        "part": "Chapters"
+      },
+      {
+        "num": "8",
+        "title": "Signs and Symptoms in Psychiatry",
+        "start": 65,
+        "part": "Chapters"
+      },
+      {
+        "num": "9",
+        "title": "Classification in Psychiatry and Psychiatric Rating Scales",
+        "start": 73,
+        "part": "Chapters"
+      },
+      {
+        "num": "10",
+        "title": "Delirium, Dementia, and Amnestic and Other Cognitive Disorders and Mental Disorders Due to a General Medical Condition",
+        "start": 82,
+        "part": "Chapters"
+      },
+      {
+        "num": "11",
+        "title": "Neuropsychiatric Aspects of HIV Infection and AIDS",
+        "start": 97,
+        "part": "Chapters"
+      },
+      {
+        "num": "12",
+        "title": "Substance-Related Disorders",
+        "start": 104,
+        "part": "Chapters"
+      },
+      {
+        "num": "13",
+        "title": "Schizophrenia",
+        "start": 117,
+        "part": "Chapters"
+      },
+      {
+        "num": "14",
+        "title": "Other Psychotic Disorders",
+        "start": 132,
+        "part": "Chapters"
+      },
+      {
+        "num": "15",
+        "title": "Mood Disorders",
+        "start": 142,
+        "part": "Chapters"
+      },
+      {
+        "num": "16",
+        "title": "Anxiety Disorders",
+        "start": 156,
+        "part": "Chapters"
+      },
+      {
+        "num": "17",
+        "title": "Somatoform Disorders",
+        "start": 168,
+        "part": "Chapters"
+      },
+      {
+        "num": "18",
+        "title": "Factitious Disorders",
+        "start": 177,
+        "part": "Chapters"
+      },
+      {
+        "num": "19",
+        "title": "Dissociative Disorders",
+        "start": 185,
+        "part": "Chapters"
+      },
+      {
+        "num": "20",
+        "title": "Human Sexuality",
+        "start": 193,
+        "part": "Chapters"
+      },
+      {
+        "num": "21",
+        "title": "Gender Identity Disorders",
+        "start": 202,
+        "part": "Chapters"
+      },
+      {
+        "num": "22",
+        "title": "Eating Disorders",
+        "start": 207,
+        "part": "Chapters"
+      },
+      {
+        "num": "23",
+        "title": "Normal Sleep and Sleep Disorders",
+        "start": 214,
+        "part": "Chapters"
+      },
+      {
+        "num": "24",
+        "title": "Impulse-Control Disorder Not Elsewhere Classified",
+        "start": 224,
+        "part": "Chapters"
+      },
+      {
+        "num": "25",
+        "title": "Adjustment Disorders",
+        "start": 230,
+        "part": "Chapters"
+      },
+      {
+        "num": "26",
+        "title": "Personality Disorders",
+        "start": 235,
+        "part": "Chapters"
+      },
+      {
+        "num": "27",
+        "title": "Psychosomatic Medicine and Consultation-Liaison Psychiatry",
+        "start": 241,
+        "part": "Chapters"
+      },
+      {
+        "num": "28",
+        "title": "Nonconventional Approaches in Mental Health Care",
+        "start": 252,
+        "part": "Chapters"
+      },
+      {
+        "num": "29",
+        "title": "Psychiatry and Reproductive Medicine",
+        "start": 255,
+        "part": "Chapters"
+      },
+      {
+        "num": "30",
+        "title": "Relational Problems",
+        "start": 260,
+        "part": "Chapters"
+      },
+      {
+        "num": "31",
+        "title": "Problems Related to Abuse or Neglect",
+        "start": 264,
+        "part": "Chapters"
+      },
+      {
+        "num": "32",
+        "title": "Additional Conditions That May Be a Focus of Clinical Attention",
+        "start": 269,
+        "part": "Chapters"
+      },
+      {
+        "num": "33",
+        "title": "Emergency Psychiatric Medicine",
+        "start": 274,
+        "part": "Chapters"
+      },
+      {
+        "num": "34",
+        "title": "Psychotherapies",
+        "start": 281,
+        "part": "Chapters"
+      },
+      {
+        "num": "35",
+        "title": "Biological Therapies",
+        "start": 288,
+        "part": "Chapters"
+      },
+      {
+        "num": "36",
+        "title": "Child Psychiatry: Assessment, Examination, and Psychological Testing Medicine",
+        "start": 300,
+        "part": "Chapters"
+      },
+      {
+        "num": "37",
+        "title": "Mental Retardation",
+        "start": 310,
+        "part": "Chapters"
+      },
+      {
+        "num": "38",
+        "title": "Learning Disorders",
+        "start": 318,
+        "part": "Chapters"
+      },
+      {
+        "num": "39",
+        "title": "Motor Skills Disorder: Developmental Coordination Disorder",
+        "start": 323,
+        "part": "Chapters"
+      },
+      {
+        "num": "40",
+        "title": "Communication Disorders",
+        "start": 326,
+        "part": "Chapters"
+      },
+      {
+        "num": "41",
+        "title": "Pervasive Developmental Disorders",
+        "start": 331,
+        "part": "Chapters"
+      },
+      {
+        "num": "42",
+        "title": "Attention-Deficit Disorders",
+        "start": 337,
+        "part": "Chapters"
+      },
+      {
+        "num": "43",
+        "title": "Disruptive Behavior Disorders",
+        "start": 342,
+        "part": "Chapters"
+      },
+      {
+        "num": "44",
+        "title": "Feeding and Eating Disorders of Infancy or Early Childhood",
+        "start": 346,
+        "part": "Chapters"
+      },
+      {
+        "num": "45",
+        "title": "Tic Disorders",
+        "start": 351,
+        "part": "Chapters"
+      },
+      {
+        "num": "46",
+        "title": "Elimination Disorders",
+        "start": 356,
+        "part": "Chapters"
+      },
+      {
+        "num": "47",
+        "title": "Other Disorders of Infancy, Childhood, or Adolescence",
+        "start": 361,
+        "part": "Chapters"
+      },
+      {
+        "num": "48",
+        "title": "Mood Disorders and Suicide in Children and Adolescents",
+        "start": 364,
+        "part": "Chapters"
+      },
+      {
+        "num": "49",
+        "title": "Anxiety Disorders of Infancy, Childhood, and Adolescence",
+        "start": 367,
+        "part": "Chapters"
+      },
+      {
+        "num": "50",
+        "title": "Early-Onset Schizophrenia",
+        "start": 372,
+        "part": "Chapters"
+      },
+      {
+        "num": "51",
+        "title": "Adolescent Substance Abuse",
+        "start": 376,
+        "part": "Chapters"
+      },
+      {
+        "num": "52",
+        "title": "Child Psychiatry: Additional Conditions That May Be a Focus of Clinical Attention",
+        "start": 381,
+        "part": "Chapters"
+      },
+      {
+        "num": "53",
+        "title": "Psychiatric Treatment of Children and Adolescents",
+        "start": 384,
+        "part": "Chapters"
+      },
+      {
+        "num": "54",
+        "title": "Forensic Issues in Child and Adolescent Psychiatry",
+        "start": 392,
+        "part": "Chapters"
+      },
+      {
+        "num": "55",
+        "title": "Geriatric Psychiatry",
+        "start": 395,
+        "part": "Chapters"
+      },
+      {
+        "num": "56",
+        "title": "End-of-Life Care and Palliative Medicine",
+        "start": 401,
+        "part": "Chapters"
+      },
+      {
+        "num": "57",
+        "title": "Forensic Psychiatry",
+        "start": 408,
+        "part": "Chapters"
+      },
+      {
+        "num": "58",
+        "title": "Ethics in Psychiatry",
+        "start": 418,
+        "part": "Chapters"
+      },
+      {
+        "num": "A",
+        "title": "Appendix A: Objective Examinations in Psychiatry",
+        "start": 424,
+        "part": "Appendix"
+      }
+    ]
+  },
   "tripathi-text": {
     "title": "Review of Psychiatry, the Real Book, Word for Word (Praveen Tripathi, 2016)",
     "subject": "Review of Psychiatry, full text",
