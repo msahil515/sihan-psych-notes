@@ -1442,7 +1442,8 @@ async function addPicsBox(){
   };
 }
 async function unlockWith(pass){
-  const r=await fetch(FILES_IDX,{cache:'no-cache'});if(!r.ok)throw new TypeError('index '+r.status);
+  // no internet: the copy "Save everything offline" in the M.Clin.Psy app keeps
+  const r=await fetch(FILES_IDX,{cache:'no-cache'}).catch(async e=>{const s=await (await caches.open('offline-files')).match(FILES_IDX);if(s)return s;throw e;});if(!r.ok)throw new TypeError('index '+r.status);
   const L=(await r.json()).lock;
   const p=pass.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).join(' ');
   const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(p),'PBKDF2',false,['deriveBits']);
@@ -2428,7 +2429,7 @@ async function forceSync(){
     }
     if(window.caches){
       const keys=await caches.keys();
-      await Promise.all(keys.map(k=>caches.delete(k)));
+      await Promise.all(keys.filter(k=>!/^offline-|^psych-notes-img$/.test(k)).map(k=>caches.delete(k)));   // keeps what "Save everything offline" saved
     }
   }catch(e){}
   try{sessionStorage.setItem('justSynced','1');}catch(e){}

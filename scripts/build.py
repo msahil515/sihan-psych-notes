@@ -102,17 +102,25 @@ def main():
     cache_ver = "psych-notes-" + BUILD.replace(" ", "-").replace(":", "")
     sw = f"""const CACHE='{cache_ver}';
 const ASSETS={assets};
-self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting();}});
+// "Save everything offline" in the M.Clin.Psy app fills this cache before the worker installs, so only add what isn't there
+self.addEventListener('install',e=>{{e.waitUntil(caches.open(CACHE).then(async c=>{{const have=new Set((await c.keys()).map(r=>r.url));return c.addAll(ASSETS.filter(a=>!have.has(new URL(a,self.location).href)));}}));self.skipWaiting();}});
 const IMG='psych-notes-img';
 self.addEventListener('activate',e=>{{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('psych-notes-')&&k!==CACHE&&k!==IMG).map(k=>caches.delete(k)))));self.clients.claim();}});
 // Psycho Didi's diagrams load from the prep site (too big to precache): keep each one once seen, so it works offline after
 // look only in this app's own caches: every app on msahil515.github.io shares one CacheStorage, and a bare
 // caches.match() could return an older copy (the old icon kept coming back after a reinstall)
-const own=q=>caches.open(CACHE).then(c=>c.match(q)).then(r=>r||caches.open(IMG).then(c=>c.match(q)));
+const own=q=>caches.open(CACHE).then(c=>c.match(q)).then(r=>r||caches.open(IMG).then(c=>c.match(q))).then(r=>r||caches.open('offline-extra').then(c=>c.match(q)));
 self.addEventListener('fetch',e=>{{e.respondWith(own(e.request).then(r=>r||fetch(e.request).then(res=>{{
   if(res.ok&&e.request.destination==='image'){{const c=res.clone();caches.open(IMG).then(x=>x.put(e.request,c));}}return res;}})));}});
 """
     (DOCS / "sw.js").write_text(sw)
+    # the list "Save everything offline" in the M.Clin.Psy app (course/offline.js) downloads: the files above, the locked
+    # books' pictures, and Psycho Didi's diagrams on the prep site
+    (DOCS / "offline.json").write_text(json.dumps({
+        "cache": cache_ver, "assets": core + figs + covers + locked,
+        "pics": sorted(f"lockpics/{p.name}" for p in (DOCS / "lockpics").glob("*.bin")),
+        "shared": sorted(set(re.findall(r"/sihan-met-flashcards/notes/psycho-didi-figs/[\w.-]+", (DOCS / "index.html").read_text()))),
+    }))
 
     make_icons()
     print(f"built docs/: {len(docs)} chapters across {len(books)} books, "
