@@ -9045,6 +9045,194 @@
       }
     ]
   },
+  "ahuja-text": {
+    "title": "A Short Textbook of Psychiatry, the Real Book, Word for Word (Niraj Ahuja, 7th edition)",
+    "subject": "Ahuja's Short Textbook, full text",
+    "pages": 261,
+    "locked": "ahuja-text-983a416f42.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover, title page and copyright",
+        "start": "i",
+        "part": "Front matter"
+      },
+      {
+        "num": "P7",
+        "title": "Preface to the Seventh Edition",
+        "start": "viii",
+        "part": "Front matter"
+      },
+      {
+        "num": "P1",
+        "title": "Preface to the First Edition",
+        "start": "x",
+        "part": "Front matter"
+      },
+      {
+        "num": "C",
+        "title": "Contents",
+        "start": "xii",
+        "part": "Front matter"
+      },
+      {
+        "num": 1,
+        "title": "Diagnosis and Classification in Psychiatry",
+        "start": "1",
+        "part": "Chapters"
+      },
+      {
+        "num": 2,
+        "title": "Psychiatric History and Examination",
+        "start": "5",
+        "part": "Chapters"
+      },
+      {
+        "num": 3,
+        "title": "Organic (Including Symptomatic) Mental Disorders",
+        "start": "19",
+        "part": "Chapters"
+      },
+      {
+        "num": 4,
+        "title": "Psychoactive Substance Use Disorders",
+        "start": "33",
+        "part": "Chapters"
+      },
+      {
+        "num": 5,
+        "title": "Schizophrenia",
+        "start": "54",
+        "part": "Chapters"
+      },
+      {
+        "num": 6,
+        "title": "Mood Disorders",
+        "start": "69",
+        "part": "Chapters"
+      },
+      {
+        "num": 7,
+        "title": "Other Psychotic Disorders",
+        "start": "83",
+        "part": "Chapters"
+      },
+      {
+        "num": 8,
+        "title": "Neurotic, Stress-related and Somatoform Disorders",
+        "start": "89",
+        "part": "Chapters"
+      },
+      {
+        "num": 9,
+        "title": "Disorders of Adult Personality and Behaviour",
+        "start": "113",
+        "part": "Chapters"
+      },
+      {
+        "num": 10,
+        "title": "Sexual Disorders",
+        "start": "121",
+        "part": "Chapters"
+      },
+      {
+        "num": 11,
+        "title": "Sleep Disorders",
+        "start": "133",
+        "part": "Chapters"
+      },
+      {
+        "num": 12,
+        "title": "Behavioural Syndromes Associated with Psychological Disturbances and Physiological Factors",
+        "start": "142",
+        "part": "Chapters"
+      },
+      {
+        "num": 13,
+        "title": "Mental Retardation",
+        "start": "153",
+        "part": "Chapters"
+      },
+      {
+        "num": 14,
+        "title": "Child Psychiatry",
+        "start": "162",
+        "part": "Chapters"
+      },
+      {
+        "num": 15,
+        "title": "Psychopharmacology",
+        "start": "172",
+        "part": "Chapters"
+      },
+      {
+        "num": 16,
+        "title": "Other Biological Methods of Treatment",
+        "start": "199",
+        "part": "Chapters"
+      },
+      {
+        "num": 17,
+        "title": "Psychoanalysis",
+        "start": "205",
+        "part": "Chapters"
+      },
+      {
+        "num": 18,
+        "title": "Psychological Treatments",
+        "start": "213",
+        "part": "Chapters"
+      },
+      {
+        "num": 19,
+        "title": "Emergency Psychiatry",
+        "start": "221",
+        "part": "Chapters"
+      },
+      {
+        "num": 20,
+        "title": "Legal and Ethical Issues in Psychiatry",
+        "start": "229",
+        "part": "Chapters"
+      },
+      {
+        "num": 21,
+        "title": "Community Psychiatry",
+        "start": "235",
+        "part": "Chapters"
+      },
+      {
+        "num": "A1",
+        "title": "Appendix I: Nobel Prizes in Psychiatry and Allied Disciplines",
+        "start": "241",
+        "part": "Appendices"
+      },
+      {
+        "num": "A2",
+        "title": "Appendix II: Some Important Contributors in Psychiatry",
+        "start": "242",
+        "part": "Appendices"
+      },
+      {
+        "num": "A3",
+        "title": "Appendix III: Glossary of Some Important Terms in Psychiatry",
+        "start": "246",
+        "part": "Appendices"
+      },
+      {
+        "num": "R",
+        "title": "Suggested Further Reading",
+        "start": "249",
+        "part": "Back matter"
+      },
+      {
+        "num": "I",
+        "title": "Index",
+        "start": "253",
+        "part": "Back matter"
+      }
+    ]
+  },
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",

@@ -278,6 +278,24 @@
     imprint(ctx, X0, 1175, pale);
   };
 
+  // Ahuja: 21 bars, one per chapter, each as long as its chapter
+  B["ahuja-text"] = function (ctx, R) {
+    var cream = "#f6f3dc", hot = "#ffd45e", at = [1, 5, 19, 33, 54, 69, 83, 89, 113, 121, 133, 142, 153, 162, 172, 199, 205, 213, 221, 229, 235, 241];
+    fillBg(ctx, "#66751f", "#262d09", 400, 700);
+    ctx.textBaseline = "middle"; ctx.letterSpacing = "0px";
+    for (var n = 1; n <= 21; n++) {
+      var y = 552 + (n - 1) * 27, w = 26 + (at[n] - at[n - 1]) * 21.5, on = n === 2;
+      ctx.textAlign = "right"; ctx.fillStyle = on ? hot : cream; ctx.font = "600 19px Futura"; ctx.fillText(String(n), X0 + 26, y + 1);
+      ctx.fillStyle = on ? hot : "rgba(246,243,220,.82)"; ctx.fillRect(X0 + 40, y - 8, w, 16);
+    }
+    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    caps(ctx, "Niraj Ahuja", { x: X0, y: 116, w: X1 - X0, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.2, lines: 1 });
+    rule(ctx, X0, 142, X1 - X0, hot, 4);
+    text(ctx, "A Short Textbook\nof Psychiatry", { x: X0, y: 245, w: X1 - X0, weight: 700, max: 88, family: "Futura", color: "#fff", lines: 2, lh: 1.08, breaks: true, track: -0.02 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 460, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: hot, track: 0.12, lines: 1 });
+    imprint(ctx, X0, 1175, cream);
+  };
+
   // Famous Studies: 38 numbered dots, one per study
   B["famous-text"] = function (ctx, R) {
     var cream = "#fbeee6", hot = "#f3b33d";
