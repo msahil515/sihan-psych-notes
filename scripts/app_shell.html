@@ -1266,6 +1266,7 @@ const THEME={
   "schultz-text":{c:"110,231,183",cl:"4,120,87",ic:"🧩"},
   "ksguide-text":{c:"253,186,140",cl:"166,68,16",ic:"❓"},
   "tripathi-text":{c:"94,234,212",cl:"15,95,89",ic:"📝"},
+  "famous-text":{c:"240,150,170",cl:"157,38,72",ic:"🔬"},
   "richards-text":{c:"243,195,67",cl:"150,100,10",ic:"🗂️"},
   "ewen-text":{c:"94,196,214",cl:"14,102,122",ic:"🧊"},
   "baron-text":{c:"253,164,186",cl:"159,45,82",ic:"👥"},
@@ -1652,7 +1653,7 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
 // by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
   ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','ksguide-text','tripathi-text','barlow-durand-abnormal','barlow-text']],
-  ['Core psychology',['pinel-biopsychology','pinel-text','cognitive-eysenck-keane','eysenck-text','schultz-personality','schultz-text','ewen-text','baron-social-psychology','baron-text','richards-text']],
+  ['Core psychology',['pinel-biopsychology','pinel-text','cognitive-eysenck-keane','eysenck-text','schultz-personality','schultz-text','ewen-text','baron-social-psychology','baron-text','famous-text','richards-text']],
   ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','singh-text','statistics-research','india-mental-health','key-acts-law']],
   ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
 function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0]:ARCH.has(key)?'Old version':SHELVES[SHELVES.length-1][0];}

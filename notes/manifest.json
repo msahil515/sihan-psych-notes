@@ -15121,6 +15121,314 @@
     ],
     "picsMB": 9
   },
+  "famous-text": {
+    "title": "Famous Studies in Psychology, the Real Book, Word for Word (from Hock's Forty Studies)",
+    "subject": "Famous studies, full text",
+    "pages": 123,
+    "locked": "famous-text-74778e60be.bin",
+    "chapters": [
+      {
+        "num": "©",
+        "title": "Cover and notice",
+        "start": "1",
+        "part": "Front matter"
+      },
+      {
+        "num": "C",
+        "title": "Table of Contents",
+        "start": "3",
+        "part": "Front matter"
+      },
+      {
+        "num": "U1",
+        "title": "Biology & Human Behavior",
+        "start": "5",
+        "part": "Biology & Human Behavior"
+      },
+      {
+        "num": 1,
+        "title": "One Brain or Two",
+        "start": "6",
+        "part": "Biology & Human Behavior"
+      },
+      {
+        "num": 2,
+        "title": "More Experience = Bigger Brain?",
+        "start": "9",
+        "part": "Biology & Human Behavior"
+      },
+      {
+        "num": 3,
+        "title": "Are You A Natural?",
+        "start": "11",
+        "part": "Biology & Human Behavior"
+      },
+      {
+        "num": 4,
+        "title": "Watch Out For The Visual Cliff!",
+        "start": "15",
+        "part": "Biology & Human Behavior"
+      },
+      {
+        "num": "U2",
+        "title": "Perception & Consciousness",
+        "start": "17",
+        "part": "Perception & Consciousness"
+      },
+      {
+        "num": 5,
+        "title": "What You See Is What You’ve Learned",
+        "start": "18",
+        "part": "Perception & Consciousness"
+      },
+      {
+        "num": 6,
+        "title": "To Sleep, No Doubt to Dream",
+        "start": "20",
+        "part": "Perception & Consciousness"
+      },
+      {
+        "num": 7,
+        "title": "Romancing the Dream",
+        "start": "23",
+        "part": "Perception & Consciousness"
+      },
+      {
+        "num": 8,
+        "title": "Acting as If You Are Hypnotized",
+        "start": "25",
+        "part": "Perception & Consciousness"
+      },
+      {
+        "num": "U3",
+        "title": "Learning & Conditioning",
+        "start": "27",
+        "part": "Learning & Conditioning"
+      },
+      {
+        "num": 9,
+        "title": "It’s Not Just About Salivating Dogs",
+        "start": "28",
+        "part": "Learning & Conditioning"
+      },
+      {
+        "num": 10,
+        "title": "Little Emotional Albert",
+        "start": "31",
+        "part": "Learning & Conditioning"
+      },
+      {
+        "num": 11,
+        "title": "Knock Wood!",
+        "start": "33",
+        "part": "Learning & Conditioning"
+      },
+      {
+        "num": 12,
+        "title": "See Aggression…Do Aggression!",
+        "start": "36",
+        "part": "Learning & Conditioning"
+      },
+      {
+        "num": "U4",
+        "title": "Intelligence, Cognition, & Memory",
+        "start": "39",
+        "part": "Intelligence, Cognition, & Memory"
+      },
+      {
+        "num": 13,
+        "title": "What You Expect Is What You Get",
+        "start": "40",
+        "part": "Intelligence, Cognition, & Memory"
+      },
+      {
+        "num": 14,
+        "title": "Just How Are You Intelligent?",
+        "start": "43",
+        "part": "Intelligence, Cognition, & Memory"
+      },
+      {
+        "num": 15,
+        "title": "Maps in Your Mind",
+        "start": "45",
+        "part": "Intelligence, Cognition, & Memory"
+      },
+      {
+        "num": 16,
+        "title": "Thanks for the Memories",
+        "start": "48",
+        "part": "Intelligence, Cognition, & Memory"
+      },
+      {
+        "num": "U5",
+        "title": "Human Development",
+        "start": "51",
+        "part": "Human Development"
+      },
+      {
+        "num": 17,
+        "title": "Discovering Love",
+        "start": "52",
+        "part": "Human Development"
+      },
+      {
+        "num": 18,
+        "title": "Out Of Sight, But Not Out Of Mind",
+        "start": "55",
+        "part": "Human Development"
+      },
+      {
+        "num": 19,
+        "title": "How Moral Are You?",
+        "start": "58",
+        "part": "Human Development"
+      },
+      {
+        "num": 20,
+        "title": "In Control and Glad of it!",
+        "start": "60",
+        "part": "Human Development"
+      },
+      {
+        "num": "U6",
+        "title": "Emotion & Motivation",
+        "start": "63",
+        "part": "Emotion & Motivation"
+      },
+      {
+        "num": 21,
+        "title": "I Can See It All Over Your Face!",
+        "start": "64",
+        "part": "Emotion & Motivation"
+      },
+      {
+        "num": 22,
+        "title": "Life, Change, and Stress",
+        "start": "67",
+        "part": "Emotion & Motivation"
+      },
+      {
+        "num": 23,
+        "title": "Thoughts Out Of Tune",
+        "start": "71",
+        "part": "Emotion & Motivation"
+      },
+      {
+        "num": "U7",
+        "title": "Personality",
+        "start": "74",
+        "part": "Personality"
+      },
+      {
+        "num": 24,
+        "title": "Are You the Master of your Fate?",
+        "start": "75",
+        "part": "Personality"
+      },
+      {
+        "num": 25,
+        "title": "Racing Against Your Heart",
+        "start": "78",
+        "part": "Personality"
+      },
+      {
+        "num": 26,
+        "title": "The One; The Many",
+        "start": "81",
+        "part": "Personality"
+      },
+      {
+        "num": "U8",
+        "title": "Psychopathology",
+        "start": "85",
+        "part": "Psychopathology"
+      },
+      {
+        "num": 27,
+        "title": "Who’s Crazy Here, Anyway?",
+        "start": "86",
+        "part": "Psychopathology"
+      },
+      {
+        "num": 28,
+        "title": "You’re Getting Defensive Again!",
+        "start": "90",
+        "part": "Psychopathology"
+      },
+      {
+        "num": 29,
+        "title": "Learning to be Depressed",
+        "start": "92",
+        "part": "Psychopathology"
+      },
+      {
+        "num": 30,
+        "title": "Crowding in the Behavioral Sink",
+        "start": "95",
+        "part": "Psychopathology"
+      },
+      {
+        "num": "U9",
+        "title": "Psychotherapy",
+        "start": "98",
+        "part": "Psychotherapy"
+      },
+      {
+        "num": 31,
+        "title": "Choosing Your Psychotherapist",
+        "start": "99",
+        "part": "Psychotherapy"
+      },
+      {
+        "num": 32,
+        "title": "Relaxing Your Fears Away",
+        "start": "102",
+        "part": "Psychotherapy"
+      },
+      {
+        "num": 33,
+        "title": "Projections Of Who You Are",
+        "start": "104",
+        "part": "Psychotherapy"
+      },
+      {
+        "num": 34,
+        "title": "Picture This!",
+        "start": "107",
+        "part": "Psychotherapy"
+      },
+      {
+        "num": "U10",
+        "title": "Social Psychology",
+        "start": "110",
+        "part": "Social Psychology"
+      },
+      {
+        "num": 35,
+        "title": "Not Practicing What You Preach",
+        "start": "111",
+        "part": "Social Psychology"
+      },
+      {
+        "num": 36,
+        "title": "The Power of Conformity",
+        "start": "114",
+        "part": "Social Psychology"
+      },
+      {
+        "num": 37,
+        "title": "To Help Or Not To Help",
+        "start": "117",
+        "part": "Social Psychology"
+      },
+      {
+        "num": 38,
+        "title": "Obey at any Cost",
+        "start": "120",
+        "part": "Social Psychology"
+      }
+    ]
+  },
   "pinel-biopsychology": {
     "title": "Biopsychology (Pinel & Barnes, 11th ed.)",
     "file": "Biopsychology8thEdi-pinel.pdf",

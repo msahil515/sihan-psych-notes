@@ -278,6 +278,26 @@
     imprint(ctx, X0, 1175, pale);
   };
 
+  // Famous Studies: 38 numbered dots, one per study
+  B["famous-text"] = function (ctx, R) {
+    var cream = "#fbeee6", hot = "#f3b33d";
+    fillBg(ctx, "#a32c50", "#3f0d22", 400, 700);
+    ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.letterSpacing = "0px";
+    for (var n = 1; n <= 38; n++) {
+      var row = n <= 35 ? Math.floor((n - 1) / 7) : 5, col = n <= 35 ? (n - 1) % 7 : n - 36 + 2;
+      var x = 110 + col * 96.6, y = 560 + row * 96, on = n % 9 === 5;
+      ctx.beginPath(); ctx.arc(x, y, 36, 0, 7); ctx.fillStyle = on ? hot : "rgba(255,255,255,.08)"; ctx.fill();
+      ctx.strokeStyle = on ? hot : cream; ctx.lineWidth = 2.5; ctx.stroke();
+      ctx.fillStyle = on ? "#3f0d22" : cream; ctx.font = "600 30px Futura"; ctx.fillText(String(n), x, y + 2);
+    }
+    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    caps(ctx, "Summaries from Hock", { x: X0, y: 116, w: X1 - X0, weight: 600, max: 24, family: "'Avenir Next'", color: cream, track: 0.2, lines: 1 });
+    rule(ctx, X0, 142, X1 - X0, hot, 4);
+    text(ctx, "Famous\nStudies", { x: X0, y: 260, w: X1 - X0, weight: 700, max: 124, family: "Futura", color: "#fff", lines: 2, lh: 1.0, breaks: true, track: -0.02 });
+    caps(ctx, "The full text, word for word", { x: X0, y: 460, w: X1 - X0, weight: 700, max: 20, family: "'Avenir Next'", color: hot, track: 0.12, lines: 1 });
+    imprint(ctx, X0, 1175, cream);
+  };
+
   // Tripathi: an answer sheet, one bubble filled in each row
   B["tripathi-text"] = function (ctx, R) {
     var ink = "#0c3b3a", bg = "#dff3ec", hot = "#e8553d", fill = [2, 0, 3, 1, 2, 1], L = "ABCD";
