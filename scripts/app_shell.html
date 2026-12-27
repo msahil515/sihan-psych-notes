@@ -1189,6 +1189,16 @@ html.up .boot-cv img{display:block;width:150px;aspect-ratio:2/3;border-radius:3p
 html.up .boot-t{animation:pnPulse 1s ease-in-out infinite alternate}
 @keyframes pnPulse{from{opacity:.3}to{opacity:1}}
 html.up .bk-go{border:0;cursor:pointer;margin-top:16px}
+/* search results: the chapter, then the lines that match */
+::highlight(pn-find){background:#ffd60a;color:#000}
+.sh-all{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 14px;padding:13px 14px;border-radius:14px;background:rgba(255,123,71,.13);color:#ff7b47;font-size:15px;font-weight:600;text-decoration:none}
+.sh-all svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html.up #side .sh-g{margin:0 0 20px}
+.sh-g .ch small{display:block;font-size:12.5px;font-weight:400;color:var(--muted)}
+.sh-l{display:block;margin:2px 0;padding:9px 12px 9px 54px;border-radius:12px;font-size:14px;line-height:1.45;color:var(--ink2);cursor:pointer;overflow-wrap:anywhere}
+.sh-l:hover{background:var(--hover)}
+.sh-l mark{background:none;color:#ff7b47;font-weight:600}
+.sh-more{display:block;margin:2px 0 0 42px;padding:10px 12px;border:0;background:none;color:#ff7b47;font:600 14px/1.2 var(--sans);cursor:pointer}
 </style></head><body>
 <div id="topbar">
   <a id="toApp" class="toapp" href="/sihan-met-flashcards/course/#/books" aria-label="Back to the M.Clin.Psy app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
@@ -1305,7 +1315,7 @@ const setTitle=t=>{if(tt)tt.textContent=t;};
 const ARCH=new Set(DATA.books.filter(b=>b.archive).map(b=>b.key));
 const LIVE_N=DATA.docs.filter(d=>!ARCH.has(d.book)).length;
 const inArchive=()=>activeBook==='archive'||ARCH.has(activeBook);
-q.placeholder=`Search all ${LIVE_N} chapters…`;q2.placeholder=DASH?'Search':`Search ${LIVE_N} chapters…`;
+q.placeholder='Search every word';q2.placeholder='Search';
 const menu=document.getElementById('menu'), overlay=document.getElementById('overlay');
 let activeBook="all", current=null;
 // ---- book-reader (2-up / 1-up spread) state ----
@@ -1358,11 +1368,10 @@ async function openLocked(raw){
     const r=await fetch('locked/'+b.locked);if(!r.ok)throw new TypeError('locked file '+r.status);
     const buf=await r.arrayBuffer(),pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:new Uint8Array(buf,0,12)},key,new Uint8Array(buf,12));
     const ch=JSON.parse(await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
-    const docs=DATA.docs.filter(d=>d.book===b.key),un=document.createElement('textarea');
+    const docs=DATA.docs.filter(d=>d.book===b.key);
     ch.forEach(([num,html])=>{
       const d=docs.find(x=>String(x.num)===String(num));
       d.html=d.pics?html.replace(/<img (data-lk="\d+")([^>]*?) width="(\d+)" height="(\d+)"/g,(m,a,b,w,h)=>`<img ${a}${b} width="${w}" height="${h}" src="${lkBlank(w,h,'')}"`):html;
-      un.innerHTML=html.replace(/<[^>]+>/g,' ');d.text=un.value.replace(/\s+/g,' ').toLowerCase();
     });
     b.open=true;
   }
@@ -1419,7 +1428,6 @@ function addScanNav(d){
     pg.before(f);
   }
   view.querySelectorAll('.pgx [data-go]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();goPage(b.dataset.go);});
-  if(hit.length)setTimeout(()=>{if(current===d)goPage(hit[0]);},250);   // after the pages are laid out
 }
 // on the book's page, once it is unlocked
 async function addPicsBox(){
@@ -1474,7 +1482,7 @@ function addLockBox(){
 (()=>{
   let k=null;try{k=localStorage.getItem(FKEY);}catch(e){}
   if(!k||!LOCKED.length)return;
-  LK_BUSY=openLocked(unb64(k)).catch(()=>{}).then(()=>{LK_BUSY=null;if(!current&&LOCKED.some(b=>b.key===activeBook))renderHome();});
+  LK_BUSY=openLocked(unb64(k)).catch(()=>{}).then(()=>{LK_BUSY=null;if(q.value.trim())renderNav();if(!current&&LOCKED.some(b=>b.key===activeBook))renderHome();});
 })();
 
 // ---- filter pills ----
@@ -1530,33 +1538,131 @@ function renderNavUp(){
   const act=nav.querySelector('.ch.active');if(act)act.scrollIntoView({block:'center'});
 }
 function renderNav(){
-  const term=q.value.trim().toLowerCase();
-  if(UP&&!term){renderNavUp();return;}
+  if(!UP||q.value.trim())renderHits(q.value.trim().toLowerCase().replace(/\s+/g,' '));
+  else renderNavUp();
+}
+
+// ---- search (27 Dec 2026) ----
+// Every word of every chapter: the text is taken from the chapter's own page the first time he searches (d.lt, lower
+// case). Each chapter found shows the lines that match; a tap opens the chapter at that line (WANT, see findWant).
+const ENT={},entBox=document.createElement('textarea');
+const ent=m=>ENT[m]||(entBox.innerHTML=m,ENT[m]=entBox.value);
+const plain=h=>h.replace(/<svg\b[\s\S]*?<\/svg>|<[^>]+>/g,' ').replace(/&#?\w+;/g,ent).replace(/\s+/g,' ');
+const searchable=d=>d.html!=null&&(!ARCH.has(d.book)||inArchive());
+let SEARCH_BUSY=false,MORE=new Set(),MORE_FOR='';
+async function readAll(){
+  SEARCH_BUSY=true;let t=performance.now();
+  for(const d of DATA.docs){
+    if(d.lt==null&&searchable(d))d.lt=plain(d.html).toLowerCase();
+    if(performance.now()-t>40){await new Promise(r=>setTimeout(r));t=performance.now();}
+  }
+  SEARCH_BUSY=false;renderNav();
+}
+// where a word comes up: [place, which plain match it is]. Up to 3 letters (MSE, OCD) it has to stand alone: "themselves" has "mse" in it
+const alone=(t,i,w)=>w.length>3||!(/[a-z0-9]/.test(t[i-1]||'')||/[a-z0-9]/.test(t[i+w.length]||''));
+function places(t,w,max){const out=[];for(let i=t.indexOf(w),n=0;i>=0&&out.length<max;i=t.indexOf(w,i+w.length),n++)if(alone(t,i,w))out.push([i,n]);return out;}
+const inText=(t,w)=>w.length>3?t.includes(w):places(t,w,1).length>0;
+function lineAt(text,i,len,words){
+  const a=Math.max(0,i-55),z=Math.min(text.length,i+len+80);
+  const from=a?text.indexOf(' ',a)+1:0,cut=from>i?a:from;
+  const re=new RegExp('('+words.map(w=>escHTML(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');
+  return (cut?'…':'')+escHTML(text.slice(cut,z)).replace(re,'<mark>$1</mark>')+(z<text.length?'…':'');
+}
+function renderHits(term){
   nav.innerHTML='';
-  let shown=0;const P=progMap();
-  DATA.books.forEach(bk=>{
-    if(bk.archive && activeBook!=='archive' && activeBook!==bk.key) return;
-    if(!term && activeBook!=='all' && activeBook!==bk.key && !(activeBook==='archive'&&bk.archive)) return;
-    let docs=DATA.docs.filter(d=>d.book===bk.key);
-    if(term) docs=docs.filter(d=>d.title.toLowerCase().includes(term)||d.text.includes(term));
-    if(!docs.length) return;
-    shown+=docs.length;
-    const m=meta(bk.key);
-    const g=document.createElement('div');g.className='bkgroup';g.setAttribute('style',bookVars(bk.key));
-    const h=document.createElement('div');h.className='bkhead';
-    h.innerHTML=`<span class="bk-ic">${m.ic}</span><span class="bk-nm">${bk.subject}</span><span class="bk-ct">${docs.length}</span>`;
-    g.appendChild(h);
-    let part=null;
-    docs.forEach(d=>{
-      if(d.part&&d.part!==part){part=d.part;const p=document.createElement('div');p.className='bkpart';p.textContent=part;g.appendChild(p);}
-      const a=document.createElement('a');a.className='ch'+(current&&current===d?' active':'')+(chFrac(d,P)>=DONE?' done':'');
-      a.innerHTML=`<span class="nm">${d.num}</span><span>${cleanTitle(d.title)}</span>`;
-      a.onclick=()=>openDoc(d);
-      g.appendChild(a);
+  if(term.length<2){nav.innerHTML='<div class="noresult">Type one more letter.</div>';return;}
+  if(DATA.docs.some(d=>d.lt==null&&searchable(d))){
+    nav.innerHTML='<div class="noresult">Reading every chapter. Only the first search waits.</div>';
+    if(!SEARCH_BUSY)readAll();
+    return;
+  }
+  if(MORE_FOR!==term){MORE_FOR=term;MORE.clear();}
+  const words=[...new Set(term.split(' '))],byLen=words.slice().sort((a,b)=>b.length-a.length),P=progMap(),groups=[];
+  DATA.books.forEach((bk,o)=>{
+    if(bk.archive&&!inArchive())return;
+    const hits=[];let total=0,top=false;
+    DATA.docs.forEach(d=>{
+      if(d.book!==bk.key)return;
+      const t=d.title.toLowerCase(),x=d.lt||'';
+      if(!words.every(w=>inText(t,w)||inText(x,w)))return;
+      const find=inText(x,term)?term:byLen.find(w=>inText(x,w))||'',n=find?places(x,find,9999).length:0,inT=words.every(w=>inText(t,w));
+      hits.push({d,find,n,s:(inT?1e6:0)+(find===term?1e4:0)+Math.min(n,9999)});total+=n;top=top||inT;
     });
-    nav.appendChild(g);
+    if(hits.length)groups.push({bk,o,total,hits:hits.sort((a,b)=>b.s-a.s),s:(bk.key===activeBook?1e9:0)+(top?1e6:0)+total});
   });
-  if(!shown) nav.innerHTML='<div class="noresult">No chapters match “'+term.replace(/</g,'')+'”.</div>';
+  groups.sort((a,b)=>b.s-a.s||a.o-b.o);
+  const nCh=groups.reduce((n,g)=>n+g.hits.length,0);
+  let h=`<a class="sh-all" href="/sihan-met-flashcards/course/#/search/${encodeURIComponent(q.value.trim())}">Search Notes and the app too ${SVG(IC.fwd)}</a>`;
+  if(!nCh)h+='<div class="noresult">No chapter has “'+escHTML(term)+'”. Check the spelling, or try one word.</div>';
+  else h+=`<p class="sd-l">${nCh} ${nCh===1?'chapter':'chapters'} in ${groups.length} ${groups.length===1?'book':'books'} with “${escHTML(term)}”</p>`;
+  const flat=[];
+  groups.forEach(g=>{
+    const all=MORE.has(g.bk.key),list=all?g.hits:g.hits.slice(0,3);
+    h+=`<div class="bkgroup sh-g" style="${bookVars(g.bk.key)}"><div class="bkhead"><span class="bk-nm">${escHTML(g.bk.subject)}</span><span class="bk-ct">${g.hits.length}</span></div>`;
+    list.forEach(r=>{
+      const k=flat.push(r)-1,done=chFrac(r.d,P)>=DONE;
+      h+=`<a class="ch${current===r.d?' active':''}${done?' done':''}" data-r="${k}"><span class="nm">${escHTML(String(r.d.num))}</span><span>${cleanTitle(r.d.title)}`
+        +`<small>${r.n?r.n+(r.n===1?' match':' matches'):'In the title'}</small></span></a>`;
+      if(!r.find)return;
+      const text=plain(r.d.html);
+      places(r.d.lt,r.find,2).forEach(([i,n],j)=>{
+        if(!j)r.n0=n;
+        h+=`<a class="sh-l" data-r="${k}" data-n="${n}">${lineAt(text,i,r.find.length,words)}</a>`;
+      });
+    });
+    if(g.hits.length>3)h+=`<button class="sh-more" data-more="${g.bk.key}">${all?'Show fewer':'Show all '+g.hits.length+' chapters'}</button>`;
+    h+='</div>';
+  });
+  const locked=LOCKED.filter(b=>!b.open).length;
+  if(locked)h+=`<div class="noresult">${LK_BUSY?'Still opening the real books. They will be searched too.':locked+' real books are locked, so they weren’t searched. Open one and type the passphrase.'}</div>`;
+  nav.innerHTML=h;
+  nav.querySelectorAll('[data-r]').forEach(a=>a.onclick=()=>{
+    const r=flat[a.dataset.r];if(r.find)WANT={d:r.d,q:r.find,n:+(a.dataset.n||r.n0||0)};openDoc(r.d);
+  });
+  nav.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.more,y=nav.scrollTop;if(!MORE.delete(k))MORE.add(k);renderHits(term);nav.scrollTop=y;
+  });
+}
+// The place a search result points at: the n-th time its words come up on the page, read the way plain() reads it (a
+// space between every two pieces of text, drawings left out). Returns the piece of the page, lit up.
+let WANT=null;
+function findWant(){
+  const w=WANT,art=view.querySelector('.art');WANT=null;
+  if(window.CSS&&CSS.highlights)CSS.highlights.delete('pn-find');
+  if(!w||!art||w.d!==current)return null;
+  const it=document.createTreeWalker(art,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('svg,.crumb,.pn,.pgx,.art>h1:first-child,.crumb+h1')?2:1});
+  let t='',n;const at=[];
+  while((n=it.nextNode())){
+    if(!t.endsWith(' ')){t+=' ';at.push(null);}
+    const v=n.data;
+    for(let i=0;i<v.length;i++){
+      if(/\s/.test(v[i])){if(t.endsWith(' '))continue;t+=' ';}else t+=v[i];
+      at.push([n,i]);
+    }
+  }
+  const low=t.toLowerCase();let i=-1;
+  for(let k=0;k<=w.n;k++){const j=low.indexOf(w.q,i<0?0:i+w.q.length);if(j<0)break;i=j;}
+  if(i<0)return null;
+  const a=at[i]||at[i+1],z=at[i+w.q.length-1],r=document.createRange();
+  r.setStart(a[0],a[1]);r.setEnd(z[0],z[1]+1);
+  for(let e=a[0].parentElement;e&&e!==art;e=e.parentElement)if(e.tagName==='DETAILS')e.open=true;   // an answer that was closed
+  if(window.Highlight&&CSS.highlights)CSS.highlights.set('pn-find',new Highlight(r));
+  return r;
+}
+// a scanned page (A. K. Singh) has its words hidden behind the picture, so go to the page itself
+const wantRect=r=>{const pg=r.startContainer.parentElement.closest('.pgp');return pg?pg.getBoundingClientRect():r.getClientRects()[0]||r.startContainer.parentElement.getBoundingClientRect();};
+function goWant(){
+  const d=current,r=findWant();if(!r)return;
+  const go=()=>{
+    if(current!==d||!r.startContainer.isConnected)return;
+    const c=wantRect(r);
+    if(PAGED){measurePaged(view.querySelector('.art'));CUR=Math.min(NSPREADS-1,Math.max(0,Math.floor((c.left-view.querySelector('.art').getBoundingClientRect().left-PAD_H+4)/SPREAD_PITCH)));applyPaged();}
+    else main.scrollTo({top:main.scrollTop+c.top-main.getBoundingClientRect().top-main.clientHeight*.3,behavior:'instant'});
+  };
+  go();
+  // pictures and fonts above it can still move it: check once more, unless he has moved on
+  let moved=false;const mv=()=>{moved=true;};['pointerdown','wheel','keydown'].forEach(e=>addEventListener(e,mv,{once:true,capture:true}));
+  setTimeout(()=>{if(!moved)go();},650);
 }
 
 // ---- home / book index ----
@@ -1688,6 +1794,8 @@ function continueHTML(p){
       :`<span class="cont-pg">${sib.length} chapters</span>`)
     +`<span class="cont-go">${isLast?'Resume':'Start reading'}</span></span></button>`;
 }
+// New: only what was added in the last 10 days (Sihan's check, 27 Dec 2026: every unopened book said New)
+const isNew=b=>!!b.added&&Date.now()-Date.parse(b.added)<10*864e5;
 function renderShelfDash(arch){
   const p=progMap(),rec=recentBooks(),rank=k=>{const i=rec.indexOf(k);return i<0?1e4:i;};
   const books=DATA.books.map((b,i)=>({b,i})).filter(x=>!!x.b.archive===arch)
@@ -1697,7 +1805,7 @@ function renderShelfDash(arch){
     :continueHTML(p);
   const tile=(b,i)=>{
     const s=bookStats(b.key,p),fin=s.n&&s.done===s.n;
-    const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'%':'Started'):shut(b.key)&&!LK_BUSY?'Locked':'New';
+    const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'%':'Started'):shut(b.key)&&!LK_BUSY?'Locked':isNew(b)?'New':'Not started';
     return `<button class="tile" data-book="${b.key}" style="--i:${Math.min(i,12)}" aria-label="${escHTML(b.subject)}">${coverHTML(b,s)}`
       +`<span class="tile-s${fin?' done':s.started?' on':''}">${lab}</span></button>`;
   };
@@ -1801,6 +1909,7 @@ function openDoc(d){
   current=d;activeBook=d.book;NAV_ALL=false;buildPills();
   const s=siblings(d);RPREV=s.prev;RNEXT=s.next;
   const cols=colsForViewport();
+  if(!WANT||WANT.d!==d)findWant();   // an old search light goes out
   if(cols>=1) renderBookReader(d,cols);
   else renderScrollReader(d);
   addScanNav(d);
@@ -1831,6 +1940,7 @@ function renderScrollReader(d){
   decorateCards();
   decorateGlossary();
   main.scrollTop=0;progress.style.width='0';
+  goWant();
   noteProg(scrollFrac);   // a chapter that fits on one screen is read once it is open
 }
 function scrollFrac(){const mx=main.scrollHeight-main.clientHeight;return mx>0?main.scrollTop/mx:1;}
@@ -1943,6 +2053,7 @@ function layoutPaged(cols){
   requestAnimationFrame(()=>{try{art.style.transition='';}catch(e){}});
   applyPaged();
   frame.classList.add('laid');   // the page fades in now that it is laid out
+  if(WANT)goWant();
   scheduleRemeasurePaged();
 }
 
@@ -2198,7 +2309,7 @@ window.addEventListener('resize',()=>{
 const LAST_KEY='pn-last';
 function saveLast(){
   if(!current)return;
-  try{localStorage.setItem(LAST_KEY,JSON.stringify({book:current.book,num:current.num,y:Math.round(main.scrollTop)}));}catch(e){}
+  try{localStorage.setItem(LAST_KEY,JSON.stringify({book:current.book,num:current.num,y:Math.round(main.scrollTop),b:current.subject,t:cleanTitle(current.title),at:Date.now()}));}catch(e){}
 }
 let lastSaveT=0;
 function saveLastThrottled(){const n=performance.now();if(n-lastSaveT<400)return;lastSaveT=n;saveLast();}
@@ -2378,7 +2489,8 @@ main.addEventListener('click',e=>{
 });
 document.getElementById('fs2').onclick=toggleReaderFullscreen;
 
-function runSearch(val){q.value=val;q2.value=val;renderNav();if(val.trim())openNav();}
+let runT=null;
+function runSearch(val){q.value=val;q2.value=val;clearTimeout(runT);runT=setTimeout(()=>{renderNav();nav.scrollTop=0;},140);if(val.trim())openNav();}
 q.addEventListener('input',()=>runSearch(q.value));
 q2.addEventListener('input',()=>runSearch(q2.value));
 // sync the document theme-color to the active theme on first paint
@@ -2388,7 +2500,13 @@ buildPills();renderNav();
 // where he left off if he was last reading it, else at its first chapter
 function openFromHash(){
   const m=location.hash.match(/^#book=([\w-]+)/);if(!m)return false;
+  const o=new URLSearchParams(location.hash.slice(1));
   history.replaceState(null,'',location.pathname+location.search);
+  // from its search and its Continue button: &ch= a chapter, &f= and &n= the words to open at; &resume the exact place
+  const last0=readLast();
+  if(o.has('resume')&&last0&&last0.book===m[1]&&resumeLast())return true;
+  const dc=o.has('ch')&&DATA.docs.find(x=>x.book===m[1]&&String(x.num)===o.get('ch'));
+  if(dc){if(o.get('f'))WANT={d:dc,q:o.get('f').toLowerCase(),n:+o.get('n')||0};openDoc(dc);return true;}
   // the redo lands on the book's own page, in the same bars as the M.Clin.Psy app (Sihan, 12 Dec 2026: "the interface
   // is entirely different when I open the textbooks"); its Continue button is one tap back to the page
   if(UP&&DATA.books.some(b=>b.key===m[1])){activeBook=m[1];NAV_ALL=false;buildPills();renderNav();renderHome();return true;}

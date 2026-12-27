@@ -27,20 +27,17 @@ def build_docs():
         for c in b["chapters"]:
             if b.get("locked"):  # paid book: only the names are public, the text is in docs/locked/ (scripts/lock_book.py)
                 docs.append({"book": key, "bookTitle": b["title"], "subject": b["subject"],
-                             "num": c["num"], "title": c["title"], "html": None, "text": "", **{k: c[k] for k in ("part", "pics") if k in c}})
+                             "num": c["num"], "title": c["title"], "html": None, **{k: c[k] for k in ("part", "pics") if k in c}})
                 continue
             f = NOTES / key / (c["slug"] + ".md")
             fh = NOTES / key / (c["slug"] + ".html")
             if fh.exists():
                 # books copied from the prep site's Library are already HTML (import_library_books.py)
                 html = fh.read_text()
-                search_src = htmllib.unescape(re.sub(r'<svg\b.*?</svg>|<[^>]+>', ' ', html, flags=re.S))
             elif f.exists():
                 raw = f.read_text()
                 body = re.sub(r'^---\n.*?\n---\n', '', raw, count=1, flags=re.S)
                 md.reset()
-                # search text: drop whole diagram blocks (SVG + wrappers) so markup isn't indexed
-                search_src = re.sub(r'<div class="fig">.*?</div>', ' ', body, flags=re.S)
                 html = md.convert(body)
                 # the reader template already renders the chapter title as its masthead <h1>,
                 # so strip the markdown body's own leading <h1> to avoid a duplicated title.
@@ -51,7 +48,6 @@ def build_docs():
                 "book": key, "bookTitle": b["title"], "subject": b["subject"],
                 "num": c["num"], "title": c["title"],
                 "html": html,
-                "text": re.sub(r'\s+', ' ', search_src).lower()[:None if b.get("fulltext") else 20000],
             }
             if "part" in c:  # the Final Textbook groups its sections by subject
                 doc["part"] = c["part"]
@@ -59,8 +55,12 @@ def build_docs():
     return docs
 
 def main():
+    if any("added" not in b for b in MAN.values()):  # a new book: remember the day, for its New label
+        for b in MAN.values():
+            b.setdefault("added", time.strftime("%Y-%m-%d"))
+        (NOTES / "manifest.json").write_text(json.dumps(MAN, indent=2, ensure_ascii=False) + "\n")
     docs = build_docs()
-    books = [{"key": k, "title": v["title"], "subject": v["subject"]} for k, v in MAN.items()]
+    books = [{"key": k, "title": v["title"], "subject": v["subject"], "added": v["added"]} for k, v in MAN.items()]
     for b in books:
         if MAN[b["key"]].get("archive"):  # old version of a replaced book: hidden shelf, never deleted
             b["archive"] = True
@@ -72,6 +72,7 @@ def main():
                 b["scan"] = True
         if (DOCS / "covers" / f'{b["key"]}.webp').exists():  # drawn cover (scripts/covers/render.cjs)
             b["cover"] = f'covers/{b["key"]}.webp'
+    # course/allsearch.js in the M.Clin.Psy app also reads this payload (one line, after "const DATA = ") to search every book
     payload = json.dumps({"books": books, "docs": docs, "build": BUILD, "gloss": GLOSS}, ensure_ascii=False)
 
     shell = (ROOT / "scripts" / "app_shell.html").read_text()

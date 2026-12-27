@@ -49,7 +49,9 @@ if (DOCS / "index.html").exists():
     check("index.html has no external script src", "src=\"http" not in html and "src='http" not in html)
     ndocs=sum(EXPECT.values()); check(f"index.html embeds {ndocs} docs", html.count('"title":') == ndocs + len(EXPECT), f'count={html.count(chr(34)+"title"+chr(34))}')  # docs + books
     check("index.html registers service worker", "serviceWorker" in html)
-    check("locked books carry no text", all(d["html"] is None and not d["text"] for d in json.JSONDecoder().raw_decode(html, html.index('const DATA = ') + 13)[0]["docs"] if d["book"] in LOCK))
+    check("locked books carry no text", all(d["html"] is None for d in json.JSONDecoder().raw_decode(html, html.index('const DATA = ') + 13)[0]["docs"] if d["book"] in LOCK))
+    check("the payload is one line (the M.Clin.Psy app's search reads it)", html[html.index("const DATA = "):].split("\n", 1)[0].endswith("};"))
+    check("no chapter is searched only in part", "20000" not in (ROOT / "scripts" / "build.py").read_text() and "d.lt=plain(d.html)" in html)
     check("index.html has search box", 'id="q"' in html)
     # old versions of replaced books are kept on the hidden Archive shelf, flagged so the app hides them
     man = json.load(open(NOTES / "manifest.json"))

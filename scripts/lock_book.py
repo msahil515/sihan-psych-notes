@@ -33,9 +33,9 @@ for num, ps in (json.load(open(pics[0])) if pics else {}).items():
     (lp / pf[num]).write_bytes(b)
 M = R / "notes" / "manifest.json"
 man = json.load(open(M), object_pairs_hook=collections.OrderedDict)
-man.pop(key, None)
+old = man.pop(key, {})
 items = list(man.items()); pos = [k for k, _ in items].index(after) + 1
-book = {"title": title, "subject": subject, "pages": int(pages), "locked": name,
+book = {"title": title, "subject": subject, "pages": int(pages), "locked": name, **({"added": old["added"]} if "added" in old else {}),
         "chapters": [{"num": c["num"], "title": c["title"], "start": c["start"], **({"part": c["part"]} if "part" in c else {}),
                       **({"pics": pf[str(c["num"])]} if str(c["num"]) in pf else {})} for c in ch]}
 if any('<div class="pgs">' in c["html"] for c in ch): book["scan"] = True   # pictures of the printed pages, see goPage() in the app

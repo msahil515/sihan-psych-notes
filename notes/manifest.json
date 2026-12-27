@@ -4,6 +4,7 @@
     "file": "Fish's Clinical Psychopathology 5e (2024).pdf",
     "subject": "Clinical Psychopathology",
     "pages": 131,
+    "added": "2026-12-11",
     "chapters": [
       {
         "num": 1,
@@ -716,6 +717,7 @@
     "subject": "Fish, full text",
     "pages": 152,
     "locked": "fish-text-1912a98edb.bin",
+    "added": "2026-12-22",
     "chapters": [
       {
         "num": "P",
@@ -799,6 +801,7 @@
     "file": "Sims' Symptoms in the Mind 7e (2023).pdf",
     "subject": "Descriptive Psychopathology",
     "pages": 338,
+    "added": "2026-12-11",
     "chapters": [
       {
         "num": 1,
@@ -1906,6 +1909,7 @@
     "subject": "Sims, full text",
     "pages": 371,
     "locked": "sims-text-480b4520ac.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -2085,6 +2089,7 @@
     "file": "WHO CDDR ICD-11 MBND (2024).pdf",
     "subject": "ICD-11 Diagnosis",
     "pages": 810,
+    "added": "2026-12-17",
     "chapters": [
       {
         "num": 1,
@@ -4203,7 +4208,7 @@
     "file": "WHO CDDR ICD-11 MBND (2024).pdf",
     "subject": "ICD-11 CDDR, full text",
     "pages": 834,
-    "fulltext": true,
+    "added": "2026-12-22",
     "chapters": [
       {
         "num": 1,
@@ -5941,6 +5946,7 @@
     "file": "Kaplan & Sadock's Pocket Handbook of Clinical Psychiatry 6e (2019).pdf",
     "subject": "Psychiatry",
     "pages": 831,
+    "added": "2026-12-18",
     "chapters": [
       {
         "num": 1,
@@ -8301,6 +8307,7 @@
     "subject": "Kaplan & Sadock's Pocket, full text",
     "pages": 831,
     "locked": "ksph-text-9c7a830744.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -8494,6 +8501,7 @@
     "subject": "Kaplan & Sadock's Study Guide, full text",
     "pages": 426,
     "locked": "ksguide-text-8df16dad16.bin",
+    "added": "2026-12-25",
     "chapters": [
       {
         "num": "1",
@@ -8856,6 +8864,7 @@
     "subject": "Review of Psychiatry, full text",
     "pages": 136,
     "locked": "tripathi-text-9b3511297c.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -9050,6 +9059,7 @@
     "subject": "Ahuja's Short Textbook, full text",
     "pages": 261,
     "locked": "ahuja-text-983a416f42.bin",
+    "added": "2026-12-25",
     "chapters": [
       {
         "num": "©",
@@ -9236,6 +9246,7 @@
   "final-textbook": {
     "title": "The Final Exam Textbook (short edition, all 9 JSS subjects)",
     "subject": "Final Textbook",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": "1.1",
@@ -9934,6 +9945,7 @@
     "file": "52958_Theories of Personality 11th Edition Schultz.pdf",
     "subject": "Personality",
     "pages": 516,
+    "added": "2026-05-24",
     "chapters": [
       {
         "num": 1,
@@ -11067,6 +11079,8 @@
     "subject": "Personality, full text",
     "pages": 516,
     "locked": "schultz-text-7d78838ee4.bin",
+    "picsMB": 2,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -11245,14 +11259,15 @@
         "start": "",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 2
+    ]
   },
   "ewen-text": {
     "title": "An Introduction to Theories of Personality, the Real Book, Word for Word (Ewen, 7th edition, 2010)",
     "subject": "Personality, full text",
     "pages": 470,
     "locked": "ewen-text-c70fe2696d.bin",
+    "picsMB": 1,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -11458,14 +11473,14 @@
         "start": "439",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 1
+    ]
   },
   "richards-text": {
     "title": "Psychology: The Key Concepts, the Real Book, Word for Word (Graham Richards, 2009)",
     "subject": "Key concepts A to Z, full text",
     "pages": 281,
     "locked": "richards-text-85eb555722.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -13304,6 +13319,7 @@
     "file": "social-psychology-baron.pdf",
     "subject": "Social Psychology",
     "pages": 539,
+    "added": "2026-05-24",
     "chapters": [
       {
         "num": 1,
@@ -15140,6 +15156,8 @@
     "subject": "Social Psychology, full text",
     "pages": 539,
     "locked": "baron-text-50debe40b1.bin",
+    "picsMB": 9,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -15306,14 +15324,14 @@
         "start": "499",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 9
+    ]
   },
   "famous-text": {
     "title": "Famous Studies in Psychology, the Real Book, Word for Word (from Hock's Forty Studies)",
     "subject": "Famous studies, full text",
     "pages": 123,
     "locked": "famous-text-74778e60be.bin",
+    "added": "2026-12-25",
     "chapters": [
       {
         "num": "©",
@@ -15622,6 +15640,7 @@
     "file": "Biopsychology8thEdi-pinel.pdf",
     "subject": "Biopsychology",
     "pages": 608,
+    "added": "2026-05-24",
     "chapters": [
       {
         "num": 1,
@@ -19332,6 +19351,8 @@
     "subject": "Biopsychology, full text",
     "pages": 621,
     "locked": "pinel-text-7bdb15fbe9.bin",
+    "picsMB": 14,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -19545,13 +19566,13 @@
         "start": "604",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 14
+    ]
   },
   "india-mental-health": {
     "title": "Mental Health in India: Epidemiology, Policy and Programmes",
     "file": "(official reports: NIMHANS, MoHFW, DGHS, NHSRC, PIB)",
     "subject": "Public mental health",
+    "added": "2026-12-22",
     "chapters": [
       {
         "num": 1,
@@ -20429,6 +20450,7 @@
     "title": "Mental Health Law, Rights and Ethics (India)",
     "file": "(official texts: India Code, Gazette, UN, RCI, APA)",
     "subject": "Law & Acts",
+    "added": "2026-05-26",
     "chapters": [
       {
         "num": 1,
@@ -21242,6 +21264,7 @@
     "file": "cog psy a student's handbook.pdf",
     "subject": "Cognitive Psychology",
     "pages": 652,
+    "added": "2026-05-28",
     "chapters": [
       {
         "num": 1,
@@ -22554,6 +22577,7 @@
     "subject": "Cognitive psychology, full text",
     "pages": 652,
     "locked": "eysenck-text-66c8c1009d.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -22748,6 +22772,7 @@
     "file": "AK Singh - Tests, Measurements and Research Methods in Behavioural Sciences",
     "subject": "Research Methods & Statistics",
     "pages": 513,
+    "added": "2026-05-28",
     "chapters": [
       {
         "num": 1,
@@ -22876,6 +22901,9 @@
     "subject": "A. K. Singh, full book",
     "pages": 735,
     "locked": "singh-text-0e942ec1b8.bin",
+    "scan": true,
+    "picsMB": 70,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "i",
@@ -23069,15 +23097,14 @@
         "start": 753,
         "pics": "singh-text-G-331646da51.bin"
       }
-    ],
-    "scan": true,
-    "picsMB": 70
+    ]
   },
   "counselling-sharf": {
     "title": "Theories of Psychotherapy & Counseling (Sharf, 6th ed.)",
     "file": "Richard S. Sharf - Theories of Psychotherapy and Counseling",
     "subject": "Counselling & Psychotherapy",
     "pages": 700,
+    "added": "2026-05-29",
     "chapters": [
       {
         "num": 1,
@@ -24654,6 +24681,8 @@
     "subject": "Sharf, full text",
     "pages": 768,
     "locked": "sharf-text-fdd20930f8.bin",
+    "picsMB": 1,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -24809,14 +24838,14 @@
         "start": "723",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 1
+    ]
   },
   "who-prevention": {
     "title": "Prevention of Mental Disorders: Effective Interventions and Policy Options (WHO, 2004)",
     "file": "WHO Prevention of Mental Disorders Summary Report (2004).pdf",
     "subject": "Prevention",
     "pages": 68,
+    "added": "2026-12-19",
     "chapters": [
       {
         "num": 1,
@@ -25297,6 +25326,7 @@
     "file": "-David_H._Barlow,_V._Mark_Durand-_Abnormal_Psychol(z-lib.org).pdf",
     "subject": "Abnormal Psychology",
     "pages": 792,
+    "added": "2026-06-07",
     "chapters": [
       {
         "num": 1,
@@ -25433,6 +25463,8 @@
     "subject": "Abnormal Psychology, full text",
     "pages": 792,
     "locked": "barlow-text-1af81f081a.bin",
+    "picsMB": 13,
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -25627,12 +25659,12 @@
         "start": "",
         "part": "Back of the book"
       }
-    ],
-    "picsMB": 13
+    ]
   },
   "amity": {
     "title": "Amity Entrance: Master Syllabus (RCI / NIMHANS pattern)",
     "subject": "Amity Prep",
+    "added": "2026-06-11",
     "chapters": [
       {
         "num": 1,
@@ -25729,6 +25761,7 @@
   "statistics-research": {
     "title": "Statistics and Research Methods (Library edition, 27 sections)",
     "subject": "Statistics & Research Methods",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": 1,
@@ -25875,6 +25908,7 @@
   "dsm5tr-exam-cut": {
     "title": "DSM-5-TR, the Exam Cut (81 disorders)",
     "subject": "DSM-5-TR",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": 1,
@@ -25988,6 +26022,7 @@
     "subject": "DSM-5-TR, full text",
     "pages": 1377,
     "locked": "dsm5tr-text-128c698eb6.bin",
+    "added": "2026-12-23",
     "chapters": [
       {
         "num": "©",
@@ -28076,6 +28111,7 @@
   "psycho-didi": {
     "title": "Psycho Didi Notes (12 subjects, with her diagrams)",
     "subject": "Psycho Didi Notes",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": 1,
@@ -28142,6 +28178,7 @@
   "rml-study-material": {
     "title": "RML Clinical Psychology, CET-166 (study material from scratch)",
     "subject": "RML CET-166",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": 1,
@@ -28223,6 +28260,7 @@
   "sgt-study-material": {
     "title": "SGT MA Clinical Psychology Entrance (study material from scratch)",
     "subject": "SGT Entrance",
+    "added": "2026-11-21",
     "chapters": [
       {
         "num": 1,
@@ -28305,6 +28343,7 @@
     "title": "Biopsychology (Pinel, old condensed notes from before the Nov 2026 rewrite)",
     "subject": "Biopsychology, old notes",
     "archive": true,
+    "added": "2026-11-24",
     "chapters": [
       {
         "num": 1,
@@ -28402,6 +28441,7 @@
     "title": "Theories of Personality (Schultz, old condensed notes from before the Nov 2026 rewrite)",
     "subject": "Personality, old notes",
     "archive": true,
+    "added": "2026-11-24",
     "chapters": [
       {
         "num": 1,
@@ -28484,6 +28524,7 @@
     "title": "Key Acts & Law (India) (old one-page notes from before the Dec 2026 rewrite)",
     "subject": "Law & Acts, old notes",
     "archive": true,
+    "added": "2026-12-19",
     "chapters": [
       {
         "num": 1,
