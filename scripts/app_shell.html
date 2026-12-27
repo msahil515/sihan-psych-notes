@@ -1474,7 +1474,7 @@ async function unlockWith(pass){
 function addLockBox(){
   if(!shut(activeBook)||LK_BUSY)return;
   const f=document.createElement('form');f.className='lockbox';
-  f.innerHTML='<b>This book is locked</b><p>It is the full paid book. It opens with the Your files passphrase, the 4 words I sent you on WhatsApp. Needs internet this once; after that it opens offline.</p>'
+  f.innerHTML='<b>This book is locked</b><p>It is the full paid book. It opens with the Your files passphrase, the one I sent you on WhatsApp. Needs internet this once; after that it opens offline.</p>'
     +'<input type="text" aria-label="Passphrase" placeholder="Passphrase" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false">'
     +'<label><input type="checkbox" checked> Remember on this phone</label><button type="submit">Unlock</button><p class="lk-msg" aria-live="polite"></p>';
   view.querySelector('.bkhero,.ihead').after(f);
