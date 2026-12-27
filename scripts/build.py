@@ -76,7 +76,8 @@ def main():
     payload = json.dumps({"books": books, "docs": docs, "build": BUILD, "gloss": GLOSS}, ensure_ascii=False)
 
     shell = (ROOT / "scripts" / "app_shell.html").read_text()
-    (DOCS / "index.html").write_text(shell.replace("__PAYLOAD__", payload))
+    marks = (ROOT / "scripts" / "marks.js").read_text()  # S Pen marking, the same file as notes-app/marks.js on the prep site
+    (DOCS / "index.html").write_text(shell.replace("__MARKS__", marks).replace("__PAYLOAD__", payload))
 
     manifest = {
         "name": "Textbooks", "short_name": "Textbooks",

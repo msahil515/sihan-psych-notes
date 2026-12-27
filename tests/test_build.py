@@ -52,6 +52,7 @@ if (DOCS / "index.html").exists():
     check("locked books carry no text", all(d["html"] is None for d in json.JSONDecoder().raw_decode(html, html.index('const DATA = ') + 13)[0]["docs"] if d["book"] in LOCK))
     check("the payload is one line (the M.Clin.Psy app's search reads it)", html[html.index("const DATA = "):].split("\n", 1)[0].endswith("};"))
     check("no chapter is searched only in part", "20000" not in (ROOT / "scripts" / "build.py").read_text() and "d.lt=plain(d.html)" in html)
+    check("S Pen marking is in the page", (ROOT / "scripts" / "marks.js").read_text() in html and "__MARKS__" not in html)
     check("index.html has search box", 'id="q"' in html)
     # old versions of replaced books are kept on the hidden Archive shelf, flagged so the app hides them
     man = json.load(open(NOTES / "manifest.json"))
