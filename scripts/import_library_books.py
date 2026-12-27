@@ -182,7 +182,8 @@ def main():
             (d / f"{slug}.html").write_text(html)
             entries.append({"num": num, "title": title, "part": part, "slug": slug})
             size += len(html)
-        man[key] = {"title": spec["title"], "subject": spec["subject"], "chapters": entries}
+        keep = {k: v for k, v in man.get(key, {}).items() if k in ("added", "archive")}
+        man[key] = {**keep, "title": spec["title"], "subject": spec["subject"], "chapters": entries}
         print(f"{key}: {len(entries)} chapters, {size/1e6:.2f} MB")
     # the Final Textbook is the main exam book, so it is the first card on the home screen
     man = {"final-textbook": man.pop("final-textbook"), **man}

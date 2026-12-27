@@ -56,7 +56,7 @@ if (DOCS / "index.html").exists():
     # old versions of replaced books are kept on the hidden Archive shelf, flagged so the app hides them
     man = json.load(open(NOTES / "manifest.json"))
     arch = [k for k, v in man.items() if v.get("archive")]
-    check("archive shelf holds the old Pinel, Schultz and Key Acts", set(arch) == {"archive-pinel-biopsychology", "archive-schultz-personality", "archive-key-acts-law"}, f"{arch}")
+    check("archive shelf holds the entrance prep and the old Pinel, Schultz and Key Acts", set(arch) == {"archive-pinel-biopsychology", "archive-schultz-personality", "archive-key-acts-law", "final-textbook", "amity", "psycho-didi", "rml-study-material", "sgt-study-material"}, f"{arch}")
     check("archive books flagged in the app payload", all(re.search(r'"key": "%s"[^{}]*"archive": true' % k, html) for k in arch) and html.count('"archive": true') == len(arch))
 
 # manifest validity

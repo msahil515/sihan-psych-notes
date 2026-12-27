@@ -9938,7 +9938,8 @@
         "part": "9 Research Methodology",
         "slug": "ch115-9-hy-research-methodology-past-papers-and-the-hi"
       }
-    ]
+    ],
+    "archive": true
   },
   "schultz-personality": {
     "title": "Theories of Personality (Schultz & Schultz, 11th ed.)",
@@ -25756,7 +25757,8 @@
         "title": "Ch 18: Social Cognition, Influence & Personality Dynamics",
         "slug": "ch18-social-cognition-influence-personality-dynamics"
       }
-    ]
+    ],
+    "archive": true
   },
   "statistics-research": {
     "title": "Statistics and Research Methods (Library edition, 27 sections)",
@@ -28173,7 +28175,8 @@
         "title": "Ch 12: Cheat Sheets",
         "slug": "ch12-cheat-sheets"
       }
-    ]
+    ],
+    "archive": true
   },
   "rml-study-material": {
     "title": "RML Clinical Psychology, CET-166 (study material from scratch)",
@@ -28255,7 +28258,8 @@
         "title": "Ch 15: How to attack it from here",
         "slug": "ch15-how-to-attack-it-from-here"
       }
-    ]
+    ],
+    "archive": true
   },
   "sgt-study-material": {
     "title": "SGT MA Clinical Psychology Entrance (study material from scratch)",
@@ -28337,7 +28341,8 @@
         "title": "Ch 15: The attack plan & the interview",
         "slug": "ch15-the-attack-plan-the-interview"
       }
-    ]
+    ],
+    "archive": true
   },
   "archive-pinel-biopsychology": {
     "title": "Biopsychology (Pinel, old condensed notes from before the Nov 2026 rewrite)",

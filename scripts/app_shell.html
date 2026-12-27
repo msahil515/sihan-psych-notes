@@ -1154,6 +1154,18 @@ html.up .tsh-row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proxim
 html.up .tsh-row::-webkit-scrollbar{display:none}
 html.up .tsh-row .tile{flex:none;width:124px;scroll-snap-align:start}
 html.up .tile-s{font-size:14px}
+html.up .tile-n{font:600 15.5px/1.25 var(--sans);color:var(--ink-strong)}
+/* our notes / the real book, and what goes with it in Notes */
+html.up .eds{display:flex;gap:4px;max-width:420px;margin:0 0 16px;padding:4px;border-radius:999px;background:var(--panel)}
+html.up .eds button{flex:1;height:44px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 16px/1 var(--sans);cursor:pointer}
+html.up .eds button[aria-pressed=true]{background:#ff7b47;color:#000}
+html.up .also{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px}
+html.up .also span{margin-right:4px;font-size:14px;color:var(--muted)}
+html.up .also a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--panel);color:var(--ink);font:500 15px/1.2 var(--sans);text-decoration:none}
+html.up .sd-l.sd-t{margin:18px 12px 4px}
+html.up .sh-b{display:flex;align-items:center;gap:8px;margin:0 0 10px;padding:10px 10px 10px 14px;border-radius:14px;background:rgba(255,255,255,.08)}
+html.up .sh-b b{flex:1;min-width:0;font:600 16px/1.25 var(--sans);color:#fff}
+html.up .sh-b button{flex:none;height:44px;padding:0 13px;border:0;border-radius:999px;background:#ff7b47;color:#000;font:600 14.5px/1 var(--sans);cursor:pointer}
 html.up .arc-row{display:flex;align-items:center;gap:16px;width:100%;min-height:74px;margin:6px 0 0;padding:14px 16px 14px 20px;border:0;border-radius:18px;
   background:var(--panel);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 html.up .arc-row>svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -1520,12 +1532,14 @@ function renderNavUp(){
     });
     h+='</div>';
   }else{
-    h+='<p class="sd-l">Books</p>';
-    const list=DATA.books.filter(b=>!b.archive).sort((x,y)=>{const a=SHELVES.findIndex(z=>z[0]===shelfOf(x.key)),c=SHELVES.findIndex(z=>z[0]===shelfOf(y.key));return a-c;});
-    list.forEach(b=>{
-      const s=bookStats(b.key,p),fin=s.n&&s.done===s.n;
-      h+=`<button class="sd-row${b.key===key?' on':''}" data-book="${b.key}"><i style="--cv:rgb(${COVER[b.key]||meta(b.key).cl})"></i><span>${escHTML(b.subject)}</span>`
-        +`<em${fin?' class="done"':''}>${fin?'Finished':s.started?s.pct+'%':''}</em></button>`;
+    const rec=recentBooks();
+    SHELVES.forEach(sh=>{
+      h+=`<p class="sd-l sd-t">${escHTML(sh.t)}</p>`;
+      sh.b.forEach(e=>{
+        const k=pick(e,rec),s=bookStats(k,p),fin=s.n&&s.done===s.n;
+        h+=`<button class="sd-row${key&&e.includes(key)?' on':''}" data-book="${k}"><i style="--cv:rgb(${COVER[k]||meta(k).cl})"></i><span>${escHTML(e[0])}</span>`
+          +`<em${fin?' class="done"':''}>${fin?'Finished':s.started?s.pct+'%':''}</em></button>`;
+      });
     });
     if(ARCH.size)h+=`<button class="sd-row sd-arc" data-book="archive">${SVG(IC.box)}<span>Archive</span><em>${ARCH.size}</em></button>`;
   }
@@ -1595,6 +1609,9 @@ function renderHits(term){
   let h=`<a class="sh-all" href="/sihan-met-flashcards/course/#/search/${encodeURIComponent(q.value.trim())}">Search Notes and the app too ${SVG(IC.fwd)}</a>`;
   if(!nCh)h+='<div class="noresult">No chapter has “'+escHTML(term)+'”. Check the spelling, or try one word.</div>';
   else h+=`<p class="sd-l">${nCh} ${nCh===1?'chapter':'chapters'} in ${groups.length} ${groups.length===1?'book':'books'} with “${escHTML(term)}”</p>`;
+  // a book's own name ("fish", "icd") puts the book itself on top
+  const named=SHELVES.flatMap(s=>s.b).filter(e=>words.every(w=>e.concat(e.slice(1).map(k=>k?DATA.books.find(b=>b.key===k).title:'')).join(' ').toLowerCase().split(/[^a-z0-9]+/).some(x=>x.startsWith(w)))||e[0].toLowerCase()===term);
+  if(named.length&&named.length<6)h=h.replace('<p class="sd-l">',()=>named.map(e=>`<div class="sh-b"><b>${escHTML(e[0])}</b>${e[1]?`<button data-open="${e[1]}">${e[2]?'Our notes':'Open'}</button>`:''}${e[2]?`<button data-open="${e[2]}">Real book</button>`:''}</div>`).join('')+'<p class="sd-l">');
   const flat=[];
   groups.forEach(g=>{
     const all=MORE.has(g.bk.key),list=all?g.hits:g.hits.slice(0,3);
@@ -1619,6 +1636,7 @@ function renderHits(term){
   nav.querySelectorAll('[data-r]').forEach(a=>a.onclick=()=>{
     const r=flat[a.dataset.r];if(r.find)WANT={d:r.d,q:r.find,n:+(a.dataset.n||r.n0||0)};openDoc(r.d);
   });
+  nav.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openBook(b.dataset.open));
   nav.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>{
     const k=b.dataset.more,y=nav.scrollTop;if(!MORE.delete(k))MORE.add(k);renderHits(term);nav.scrollTop=y;
   });
@@ -1757,14 +1775,29 @@ const IC={back:'<path d="M15 18l-6-6 6-6"/>',fwd:'<path d="M9 18l6-6-6-6"/>',lis
   sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/>',
   moon:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
   expand:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',shrink:'<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/>'};
-// the shelves on Home (Sihan, 12 Dec 2026: "the shelf and the notebook icon on the shelf look pretty ugly"): books grouped
-// by what they are for; a book not listed here lands on the last shelf, so a new one can't hide
+// the shelves on Home, by what he is studying, not by paper (Sihan, 27 Dec 2026); the same topics, names and order as
+// Notes and the M.Clin.Psy app (course/topics.json there). One entry per book: [name, our notes, the real book]; either can
+// be missing. also: what to read next to it in Notes. A book not listed here lands on the last shelf, so a new one can't hide
 const SHELVES=[
-  ['Psychopathology',['fish-psychopathology','fish-text','sims-symptoms','sims-text','dsm5tr-exam-cut','dsm5tr-text','icd11-cddr','icd11-cddr-text','kaplan-sadock-pocket','ksph-text','ksguide-text','tripathi-text','ahuja-text','barlow-durand-abnormal','barlow-text']],
-  ['Core psychology',['pinel-biopsychology','pinel-text','cognitive-eysenck-keane','eysenck-text','schultz-personality','schultz-text','ewen-text','baron-social-psychology','baron-text','famous-text','richards-text']],
-  ['Therapy, methods and law',['counselling-sharf','sharf-text','who-prevention','singh-research-methods','singh-text','statistics-research','india-mental-health','key-acts-law']],
-  ['Entrance prep',['final-textbook','amity','psycho-didi','rml-study-material','sgt-study-material']]];
-function shelfOf(key){const s=SHELVES.find(x=>x[1].indexOf(key)>=0);return s?s[0]:ARCH.has(key)?'Old version':SHELVES[SHELVES.length-1][0];}
+  {t:'Symptoms and MSE',also:[['mclinpsy-perception','Distortions, Illusions and Hallucinations']],
+    b:[['Fish','fish-psychopathology','fish-text'],['Sims','sims-symptoms','sims-text']]},
+  {t:'Diagnosis',also:[['mclinpsy-icd11','ICD-11 Clinical Notes']],
+    b:[['ICD-11','icd11-cddr','icd11-cddr-text'],['DSM-5-TR','dsm5tr-exam-cut','dsm5tr-text']]},
+  {t:'Psychiatry',also:[['mclinpsy-icd11','ICD-11 Clinical Notes'],['abnormal-barlow-durand','Abnormal Psychology']],
+    b:[['Kaplan and Sadock','kaplan-sadock-pocket','ksph-text'],['K&S Study Guide','','ksguide-text'],['Ahuja','','ahuja-text'],['Tripathi','','tripathi-text'],['Barlow and Durand','barlow-durand-abnormal','barlow-text']]},
+  {t:'Therapy',also:[['mclinpsy-therapy','Therapy kit'],['therapy','Therapy']],b:[['Sharf','counselling-sharf','sharf-text']]},
+  {t:'Brain and behaviour',also:[['pinel','Pinel chapter notes'],['pinel-figures','Pinel figures']],b:[['Pinel','pinel-biopsychology','pinel-text']]},
+  {t:'Research and thesis',also:[['mclinpsy-thesis','Thesis kit'],['statistics','Statistics']],
+    b:[['A. K. Singh','singh-research-methods','singh-text'],['Statistics','statistics-research','']]},
+  {t:'Law and public health',also:[],b:[['Mental health law','key-acts-law',''],['Mental health in India','india-mental-health',''],['WHO Prevention','who-prevention','']]},
+  {t:'General psychology',also:[],
+    b:[['Schultz','schultz-personality','schultz-text'],['Ewen','','ewen-text'],['Baron','baron-social-psychology','baron-text'],['Eysenck and Keane','cognitive-eysenck-keane','eysenck-text'],['Famous Studies','','famous-text'],['Key Concepts A to Z','','richards-text']]}];
+const ENTRY={};SHELVES.forEach(s=>s.b.forEach(e=>e.slice(1).forEach(k=>{if(k)ENTRY[k]={name:e[0],n:e[1],r:e[2],s};})));
+DATA.books.forEach(b=>{if(!b.archive&&!ENTRY[b.key]){const s=SHELVES[SHELVES.length-1],e=[b.subject,b.key,''];s.b.push(e);ENTRY[b.key]={name:e[0],n:b.key,r:'',s};}});
+const shelfOf=k=>ENTRY[k]?ENTRY[k].s.t:OLD(k)?'Old version':'Entrance prep';
+const OLD=k=>k.startsWith('archive-');
+// one cover per book: it opens the edition he read last, our notes if he has read neither
+const pick=(e,rec)=>{const a=[e[1],e[2]].filter(Boolean),i=rec.indexOf(a[0]),j=rec.indexOf(a[1]);return a[1]&&j>=0&&(i<0||j<i)?a[1]:a[0];};
 // cover colours: each book's own, dark enough for white type (the six that shared the blue fallback get their own)
 const COVER={"barlow-durand-abnormal":"142,68,173","cognitive-eysenck-keane":"29,78,216","counselling-sharf":"21,128,61",
   "singh-research-methods":"180,83,9","key-acts-law":"87,83,78","amity":"161,98,7",
@@ -1800,39 +1833,39 @@ function renderShelfDash(arch){
   const p=progMap(),rec=recentBooks(),rank=k=>{const i=rec.indexOf(k);return i<0?1e4:i;};
   const books=DATA.books.map((b,i)=>({b,i})).filter(x=>!!x.b.archive===arch)
     .sort((x,y)=>rank(x.b.key)-rank(y.b.key)||x.i-y.i).map(x=>x.b);
-  let h=arch?`<div class="hero"><h1>Archive: old versions.</h1>
-      <p>The notes these books had before their full-depth rewrite in November 2026, kept so nothing is lost. The main shelf has the new versions. Search skips the archive unless you are in it.</p></div>`
+  let h=arch?`<div class="hero"><h1>Archive</h1>
+      <p>The entrance prep books, and the notes some books had before they were rewritten. Nothing is deleted. Search skips the archive unless you are in it.</p></div>`
     :continueHTML(p);
-  const tile=(b,i)=>{
+  const tile=(b,i,name)=>{
     const s=bookStats(b.key,p),fin=s.n&&s.done===s.n;
     const lab=fin?TICK+' Finished':s.started?(s.pct?s.pct+'%':'Started'):shut(b.key)&&!LK_BUSY?'Locked':isNew(b)?'New':'Not started';
-    return `<button class="tile" data-book="${b.key}" style="--i:${Math.min(i,12)}" aria-label="${escHTML(b.subject)}">${coverHTML(b,s)}`
+    return `<button class="tile" data-book="${b.key}" style="--i:${Math.min(i,12)}" aria-label="${escHTML(name||b.subject)}">${coverHTML(b,s)}`
+      +(name?`<span class="tile-n">${escHTML(name)}</span>`:'')
       +`<span class="tile-s${fin?' done':s.started?' on':''}">${lab}</span></button>`;
   };
   const row=(name,sub,list,k)=>`<section class="tshelf" style="--i:${k}"><div class="tsh-h"><b>${escHTML(name)}</b>${sub?`<em>${sub}</em>`:''}</div>`
-    +`<div class="tsh-row">${list.map(tile).join('')}</div></section>`;
-  if(arch)h+=row('Old versions','',books,1);
+    +`<div class="tsh-row">${list.map((b,i)=>tile(b,i,ENTRY[b.key]&&ENTRY[b.key].name)).join('')}</div></section>`;
+  if(arch)h+=row('Entrance prep','',books.filter(b=>!OLD(b.key)),1)+row('Old versions','',books.filter(b=>OLD(b.key)),2);
   else{
     const last=readLast(),k0=last&&last.book;
-    const recent=rec.filter(k=>k!==k0).map(k=>books.find(b=>b.key===k)).filter(Boolean).slice(0,8);
+    const seen=new Set(k0&&ENTRY[k0]?[ENTRY[k0].name]:[]);   // a book once, whichever edition he had open last
+    const recent=rec.filter(k=>k!==k0&&ENTRY[k]&&!seen.has(ENTRY[k].name)&&seen.add(ENTRY[k].name)).map(k=>books.find(b=>b.key===k)).filter(Boolean).slice(0,8);
     let k=1;
     if(recent.length)h+=row('Recently opened','',recent,k++);
     SHELVES.forEach(sh=>{
-      const list=books.filter(b=>shelfOf(b.key)===sh[0]);
-      if(!list.length)return;
-      const done=list.filter(b=>{const s=bookStats(b.key,p);return s.n&&s.done===s.n;}).length,
-            st=list.filter(b=>bookStats(b.key,p).started).length;
-      h+=row(sh[0],list.length+(list.length===1?' book':' books')+(done?`, ${done} finished`:st?`, ${st} started`:''),list,k++);
+      const both=sh.b.filter(e=>e[1]&&e[2]).length;
+      h+=row(sh.t,sh.b.length+(sh.b.length===1?' book':' books')+(both?', '+(sh.b.length===1?'':both===sh.b.length?'each ':both+' ')+'with our notes and the real book':''),sh.b.map(e=>books.find(b=>b.key===pick(e,rec))),k++);
     });
-    if(ARCH.size)h+=`<button class="arc-row" id="archLink">${SVG(IC.box)}<span><b>Archive</b><small>Old versions of ${ARCH.size} replaced books</small></span>${SVG(IC.fwd)}</button>`;
+    if(ARCH.size)h+=`<button class="arc-row" id="archLink">${SVG(IC.box)}<span><b>Archive</b><small>Entrance prep and old versions, ${ARCH.size} books, nothing deleted</small></span>${SVG(IC.fwd)}</button>`;
   }
   view.className='wrap home';view.removeAttribute('style');view.innerHTML=h;
-  view.querySelectorAll('.tile').forEach(c=>c.onclick=()=>{activeBook=c.dataset.book;buildPills();renderNav();renderHome();});
+  view.querySelectorAll('.tile').forEach(c=>c.onclick=()=>openBook(c.dataset.book));
   const al=view.querySelector('#archLink');
   if(al)al.onclick=()=>{activeBook='archive';buildPills();renderNav();renderHome();};
   const ct=view.querySelector('#contCard');
   if(ct)ct.onclick=()=>{if(!resumeLast()){const d=DATA.docs.find(x=>!ARCH.has(x.book));if(d)openDoc(d);}};
 }
+function openBook(k){activeBook=k;current=null;NAV_ALL=false;q.value='';q2.value='';buildPills();renderNav();renderHome();closeNav();}
 function renderBookDash(){
   const b=DATA.books.find(x=>x.key===activeBook),docs=DATA.docs.filter(d=>d.book===activeBook),p=progMap(),s=bookStats(activeBook,p),last=readLast();
   // the big button: back to the exact place if this is the book he was last reading, else the first unfinished chapter
@@ -1847,12 +1880,16 @@ function renderBookDash(){
       +`<span class="t">${cleanTitle(d.title)}${f>0?`<span class="pbar${done?' done':''}"><b style="width:${Math.max(3,Math.round(f*100))}%"></b></span>`:''}</span>`
       +(here?'<span class="chip">You are here</span>':'')+'</div>';
   });
+  // our notes and the real book are one book with two sides; under them, what goes with it in Notes
+  const en=ENTRY[activeBook],eds=!en?'':(en.n&&en.r?`<div class="eds" role="group" aria-label="Which one">${[[en.n,'Our notes'],[en.r,'Real book']].map(([k,t])=>`<button type="button" data-ed="${k}" aria-pressed="${k===activeBook}">${t}</button>`).join('')}</div>`:'')
+    +(en.s.also.length?`<div class="also"><span>Also in Notes</span>${en.s.also.map(([k,t])=>`<a href="/sihan-met-flashcards/notes-app/#/b/${k}">${escHTML(t)}</a>`).join('')}</div>`:'');
   view.className='wrap';view.setAttribute('style',bookVars(activeBook));
   view.innerHTML=`<div class="bkindex"><div class="bkhero">${coverHTML(b,s)}<div class="bkh-tx"><span class="cont-k">${docs.length} chapters</span>`
     +`<h2>${escHTML(b.subject)}</h2><div class="sub">${escHTML(b.title)}</div>`
     +`<span class="pbar${s.n&&s.done===s.n?' done':''}"><b style="width:${s.pct}%"></b></span>`
     +`<span class="bk-st">${s.done} of ${s.n} chapters finished, ${s.pct}% of the book</span>`
-    +`<button class="cont-go bk-go" id="bkGo" type="button">${goLab}</button></div></div><div class="ilist">${cells}</div></div>`;
+    +`<button class="cont-go bk-go" id="bkGo" type="button">${goLab}</button></div></div>${eds}<div class="ilist">${cells}</div></div>`;
+  view.querySelectorAll('[data-ed]').forEach(b=>b.onclick=()=>{if(b.dataset.ed!==activeBook)openBook(b.dataset.ed);});
   view.querySelector('#bkGo').onclick=()=>{if(lastHere&&resumeLast())return;openDoc(goDoc);};
   view.querySelectorAll('.icell').forEach(c=>c.onclick=()=>{
     if(c.classList.contains('here')&&resumeLast())return;   // back to the exact place, not the top of the chapter
