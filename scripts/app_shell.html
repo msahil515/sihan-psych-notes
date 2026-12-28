@@ -314,6 +314,15 @@ html .bxs.bxs.bxs li::marker{color:var(--c)!important}
 .bxs .flow div{padding:8px 12px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:10px;line-height:1.4;text-align:center;break-inside:avoid}
 .bxs .flow span{display:block;text-align:center;line-height:1.5;color:var(--muted);break-after:avoid}
 html .reader .bxs table.bt.bt,html .openbook .art .bxs table.bt.bt{display:table;table-layout:fixed;width:100%;margin:0 0 4px;font-size:.88em;line-height:1.45;overflow:visible;word-break:normal;overflow-wrap:break-word}
+/* small number tables: on a phone the table slides sideways inside its box, the names stay put */
+.bxs .dw{overflow-x:auto;break-inside:avoid}.bxs .bx :not(.bh)+.dw,.bxs .dw+*{margin-top:14px}
+html .reader .bxs .dw table.bt.dt.dt,html .openbook .art .bxs .dw table.bt.dt.dt{margin:0}
+@media(max-width:700px){html .reader .bxs .dw table.bt.dt.dt{min-width:calc(7.6em + var(--n)*3.7em)}}
+@media(min-width:701px){html .bxs .bt.dt.dt.dt.dt th{font-size:.82em;padding:7px 1px}}
+.bxs .dt th:first-child{width:7.6em}
+html .bxs .bt.dt.dt.dt.dt.dt :is(th,td):first-child{position:sticky;left:0;z-index:1;padding-left:8px;background:color-mix(in srgb,var(--c) var(--band),var(--panel))}
+.bxs figure.dia{--accent:var(--cB)} /* the app's orange accent sat too close to the red curve */
+html .bxs .bt.dt.dt.dt.dt :is(th,td){padding:7px 3px;text-align:center}html .bxs .bt.dt.dt.dt.dt :is(th,td):first-child{text-align:left}
 .bxs .bx table.bt+*{margin-top:14px}html .bxs.bxs.bxs .bx :not(.bh)+table.bt.bt.bt.bt{margin-top:14px}
 .bxs .bt tr,.bxs .bt.k1{break-inside:avoid}
 html .bxs .bt.bt.bt :is(th,td){position:static;overflow-wrap:break-word;padding:8px 10px;text-align:left}

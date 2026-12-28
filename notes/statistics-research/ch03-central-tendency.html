@@ -1,71 +1,31 @@
-<div class="nfe-article nb">
-<p>A measure of central tendency is a single value that best represents the whole distribution: the point around which the scores cluster. There are three you must know cold, and two more worth naming.</p>
-
-<h3>3.1 The mean (arithmetic average)</h3>
-
-<p><b>Definition:</b> the sum of all scores divided by the number of scores. The balance point of the distribution.</p>
-
-<div class="rule"><b>Formulas.</b> Ungrouped sample mean: <b>M = &Sigma;X / n</b>. Population mean: <b>&mu; = &Sigma;X / N</b>. Grouped data: <b>M = &Sigma;fX&#7504; / N</b>, where X&#7504; is the midpoint of each interval and f its frequency. Assumed-mean (short) method: <b>M = A + (&Sigma;fd / N) &times; i</b>, where A is any assumed mean, d = (X&#7504; &minus; A)/i, and i is the class interval.</div>
-
-<h4>Worked example</h4>
-<p>Scores: 4, 7, 7, 9, 13. &Sigma;X = 40, n = 5, so <b>M = 40 / 5 = 8</b>.</p>
-
-<h4>The six mathematical properties of the mean (each one is an exam item)</h4>
-<ol class="steps">
-  <li><b>The sum of deviations about the mean is exactly zero:</b> &Sigma;(X &minus; M) = 0. This is what "balance point" means, and it is why you must square deviations to get a usable measure of spread.</li>
-  <li><b>The sum of squared deviations about the mean is a minimum:</b> &Sigma;(X &minus; M)&sup2; is smaller than &Sigma;(X &minus; any other value)&sup2;. This is the <b>least squares property</b>, and it is the reason regression, ANOVA and the variance are all built on the mean.</li>
-  <li><b>Adding a constant c to every score adds c to the mean.</b> Multiplying every score by c multiplies the mean by c.</li>
-  <li><b>The mean is affected by every single score</b>, so one extreme score moves it. It is <i>not</i> resistant.</li>
-  <li><b>The mean of a combined group</b> is the weighted mean: M&#7511; = (n&#8321;M&#8321; + n&#8322;M&#8322;) / (n&#8321; + n&#8322;).</li>
-  <li><b>The mean is the most reliable measure across repeated samples</b>, that is, it has the smallest standard error, which is why inferential statistics is built on it.</li>
-</ol>
-
-<div class="trap"><b>Trap:</b> the mean cannot be computed from an open-ended distribution ("60 and above"), because the top interval has no midpoint. In that situation you must use the median.</div>
-
-<h3>3.2 The median</h3>
-
-<p><b>Definition:</b> the value that divides the ordered distribution into two equal halves. The 50th percentile, the 2nd quartile, the 5th decile.</p>
-
-<div class="rule"><b>Formulas.</b> Ungrouped, n odd: the ((n+1)/2)th score. Ungrouped, n even: the mean of the (n/2)th and (n/2 + 1)th scores. Grouped: <b>Md = L + [(N/2 &minus; cf) / f] &times; i</b>, where L is the exact lower limit of the median class, cf the cumulative frequency below it, f the frequency of the median class and i the interval width.</div>
-
-<h4>Worked example</h4>
-<p>Scores 4, 7, 7, 9, 13 (n = 5, odd): the (5+1)/2 = 3rd score, so <b>Md = 7</b>. Add a sixth score of 40: ordered 4, 7, 7, 9, 13, 40; median = (7 + 9)/2 = <b>8</b>, while the mean jumps from 8 to 13.3. That single comparison is the whole argument for the median.</p>
-
-<h4>Properties</h4>
-<ul class="tight">
-  <li>The sum of <i>absolute</i> deviations from the median is a minimum: &Sigma;|X &minus; Md| is smaller than about any other point. (The mean minimises squared deviations; the median minimises absolute ones.)</li>
-  <li>It is a positional average, so it is <b>unaffected by extreme scores</b>: it is robust or resistant.</li>
-  <li>It can be computed for open-ended distributions and for ordinal data.</li>
-  <li>It cannot be manipulated algebraically the way the mean can, so it is much less used in inferential statistics (Mood's median test is one exception).</li>
-</ul>
-
-<h3>3.3 The mode</h3>
-
-<p><b>Definition:</b> the most frequently occurring score. The point of maximum density.</p>
-
-<div class="rule"><b>Grouped formula (crude vs. exact).</b> Crude mode = midpoint of the interval with the highest frequency. Exact (interpolation) formula: <b>Mo = L + [(f&#8321; &minus; f&#8320;) / (2f&#8321; &minus; f&#8320; &minus; f&#8322;)] &times; i</b> (King's 1912 formula is a different one, using only the two neighbouring classes: Mo = L + [f&#8322; / (f&#8320; + f&#8322;)] &times; i). Empirical relation for a moderately skewed distribution (Karl Pearson): <b>Mo = 3Md &minus; 2M</b>, equivalently <b>M &minus; Mo = 3(M &minus; Md)</b>.</div>
-
-<ul class="tight">
-  <li>A distribution can have no mode, one mode (<b>unimodal</b>), two (<b>bimodal</b>), or many (<b>multimodal</b>). A bimodal distribution usually means two different populations have been pooled, and that is a substantive finding, not a nuisance.</li>
-  <li>It is the <b>only</b> measure of central tendency usable with nominal data.</li>
-  <li>It is the least stable across samples and the least used inferentially.</li>
-  <li>A <b>rectangular</b> or uniform distribution has no mode at all.</li>
-</ul>
-
-<h3>3.4 Choosing between them</h3>
-
-<table class="t">
-<tr><th>Use the...</th><th>When</th><th>Because</th></tr>
-<tr><td><b>Mean</b></td><td>Data are interval or ratio, distribution roughly symmetrical, and you intend to do further statistics on it</td><td>Most reliable, uses all the data, algebraically tractable, required by t, ANOVA and regression</td></tr>
-<tr><td><b>Median</b></td><td>Distribution is skewed, there are outliers, the distribution is open-ended, or the data are ordinal</td><td>Resistant to extreme scores; still meaningful when the mean is misleading</td></tr>
-<tr><td><b>Mode</b></td><td>Data are nominal, or you specifically want the most typical or most common case</td><td>The only legal option at nominal level; identifies the actual peak</td></tr>
-</table>
-
-<div class="eg">Classic applied example: income. Income distributions are strongly positively skewed, so the mean income of a country is dragged up by a few very rich people, and the <b>median</b> income is the honest description of the typical person. Same logic for hospital length of stay, reaction times, and number of therapy sessions attended.</div>
-
-<h4>Two extra means worth naming</h4>
-<ul class="tight">
-  <li><b>Geometric mean:</b> the nth root of the product of n scores. Used for rates of change, growth rates and ratio data. GM &le; AM always.</li>
-  <li><b>Harmonic mean:</b> n divided by the sum of the reciprocals. Used for averaging rates and, in statistics, for computing the effective sample size in unequal-n ANOVA and post hoc tests. HM &le; GM &le; AM always.</li>
-</ul>
+<div class="bxs nb">
+<div class="bx c k1"><p class="bh">One value for the whole distribution</p><ul><li>A measure of central tendency is a single value that best represents the whole distribution: the point around which the scores cluster.</li><li>There are three you must know cold, and two more worth naming.</li></ul></div>
+<h2 id="31-the-mean-arithmetic-average">3.1 The mean (arithmetic average)</h2>
+<div class="bx c k1"><p class="bh">Definition of the mean</p><ul><li>The sum of all scores divided by the number of scores.</li><li>The balance point of the distribution.</li></ul></div>
+<div class="bx b"><p class="bh">Formulas for the mean</p><p class="sh">Ungrouped sample mean</p><p class="fm"><strong>M = ΣX / n</strong></p><p class="sh">Population mean</p><p class="fm"><strong>μ = ΣX / N</strong></p><p class="sh">Grouped data</p><p class="fm"><strong>M = ΣfXᵐ / N</strong></p><ul><li>Where Xᵐ is the midpoint of each interval and f its frequency.</li></ul><p class="sh">Assumed-mean (short) method</p><p class="fm"><strong>M = A + (Σfd / N) × i</strong></p><ul><li>Where A is any assumed mean, d = (Xᵐ − A)/i, and i is the class interval.</li></ul></div>
+<h3 id="worked-example">Worked example</h3>
+<div class="bx h k1"><p class="bh">Five scores, one mean</p><ul><li>Scores: 4, 7, 7, 9, 13. ΣX = 40, n = 5, so <strong>M = 40 / 5 = 8</strong>.</li></ul></div>
+<h3 id="the-six-mathematical-properties-of-the-mean-each-one-is-an-exam-item">The six mathematical properties of the mean (each one is an exam item)</h3>
+<div class="bx s"><p class="bh">The six properties in order</p><ol><li><strong>The sum of deviations about the mean is exactly zero:</strong> Σ(X − M) = 0. This is what "balance point" means, and it is why you must square deviations to get a usable measure of spread.</li><li><strong>The sum of squared deviations about the mean is a minimum:</strong> Σ(X − M)² is smaller than Σ(X − any other value)².<ul><li>This is the <strong>least squares property</strong>, and it is the reason regression, ANOVA and the variance are all built on the mean.</li></ul></li><li><strong>Adding a constant c to every score adds c to the mean.</strong><ul><li>Multiplying every score by c multiplies the mean by c.</li></ul></li><li><strong>The mean is affected by every single score</strong>, so one extreme score moves it. It is <em>not</em> resistant.</li><li><strong>The mean of a combined group</strong> is the weighted mean: Mᵗ = (n₁M₁ + n₂M₂) / (n₁ + n₂).</li><li><strong>The mean is the most reliable measure across repeated samples</strong>, that is, it has the smallest standard error, which is why inferential statistics is built on it.</li></ol></div>
+<div class="bx x k1"><p class="bh">The open-ended trap</p><ul><li>The mean cannot be computed from an open-ended distribution ("60 and above"), because the top interval has no midpoint.</li><li>In that situation you must use the median.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>The mean is the point where the scores balance, so every score pulls on it. One client who scores far above everyone else on an anxiety scale can drag the ward average upward on their own.</li></ul></div>
+<h2 id="32-the-median">3.2 The median</h2>
+<div class="bx c k1"><p class="bh">Definition of the median</p><ul><li>The value that divides the ordered distribution into two equal halves.</li><li>The 50th percentile, the 2nd quartile, the 5th decile.</li></ul></div>
+<div class="bx b"><p class="bh">Formulas for the median</p><p class="sh">Ungrouped, n odd</p><ul><li>The ((n+1)/2)th score.</li></ul><p class="sh">Ungrouped, n even</p><ul><li>The mean of the (n/2)th and (n/2 + 1)th scores.</li></ul><p class="sh">Grouped data</p><p class="fm"><strong>Md = L + [(N/2 − cf) / f] × i</strong></p><ul><li>Where L is the exact lower limit of the median class, cf the cumulative frequency below it.</li><li>And f is the frequency of the median class and i the interval width.</li></ul></div>
+<h3 id="worked-example_1">Worked example</h3>
+<div class="bx h k1"><p class="bh">One extreme score, two answers</p><ul><li>Scores 4, 7, 7, 9, 13 (n = 5, odd): the (5+1)/2 = 3rd score, so <strong>Md = 7</strong>.</li><li>Add a sixth score of 40: ordered 4, 7, 7, 9, 13, 40.</li><li>Median = (7 + 9)/2 = <strong>8</strong>, while the mean jumps from 8 to 13.3.</li><li>That single comparison is the whole argument for the median.</li></ul></div>
+<h3 id="properties">Properties</h3>
+<div class="bx s"><p class="bh">What the median can and cannot do</p><ul><li>The sum of <em>absolute</em> deviations from the median is a minimum: Σ|X − Md| is smaller than about any other point.</li><li>(The mean minimises squared deviations; the median minimises absolute ones.)</li><li>It is a positional average, so it is <strong>unaffected by extreme scores</strong>: it is robust or resistant.</li><li>It can be computed for open-ended distributions and for ordinal data.</li><li>It cannot be manipulated algebraically the way the mean can, so it is much less used in inferential statistics (Mood's median test is one exception).</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>The median is simply the person standing in the middle of the queue. It does not care how extreme the people at the ends are, which suits skewed things such as number of hospital days.</li></ul></div>
+<h2 id="33-the-mode">3.3 The mode</h2>
+<div class="bx c k1"><p class="bh">Definition of the mode</p><ul><li>The most frequently occurring score.</li><li>The point of maximum density.</li></ul></div>
+<div class="bx b"><p class="bh">Grouped formula (crude vs. exact)</p><ul><li>Crude mode = midpoint of the interval with the highest frequency.</li><li>Exact (interpolation) formula:</li></ul><p class="fm"><strong>Mo = L + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × i</strong></p><ul><li>King's 1912 formula is a different one, using only the two neighbouring classes:</li></ul><p class="fm">Mo = L + [f₂ / (f₀ + f₂)] × i</p><ul><li>Empirical relation for a moderately skewed distribution (Karl Pearson): <strong>Mo = 3Md − 2M</strong>, equivalently <strong>M − Mo = 3(M − Md)</strong>.</li></ul></div>
+<div class="bx s"><p class="bh">How many modes, and when to use it</p><ul><li>A distribution can have no mode, one mode (<strong>unimodal</strong>), two (<strong>bimodal</strong>), or many (<strong>multimodal</strong>).</li><li>A bimodal distribution usually means two different populations have been pooled, and that is a substantive finding, not a nuisance.</li><li>It is the <strong>only</strong> measure of central tendency usable with nominal data.</li><li>It is the least stable across samples and the least used inferentially.</li><li>A <strong>rectangular</strong> or uniform distribution has no mode at all.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>The mode is just the most common answer, so it works even for labels such as diagnosis. Two clear peaks often mean two different kinds of client have been put in one pile.</li></ul></div>
+<h2 id="34-choosing-between-them">3.4 Choosing between them</h2>
+<div class="bx t"><p class="bh">Which measure to use when</p><table class="bt wide k1"><thead><tr><th>Use the...</th><th>When</th><th>Because</th></tr></thead><tbody><tr><td data-h="Use the..."><strong>Mean</strong></td><td data-h="When">Data are interval or ratio, distribution roughly symmetrical, and you intend to do further statistics on it</td><td data-h="Because">Most reliable, uses all the data, algebraically tractable, required by t, ANOVA and regression</td></tr><tr><td data-h="Use the..."><strong>Median</strong></td><td data-h="When">Distribution is skewed, there are outliers, the distribution is open-ended, or the data are ordinal</td><td data-h="Because">Resistant to extreme scores; still meaningful when the mean is misleading</td></tr><tr><td data-h="Use the..."><strong>Mode</strong></td><td data-h="When">Data are nominal, or you specifically want the most typical or most common case</td><td data-h="Because">The only legal option at nominal level; identifies the actual peak</td></tr></tbody></table></div>
+<div class="bx i k1"><p class="bh">Example: income</p><ul><li>Classic applied example: income.</li><li>Income distributions are strongly positively skewed, so the mean income of a country is dragged up by a few very rich people, and the <strong>median</strong> income is the honest description of the typical person.</li><li>Same logic for hospital length of stay, reaction times, and number of therapy sessions attended.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Ask what kind of data you have and what shape it takes. Labels get the mode, lopsided or ranked scores get the median, and fairly symmetrical measured scores get the mean.</li></ul></div>
+<h3 id="two-extra-means-worth-naming">Two extra means worth naming</h3>
+<div class="bx s k1"><p class="bh">Geometric and harmonic mean</p><ul><li><strong>Geometric mean:</strong> the nth root of the product of n scores.</li><li>Used for rates of change, growth rates and ratio data.</li><li>GM ≤ AM always.</li><li><strong>Harmonic mean:</strong> n divided by the sum of the reciprocals.</li><li>Used for averaging rates and, in statistics, for computing the effective sample size in unequal-n ANOVA and post hoc tests.</li><li>HM ≤ GM ≤ AM always.</li></ul></div>
 </div>

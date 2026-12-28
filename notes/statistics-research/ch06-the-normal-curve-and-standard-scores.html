@@ -1,6 +1,5 @@
-<div class="nfe-article nb">
-<div class="founder">The normal curve was derived by <b>Abraham de Moivre</b> in 1733 as the limit of the binomial, developed by <b>Pierre-Simon Laplace</b>, and applied to measurement error by <b>Carl Friedrich Gauss</b> (hence "Gaussian"). <b>Adolphe Quetelet</b> was the first to apply it to human characteristics ("l'homme moyen", the average man), and <b>Sir Francis Galton</b> brought it into psychology, along with the words "regression", "correlation" and "percentile".</div>
-
+<div class="bxs nb">
+<div class="bx d k1"><p class="bh">Who built the normal curve</p><ul><li>The normal curve was derived by <strong>Abraham de Moivre</strong> in 1733 as the limit of the binomial.</li><li>It was developed by <strong>Pierre-Simon Laplace</strong>, and applied to measurement error by <strong>Carl Friedrich Gauss</strong> (hence "Gaussian").</li><li><strong>Adolphe Quetelet</strong> was the first to apply it to human characteristics ("l'homme moyen", the average man).</li><li><strong>Sir Francis Galton</strong> brought it into psychology, along with the words "regression", "correlation" and "percentile".</li></ul></div>
 <figure class="dia">
 <svg viewBox="0 0 1180 470" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <rect x="0" y="0" width="1180" height="470" fill="none"/>
@@ -99,72 +98,27 @@
 <text x="706.0" y="285.0" font-size="11.5" fill="var(--text)" text-anchor="middle" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Mean = Median = Mode</text>
 </svg>
 <figcaption>The normal probability curve. Area under the curve = 1.00. The percentages are fixed properties of the curve, which is why one z score converts into every other standard score.</figcaption></figure>
-
-
-<h3>6.1 Properties of the normal probability curve</h3>
-<ol class="steps">
-  <li><b>Bell-shaped and perfectly symmetrical</b> about the mean. Skewness = 0.</li>
-  <li><b>Mean = median = mode</b>, all at the centre.</li>
-  <li><b>Asymptotic:</b> the tails approach the X axis but never touch it, so the curve extends from &minus;&infin; to +&infin;. Any score has a non-zero probability.</li>
-  <li><b>Unimodal</b>, with a single maximum ordinate at the mean. The maximum ordinate is 0.3989 (that is, 1/&radic;2&pi;) when expressed in z units.</li>
-  <li><b>Mesokurtic:</b> kurtosis = 3, excess kurtosis = 0.</li>
-  <li><b>Total area under the curve = 1.00</b> (or 100%), which is why areas can be read as probabilities.</li>
-  <li><b>Points of inflection</b> (where the curve changes from concave-down to concave-up) lie exactly at &plusmn;1&sigma;.</li>
-  <li>It is completely defined by two parameters: <b>&mu; and &sigma;</b>. Change &mu; and the curve slides; change &sigma; and it widens or narrows.</li>
-  <li>The <b>standard normal curve</b> is the special case with &mu; = 0 and &sigma; = 1.</li>
-  <li>The quartile deviation Q = 0.6745&sigma;, and the average deviation AD = 0.7979&sigma;.</li>
-</ol>
-
-<h3>6.2 The area percentages (memorise these exactly)</h3>
-
-<table class="t">
-<tr><th>Band</th><th>Area inside</th><th>Area in each tail</th></tr>
-<tr><td>&mu; &plusmn; 1&sigma;</td><td><b>68.26%</b> (34.13% each side)</td><td>15.87%</td></tr>
-<tr><td>&mu; &plusmn; 2&sigma;</td><td><b>95.44%</b> (adds 13.59% each side)</td><td>2.28%</td></tr>
-<tr><td>&mu; &plusmn; 3&sigma;</td><td><b>99.74%</b> (adds 2.14% each side)</td><td>0.13%</td></tr>
-<tr><td>&mu; &plusmn; <b>1.96</b>&sigma;</td><td><b>95.00%</b> exactly</td><td>2.5% (this is where &alpha; = .05 two-tailed comes from)</td></tr>
-<tr><td>&mu; &plusmn; <b>2.58</b>&sigma;</td><td><b>99.00%</b> exactly</td><td>0.5% (this is where &alpha; = .01 two-tailed comes from)</td></tr>
-<tr><td>&mu; &plusmn; <b>1.645</b>&sigma;</td><td>90.00%</td><td>5% (the one-tailed .05 critical value)</td></tr>
-</table>
-
-<div class="rule"><b>The three numbers that carry the most marks:</b> <b>68 &#8211; 95 &#8211; 99.7</b> for 1, 2 and 3 SD, and <b>1.96</b> and <b>2.58</b> as the exact 95% and 99% cut-offs. Every confidence interval and every z test in the paper comes out of these.</div>
-
-<h3>6.3 z scores</h3>
-
-<p><b>Definition:</b> a z score expresses a raw score as the number of standard deviations it lies above or below the mean.</p>
-
-<div class="rule"><b>z = (X &minus; M) / s</b> &nbsp;(sample) &nbsp;·&nbsp; <b>z = (X &minus; &mu;) / &sigma;</b> &nbsp;(population) &nbsp;·&nbsp; to go back: <b>X = M + z&middot;s</b></div>
-
-<h4>Worked example</h4>
-<p>A student scores 85 on a test with M = 70 and s = 10. z = (85 &minus; 70)/10 = <b>+1.5</b>. From the table, the area below z = 1.5 is .9332, so the student is at the <b>93rd percentile</b> and beat 93% of the group. A second student scores 60: z = &minus;1.0, area below = .1587, so the <b>16th percentile</b>.</p>
-
-<h4>Properties of a z distribution</h4>
-<ul class="tight">
-  <li>The mean of a set of z scores is always <b>0</b> and the SD always <b>1</b>. Converting to z is a <i>linear</i> transformation.</li>
-  <li>Standardising <b>does not change the shape</b> of the distribution. A skewed distribution converted to z scores is still exactly as skewed. This is the most frequently missed point about z scores.</li>
-  <li>z scores make scores from different tests comparable, which is the whole reason they exist.</li>
-  <li>Roughly 99.7% of z scores fall between &minus;3 and +3.</li>
-</ul>
-
-<div class="trap"><b>Trap:</b> "z transformation normalises a distribution." <b>False.</b> It <i>standardises</i> it (fixes M = 0, s = 1) but leaves the shape untouched. To actually change the shape into a normal one you need a <b>normalised standard score</b>, which is computed from percentile ranks via the area table, not from the linear z formula. Normalised T scores and stanines are of this second kind.</div>
-
-<h3>6.4 The derived standard scores</h3>
-
-<table class="t">
-<tr><th>Score</th><th>Mean</th><th>SD</th><th>Formula from z</th><th>Where you meet it</th></tr>
-<tr><td><b>z</b></td><td>0</td><td>1</td><td>&#8211;</td><td>The base currency of all standard scores</td></tr>
-<tr><td><b>T score</b> (McCall)</td><td>50</td><td>10</td><td>T = 50 + 10z</td><td>MMPI and most clinical inventories (the MCMI reports base rate, BR, scores instead). Avoids negative numbers and decimals</td></tr>
-<tr><td><b>Wechsler IQ (deviation IQ)</b></td><td>100</td><td>15</td><td>IQ = 100 + 15z</td><td>WAIS, WISC, WPPSI</td></tr>
-<tr><td><b>Stanford&#8211;Binet IQ</b></td><td>100</td><td>16</td><td>IQ = 100 + 16z</td><td>Stanford&#8211;Binet (5th ed. now uses 15)</td></tr>
-<tr><td><b>Wechsler subtest scaled score</b></td><td>10</td><td>3</td><td>= 10 + 3z</td><td>Individual WAIS/WISC subtests</td></tr>
-<tr><td><b>Stanine</b> (standard nine)</td><td>5</td><td>2</td><td>= 5 + 2z, then rounded to 1&#8211;9</td><td>US school testing. Nine bands, each half an SD wide except the extremes</td></tr>
-<tr><td><b>Sten</b> (standard ten)</td><td>5.5</td><td>2</td><td>= 5.5 + 2z</td><td>Cattell's 16PF</td></tr>
-<tr><td><b>CEEB / SAT / GRE</b></td><td>500</td><td>100</td><td>= 500 + 100z</td><td>Older SAT and GRE subscales</td></tr>
-<tr><td><b>NCE</b> (normal curve equivalent)</td><td>50</td><td>21.06</td><td>= 50 + 21.06z</td><td>US education, chosen so 1, 50 and 99 match percentiles</td></tr>
-</table>
-
-<div class="rule"><b>Conversion recipe.</b> Any standard score converts to any other by going through z. Example: a T score of 70 means z = (70 &minus; 50)/10 = +2.0, so the Wechsler IQ equivalent is 100 + 15(2) = <b>130</b>, the percentile is <b>97.7</b>, and the stanine is 5 + 2(2) = <b>9</b>. That single chain answers a whole family of exam items.</div>
-
-<h4>Percentile rank is not a standard score</h4>
-<div class="warn"><b>Percentiles are ordinal, not interval.</b> A percentile rank says what proportion of the group scored below you. Because scores pile up in the middle of a normal distribution, percentiles are <b>squeezed together at the centre and stretched at the extremes</b>: the difference between the 50th and 55th percentile is a tiny difference in raw score, while the difference between the 94th and 99th is large. So you must not average percentiles or do arithmetic on them. Convert to z first. This is one of the most reliably examined points in the psychometrics section.</div>
+<h2 id="61-properties-of-the-normal-probability-curve">6.1 Properties of the normal probability curve</h2>
+<div class="bx s"><p class="bh">Properties of the curve</p><ol><li><strong>Bell-shaped and perfectly symmetrical</strong> about the mean. Skewness = 0.</li><li><strong>Mean = median = mode</strong>, all at the centre.</li><li><strong>Asymptotic:</strong> the tails approach the X axis but never touch it, so the curve extends from −∞ to +∞.<ul><li>Any score has a non-zero probability.</li></ul></li><li><strong>Unimodal</strong>, with a single maximum ordinate at the mean.<ul><li>The maximum ordinate is 0.3989 (that is, 1/√2π) when expressed in z units.</li></ul></li><li><strong>Mesokurtic:</strong> kurtosis = 3, excess kurtosis = 0.</li><li><strong>Total area under the curve = 1.00</strong> (or 100%), which is why areas can be read as probabilities.</li><li><strong>Points of inflection</strong> (where the curve changes from concave-down to concave-up) lie exactly at ±1σ.</li><li>It is completely defined by two parameters: <strong>μ and σ</strong>.<ul><li>Change μ and the curve slides; change σ and it widens or narrows.</li></ul></li><li>The <strong>standard normal curve</strong> is the special case with μ = 0 and σ = 1.</li><li>The quartile deviation Q = 0.6745σ, and the average deviation AD = 0.7979σ.</li></ol></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>The curve says most people sit near the middle and very unusual scores are rare. Because its shape is fixed, knowing the mean and SD tells you how common any client's score is.</li></ul></div>
+<h2 id="62-the-area-percentages-memorise-these-exactly">6.2 The area percentages (memorise these exactly)</h2>
+<div class="bx b"><p class="bh">Areas under the curve</p><table class="bt wide"><thead><tr><th>Band</th><th>Area inside</th><th>Area in each tail</th></tr></thead><tbody><tr><td data-h="Band"><strong>μ ± 1σ</strong></td><td data-h="Area inside"><strong>68.26%</strong> (34.13% each side)</td><td data-h="Area in each tail">15.87%</td></tr><tr><td data-h="Band"><strong>μ ± 2σ</strong></td><td data-h="Area inside"><strong>95.44%</strong> (adds 13.59% each side)</td><td data-h="Area in each tail">2.28%</td></tr><tr><td data-h="Band"><strong>μ ± 3σ</strong></td><td data-h="Area inside"><strong>99.74%</strong> (adds 2.14% each side)</td><td data-h="Area in each tail">0.13%</td></tr><tr><td data-h="Band">μ ± <strong>1.96</strong>σ</td><td data-h="Area inside"><strong>95.00%</strong> exactly</td><td data-h="Area in each tail">2.5% (this is where α = .05 two-tailed comes from)</td></tr><tr><td data-h="Band">μ ± <strong>2.58</strong>σ</td><td data-h="Area inside"><strong>99.00%</strong> exactly</td><td data-h="Area in each tail">0.5% (this is where α = .01 two-tailed comes from)</td></tr><tr><td data-h="Band">μ ± <strong>1.645</strong>σ</td><td data-h="Area inside">90.00%</td><td data-h="Area in each tail">5% (the one-tailed .05 critical value)</td></tr></tbody></table></div>
+<div class="bx b k1"><p class="bh">The three numbers that carry the most marks</p><ul><li><strong>68 - 95 - 99.7</strong> for 1, 2 and 3 SD, and <strong>1.96</strong> and <strong>2.58</strong> as the exact 95% and 99% cut-offs.</li><li>Every confidence interval and every z test in the paper comes out of these.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>About two thirds of people fall within one SD of the mean and about 95 in 100 within two. A score beyond that is uncommon enough to deserve a second look.</li></ul></div>
+<h2 id="63-z-scores">6.3 z scores</h2>
+<div class="bx c k1"><p class="bh">Definition of a z score</p><ul><li>A z score expresses a raw score as the number of standard deviations it lies above or below the mean.</li></ul></div>
+<div class="bx b k1"><p class="bh">z score formulas</p><p class="fm"><strong>z = (X − M) / s</strong> (sample)</p><p class="fm"><strong>z = (X − μ) / σ</strong> (population)</p><p class="sh">To go back to the raw score</p><p class="fm"><strong>X = M + z·s</strong></p></div>
+<h3 id="worked-example">Worked example</h3>
+<div class="bx h k1"><p class="bh">From raw score to percentile</p><ul><li>A student scores 85 on a test with M = 70 and s = 10. z = (85 − 70)/10 = <strong>+1.5</strong>.</li><li>From the table, the area below z = 1.5 is .9332, so the student is at the <strong>93rd percentile</strong> and beat 93% of the group.</li><li>A second student scores 60: z = −1.0, area below = .1587, so the <strong>16th percentile</strong>.</li></ul></div>
+<h3 id="properties-of-a-z-distribution">Properties of a z distribution</h3>
+<div class="bx s"><p class="bh">What standardising does and does not do</p><ul><li>The mean of a set of z scores is always <strong>0</strong> and the SD always <strong>1</strong>.</li><li>Converting to z is a <em>linear</em> transformation.</li><li>Standardising <strong>does not change the shape</strong> of the distribution.</li><li>A skewed distribution converted to z scores is still exactly as skewed.</li><li>This is the most frequently missed point about z scores.</li><li><strong>z scores</strong> make scores from different tests comparable, which is the whole reason they exist.</li><li>Roughly 99.7% of z scores fall between −3 and +3.</li></ul></div>
+<div class="bx x k1"><p class="bh">The normalising trap</p><ul><li>"z transformation normalises a distribution." <strong>False.</strong> It <em>standardises</em> it (fixes M = 0, s = 1) but leaves the shape untouched.</li><li>To actually change the shape into a normal one you need a <strong>normalised standard score</strong>, which is computed from percentile ranks via the area table, not from the linear z formula.</li><li>Normalised T scores and stanines are of this second kind.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>A z score is a distance measured in SDs: how far above or below the group this person stands. Changing to z is like changing units, so a lopsided set of scores stays lopsided.</li></ul></div>
+<h2 id="64-the-derived-standard-scores">6.4 The derived standard scores</h2>
+<div class="bx s"><p class="bh">Standard scores and where you meet them</p><table class="bt wide"><thead><tr><th>Score</th><th>Mean</th><th>SD</th><th>Formula from z</th><th>Where you meet it</th></tr></thead><tbody><tr><td data-h="Score"><strong>z</strong></td><td data-h="Mean">0</td><td data-h="SD">1</td><td data-h="Formula from z">-</td><td data-h="Where you meet it">The base currency of all standard scores</td></tr><tr><td data-h="Score"><strong>T score</strong> (McCall)</td><td data-h="Mean">50</td><td data-h="SD">10</td><td data-h="Formula from z">T = 50 + 10z</td><td data-h="Where you meet it">MMPI and most clinical inventories (the MCMI reports base rate, BR, scores instead). Avoids negative numbers and decimals</td></tr><tr><td data-h="Score"><strong>Wechsler IQ (deviation IQ)</strong></td><td data-h="Mean">100</td><td data-h="SD">15</td><td data-h="Formula from z">IQ = 100 + 15z</td><td data-h="Where you meet it">WAIS, WISC, WPPSI</td></tr><tr><td data-h="Score"><strong>Stanford-Binet IQ</strong></td><td data-h="Mean">100</td><td data-h="SD">16</td><td data-h="Formula from z">IQ = 100 + 16z</td><td data-h="Where you meet it">Stanford-Binet (5th ed. now uses 15)</td></tr><tr><td data-h="Score"><strong>Wechsler subtest scaled score</strong></td><td data-h="Mean">10</td><td data-h="SD">3</td><td data-h="Formula from z">= 10 + 3z</td><td data-h="Where you meet it">Individual WAIS/WISC subtests</td></tr><tr><td data-h="Score"><strong>Stanine</strong> (standard nine)</td><td data-h="Mean">5</td><td data-h="SD">2</td><td data-h="Formula from z">= 5 + 2z, then rounded to 1-9</td><td data-h="Where you meet it">US school testing. Nine bands, each half an SD wide except the extremes</td></tr><tr><td data-h="Score"><strong>Sten</strong> (standard ten)</td><td data-h="Mean">5.5</td><td data-h="SD">2</td><td data-h="Formula from z">= 5.5 + 2z</td><td data-h="Where you meet it">Cattell's 16PF</td></tr><tr><td data-h="Score"><strong>CEEB / SAT / GRE</strong></td><td data-h="Mean">500</td><td data-h="SD">100</td><td data-h="Formula from z">= 500 + 100z</td><td data-h="Where you meet it">Older SAT and GRE subscales</td></tr><tr><td data-h="Score"><strong>NCE</strong> (normal curve equivalent)</td><td data-h="Mean">50</td><td data-h="SD">21.06</td><td data-h="Formula from z">= 50 + 21.06z</td><td data-h="Where you meet it">US education, chosen so 1, 50 and 99 match percentiles</td></tr></tbody></table></div>
+<div class="bx h k1"><p class="bh">Conversion recipe</p><ul><li>Any standard score converts to any other by going through z.</li><li>Example: a T score of 70 means z = (70 − 50)/10 = +2.0.</li><li>So the Wechsler IQ equivalent is 100 + 15(2) = <strong>130</strong>, the percentile is <strong>97.7</strong>, and the stanine is 5 + 2(2) = <strong>9</strong>.</li><li>That single chain answers a whole family of exam items.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>All these scores are one position written in different units. A T score of 70 and an IQ of 130 both mean two SDs above average.</li></ul></div>
+<h3 id="percentile-rank-is-not-a-standard-score">Percentile rank is not a standard score</h3>
+<div class="bx x"><p class="bh">Percentiles are ordinal, not interval</p><ul><li>A percentile rank says what proportion of the group scored below you.</li><li>Scores pile up in the middle of a normal distribution, so percentiles are <strong>squeezed together at the centre and stretched at the extremes</strong>.</li><li>Because of this, the difference between the 50th and 55th percentile is a tiny difference in raw score, while the difference between the 94th and 99th is large.</li><li>So you must not average percentiles or do arithmetic on them.</li><li>Convert to z first. This is one of the most reliably examined points in the psychometrics section.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>A percentile rank is a place in a queue, not a measured distance. Near the middle the queue is crowded, so a small change in score can move a person many places.</li></ul></div>
 </div>

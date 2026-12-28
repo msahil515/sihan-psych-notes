@@ -1,28 +1,10 @@
-<div class="nfe-article nb">
-<p>Raw data is unreadable. The first act of every analysis is to impose order on it, and the tool for that is the frequency distribution.</p>
-
-<h3>2.1 Building a grouped frequency distribution</h3>
-
-<ol class="steps">
-  <li><b>Find the range:</b> R = highest score &minus; lowest score (some texts add 1 for the "inclusive range").</li>
-  <li><b>Choose the number of class intervals:</b> conventionally 10 to 20. Too few hides the shape, too many defeats the purpose.</li>
-  <li><b>Find the class interval width (i):</b> i = R / (number of intervals), rounded to a convenient number (2, 3, 5, 10).</li>
-  <li><b>Set the intervals</b> so they are mutually exclusive and exhaustive, and start the lowest interval at a multiple of i.</li>
-  <li><b>Tally and count.</b></li>
-</ol>
-
-<table class="t">
-<tr><th>Term</th><th>Definition</th><th>Example (interval 50&#8211;59)</th></tr>
-<tr><td><b>Apparent (written) limits</b></td><td>The limits as printed.</td><td>50 and 59</td></tr>
-<tr><td><b>Exact / real limits</b></td><td>The true boundaries, extending half a unit each way. Used in all computation.</td><td>49.5 and 59.5</td></tr>
-<tr><td><b>Class interval (i)</b></td><td>Upper real limit &minus; lower real limit.</td><td>59.5 &minus; 49.5 = 10</td></tr>
-<tr><td><b>Midpoint</b></td><td>(lower limit + upper limit) / 2. Assumed to represent every score in the interval.</td><td>54.5</td></tr>
-<tr><td><b>Cumulative frequency (cf)</b></td><td>Running total of frequencies up to the top of that interval.</td><td>&#8211;</td></tr>
-<tr><td><b>Relative frequency</b></td><td>f / N, usually expressed as a proportion or percentage.</td><td>&#8211;</td></tr>
-</table>
-
-<h3>2.2 The graphs</h3>
-
+<div class="bxs nb">
+<div class="bx c k1"><p class="bh">Why order the data first</p><ul><li>Raw data is unreadable. The first act of every analysis is to impose order on it, and the tool for that is the frequency distribution.</li></ul></div>
+<h2 id="21-building-a-grouped-frequency-distribution">2.1 Building a grouped frequency distribution</h2>
+<div class="bx h"><p class="bh">Steps to build the table</p><ol><li><strong>Find the range:</strong> R = highest score − lowest score (some texts add 1 for the "inclusive range").</li><li><strong>Choose the number of class intervals:</strong> conventionally 10 to 20.<ul><li>Too few hides the shape, too many defeats the purpose.</li></ul></li><li><strong>Find the class interval width (i):</strong> i = R / (number of intervals), rounded to a convenient number (2, 3, 5, 10).</li><li><strong>Set the intervals</strong> so they are mutually exclusive and exhaustive, and start the lowest interval at a multiple of i.</li><li><strong>Tally and count.</strong></li></ol></div>
+<div class="bx s"><p class="bh">Words used in the table</p><table class="bt wide"><thead><tr><th>Term</th><th>Definition</th><th>Example (interval 50-59)</th></tr></thead><tbody><tr><td data-h="Term"><strong>Apparent (written) limits</strong></td><td data-h="Definition">The limits as printed.</td><td data-h="Example (interval 50-59)">50 and 59</td></tr><tr><td data-h="Term"><strong>Exact / real limits</strong></td><td data-h="Definition">The true boundaries, extending half a unit each way. Used in all computation.</td><td data-h="Example (interval 50-59)">49.5 and 59.5</td></tr><tr><td data-h="Term"><strong>Class interval (i)</strong></td><td data-h="Definition">Upper real limit − lower real limit.</td><td data-h="Example (interval 50-59)">59.5 − 49.5 = 10</td></tr><tr><td data-h="Term"><strong>Midpoint</strong></td><td data-h="Definition">(lower limit + upper limit) / 2. Assumed to represent every score in the interval.</td><td data-h="Example (interval 50-59)">54.5</td></tr><tr><td data-h="Term"><strong>Cumulative frequency (cf)</strong></td><td data-h="Definition">Running total of frequencies up to the top of that interval.</td><td data-h="Example (interval 50-59)">-</td></tr><tr><td data-h="Term"><strong>Relative frequency</strong></td><td data-h="Definition">f / N, usually expressed as a proportion or percentage.</td><td data-h="Example (interval 50-59)">-</td></tr></tbody></table></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>A grouped table turns a pile of scores into a few tidy bins, like sorting a clinic's intake scores by tens. The real limits close the gaps between bins, so a score of 49.6 has a home.</li></ul></div>
+<h2 id="22-the-graphs">2.2 The graphs</h2>
 <figure class="dia">
 <svg viewBox="0 0 940 288" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <line x1="30.0" y1="176.0" x2="280.0" y2="176.0" stroke="var(--muted)" stroke-width="1.3"/>
@@ -73,21 +55,7 @@
 <text x="470.0" y="263.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">categorical.</text>
 </svg>
 <figcaption>The three graphs of a frequency distribution.</figcaption></figure>
-
-
-<table class="t">
-<tr><th>Graph</th><th>Built from</th><th>Used for</th><th>Distinguishing feature</th></tr>
-<tr><td><b>Bar diagram</b></td><td>Categories on X, frequency on Y</td><td>Nominal or ordinal data</td><td>Bars have <b>gaps</b> between them, because the categories are discrete</td></tr>
-<tr><td><b>Histogram</b></td><td>Class intervals on X, frequency on Y</td><td>Continuous, grouped data</td><td>Bars <b>touch</b>, because the variable is continuous. Area is proportional to frequency</td></tr>
-<tr><td><b>Frequency polygon</b></td><td>Midpoints joined by straight lines</td><td>Comparing two or more distributions on one axis</td><td>Anchored to the baseline at both ends; area under it equals the histogram's area</td></tr>
-<tr><td><b>Frequency curve</b></td><td>A smoothed frequency polygon</td><td>Showing the underlying shape</td><td>Smooth, no corners; the theoretical limit as N &rarr; &infin; and i &rarr; 0</td></tr>
-<tr><td><b>Ogive (cumulative frequency curve)</b></td><td>Cumulative frequency plotted at the <i>upper real limit</i></td><td>Reading percentiles and the median straight off the graph</td><td>Always S-shaped and never decreasing. The score at 50% cumulative frequency is the median</td></tr>
-<tr><td><b>Pie chart</b></td><td>Proportions as sectors of a circle</td><td>Parts of a single whole, nominal data</td><td>Each 1% = 3.6&deg;</td></tr>
-<tr><td><b>Stem-and-leaf plot</b> (Tukey)</td><td>Leading digits as stems, trailing as leaves</td><td>Small datasets</td><td>Shows the shape <i>and</i> preserves every original value</td></tr>
-<tr><td><b>Box plot</b> (Tukey)</td><td>Five-number summary</td><td>Comparing groups, spotting outliers and skew</td><td>Built entirely from ranks, so extreme scores cannot distort it</td></tr>
-<tr><td><b>Scatterplot / scattergram</b></td><td>Paired X and Y values as points</td><td>Correlation and regression</td><td>The only honest way to see a relationship before computing r</td></tr>
-</table>
-
+<div class="bx s"><p class="bh">Each graph and its job</p><table class="bt wide"><thead><tr><th>Graph</th><th>Built from</th><th>Used for</th><th>Distinguishing feature</th></tr></thead><tbody><tr><td data-h="Graph"><strong>Bar diagram</strong></td><td data-h="Built from">Categories on X, frequency on Y</td><td data-h="Used for">Nominal or ordinal data</td><td data-h="Distinguishing feature">Bars have <strong>gaps</strong> between them, because the categories are discrete</td></tr><tr><td data-h="Graph"><strong>Histogram</strong></td><td data-h="Built from">Class intervals on X, frequency on Y</td><td data-h="Used for">Continuous, grouped data</td><td data-h="Distinguishing feature">Bars <strong>touch</strong>, because the variable is continuous. Area is proportional to frequency</td></tr><tr><td data-h="Graph"><strong>Frequency polygon</strong></td><td data-h="Built from">Midpoints joined by straight lines</td><td data-h="Used for">Comparing two or more distributions on one axis</td><td data-h="Distinguishing feature">Anchored to the baseline at both ends; area under it equals the histogram's area</td></tr><tr><td data-h="Graph"><strong>Frequency curve</strong></td><td data-h="Built from">A smoothed frequency polygon</td><td data-h="Used for">Showing the underlying shape</td><td data-h="Distinguishing feature">Smooth, no corners; the theoretical limit as N → ∞ and i → 0</td></tr><tr><td data-h="Graph"><strong>Ogive (cumulative frequency curve)</strong></td><td data-h="Built from">Cumulative frequency plotted at the <em>upper real limit</em></td><td data-h="Used for">Reading percentiles and the median straight off the graph</td><td data-h="Distinguishing feature">Always S-shaped and never decreasing. The score at 50% cumulative frequency is the median</td></tr><tr><td data-h="Graph"><strong>Pie chart</strong></td><td data-h="Built from">Proportions as sectors of a circle</td><td data-h="Used for">Parts of a single whole, nominal data</td><td data-h="Distinguishing feature">Each 1% = 3.6°</td></tr><tr><td data-h="Graph"><strong>Stem-and-leaf plot</strong> (Tukey)</td><td data-h="Built from">Leading digits as stems, trailing as leaves</td><td data-h="Used for">Small datasets</td><td data-h="Distinguishing feature">Shows the shape <em>and</em> preserves every original value</td></tr><tr><td data-h="Graph"><strong>Box plot</strong> (Tukey)</td><td data-h="Built from">Five-number summary</td><td data-h="Used for">Comparing groups, spotting outliers and skew</td><td data-h="Distinguishing feature">Built entirely from ranks, so extreme scores cannot distort it</td></tr><tr><td data-h="Graph"><strong>Scatterplot / scattergram</strong></td><td data-h="Built from">Paired X and Y values as points</td><td data-h="Used for">Correlation and regression</td><td data-h="Distinguishing feature">The only honest way to see a relationship before computing r</td></tr></tbody></table></div>
 <figure class="dia">
 <svg viewBox="0 0 760 280" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <rect x="297.4" y="87.0" width="146.4" height="46" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="1.8" rx="3"/>
@@ -120,7 +88,6 @@
 <text x="395.0" y="249.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">it is paired with the median, not the mean.</text>
 </svg>
 <figcaption>Box plot (John Tukey, 1977): the five-number summary drawn.</figcaption></figure>
-
-
-<div class="rule"><b>Reading a box plot for skew:</b> if the median line sits nearer the bottom of the box and the upper whisker is longer, the distribution is positively skewed. Nearer the top with a longer lower whisker means negative skew. A centred median with equal whiskers means symmetry.</div>
+<div class="bx b k1"><p class="bh">Reading a box plot for skew</p><ul><li>If the median line sits nearer the bottom of the box and the upper whisker is longer, the distribution is positively skewed.</li><li>Nearer the top with a longer lower whisker means negative skew.</li><li>A centred median with equal whiskers means symmetry.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Pick the picture by the data: separate categories get bars with gaps, a continuous score gets touching bars. In a box plot, the longer tail shows which way a few unusual clients are stretching the group.</li></ul></div>
 </div>

@@ -1,8 +1,6 @@
-<div class="nfe-article nb">
-<h3>13.1 Simple linear regression</h3>
-
-<p>Correlation asks <i>how strongly</i> two variables go together. Regression asks a different question: <i>given X, what is my best prediction of Y?</i> It fits a straight line through the scatterplot and uses it to predict.</p>
-
+<div class="bxs nb">
+<h2 id="131-simple-linear-regression">13.1 Simple linear regression</h2>
+<div class="bx c k1"><p class="bh">What regression adds to correlation</p><ul><li>Correlation asks <em>how strongly</em> two variables go together.</li><li>Regression asks a different question: <em>given X, what is my best prediction of Y?</em> It fits a straight line through the scatterplot and uses it to predict.</li></ul></div>
 <figure class="dia">
 <svg viewBox="-13 0 983 330" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <line x1="70.0" y1="270.0" x2="550.0" y2="270.0" stroke="var(--muted)" stroke-width="1.4"/>
@@ -76,40 +74,19 @@
 <text x="590.0" y="231.0" font-size="11.5" fill="var(--muted)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Two lines exist: Y on X and X on Y. They coincide only if r = &#177;1.</text>
 <text x="590.0" y="32.0" font-size="13" fill="var(--accent)" text-anchor="start" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Simple linear regression</text>
 </svg>
-<figcaption>Least-squares regression. The orange verticals are the residuals the method minimises ,  vertical, not perpendicular.</figcaption></figure>
-
-
-<div class="rule"><b>The regression equation.</b> <b>Y&#770; = a + bX</b>, where Y&#770; (Y-hat) is the predicted score, <b>b</b> is the slope or regression coefficient (the change in Y per one-unit change in X), and <b>a</b> is the intercept (the predicted Y when X = 0).<br><br>
-<b>b = r (s<sub>Y</sub> / s<sub>X</sub>)</b> &nbsp;·&nbsp; <b>a = M<sub>Y</sub> &minus; b M<sub>X</sub></b><br>
-In standardised (z) form the intercept vanishes and the slope <i>is</i> the correlation: <b>z<sub>Y</sub>&#770; = r &middot; z<sub>X</sub></b>.</div>
-
-<h4>The least squares criterion</h4>
-<p>The line is chosen so that the sum of the <b>squared vertical distances</b> from each point to the line, &Sigma;(Y &minus; Y&#770;)&sup2;, is as small as possible. Those vertical distances are the <b>residuals</b> or errors of prediction. Note that they are vertical, not perpendicular, and that this is exactly the same least-squares logic that made the mean the balance point in section 3.</p>
-
-<h4>Worked example</h4>
-<p>Using the study-hours data from 12.2: r = .995, s<sub>X</sub> = 3.16, s<sub>Y</sub> = 2.70, M<sub>X</sub> = 6, M<sub>Y</sub> = 7.4.<br>
-b = .995(2.70/3.16) = <b>0.85</b>. a = 7.4 &minus; 0.85(6) = <b>2.30</b>.<br>
-So Y&#770; = 2.30 + 0.85X. A student studying 7 hours is predicted to score 2.30 + 5.95 = <b>8.25</b>.</p>
-
-<div class="rule"><b>Standard error of estimate.</b> <b>S<sub>Y.X</sub> = s<sub>Y</sub>&radic;(1 &minus; r&sup2;)</b> is the standard deviation of the residuals: the typical size of a prediction error, in the units of Y. When r = 0 it equals s<sub>Y</sub> (you predict the mean and do no better than chance); when r = &plusmn;1 it is zero (perfect prediction). It is the single most useful number for saying how good a regression actually is.</div>
-
-<h4>Facts about the regression line worth memorising</h4>
-<ul class="tight">
-  <li>The line <b>always passes through the point (M<sub>X</sub>, M<sub>Y</sub>)</b>.</li>
-  <li>There are <b>two</b> regression lines: Y on X (for predicting Y) and X on Y (for predicting X). They coincide only when r = &plusmn;1 and are perpendicular when r = 0. <b>r is the geometric mean of the two slopes:</b> r = &radic;(b<sub>YX</sub> &middot; b<sub>XY</sub>).</li>
-  <li>The residuals sum to zero and are uncorrelated with X.</li>
-  <li><b>Regression towards the mean</b> (Francis Galton's original discovery): unless r = 1, extreme scores on X are followed by less extreme predicted scores on Y. This is a statistical necessity, not a psychological finding, and it is the reason uncontrolled pre-post designs appear to show improvement in the most severe cases. Naming regression to the mean as a threat to internal validity is worth a mark on its own.</li>
-</ul>
-
-<h3>13.2 Assumptions of regression (the LINE acronym)</h3>
-<table class="t">
-<tr><th></th><th>Assumption</th><th>Check</th><th>If violated</th></tr>
-<tr><td><b>L</b></td><td><b>Linearity</b> of the X&#8211;Y relation</td><td>Scatterplot; residuals vs fitted plot</td><td>Transform, or add polynomial terms</td></tr>
-<tr><td><b>I</b></td><td><b>Independence</b> of residuals</td><td><b>Durbin&#8211;Watson</b> statistic (about 2.0 is fine, under 1 or over 3 is a problem)</td><td>Time-series or multilevel models</td></tr>
-<tr><td><b>N</b></td><td><b>Normality</b> of residuals</td><td>Histogram or Q&#8211;Q plot of residuals</td><td>Transform; large n gives robustness</td></tr>
-<tr><td><b>E</b></td><td><b>Equal variance</b> of residuals (homoscedasticity)</td><td>Residual plot: an even band, not a fan</td><td>Transform Y, or use robust standard errors / weighted least squares</td></tr>
-</table>
-
+<figcaption>Least-squares regression. The orange verticals are the residuals the method minimises , vertical, not perpendicular.</figcaption></figure>
+<div class="bx b"><p class="bh">The regression equation</p><p class="fm"><strong>Ŷ = a + bX</strong></p><ul><li>Where Ŷ (Y-hat) is the predicted score, <strong>b</strong> is the slope or regression coefficient (the change in Y per one-unit change in X), and <strong>a</strong> is the intercept (the predicted Y when X = 0).</li></ul><p class="fm"><strong>b = r (s<sub>Y</sub> / s<sub>X</sub>)</strong></p><p class="fm"><strong>a = M<sub>Y</sub> − b M<sub>X</sub></strong></p><ul><li>In standardised (z) form the intercept vanishes and the slope <em>is</em> the correlation:</li></ul><p class="fm"><strong>z<sub>Y</sub>̂ = r · z<sub>X</sub></strong></p></div>
+<h3 id="the-least-squares-criterion">The least squares criterion</h3>
+<div class="bx c k1"><p class="bh">The least squares idea</p><ul><li>The line is chosen so that the sum of the <strong>squared vertical distances</strong> from each point to the line, Σ(Y − Ŷ)², is as small as possible.</li><li>Those vertical distances are the <strong>residuals</strong> or errors of prediction.</li><li>Note that they are vertical, not perpendicular, and that this is exactly the same least-squares logic that made the mean the balance point in section 3.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Regression draws the line that misses the points by as little as possible overall. It turns a client's score on one measure into a best guess on another, never a certainty.</li></ul></div>
+<h3 id="worked-example">Worked example</h3>
+<div class="bx h k1"><p class="bh">Predicting a score from study hours</p><ol><li>Using the study-hours data from 12.2: r = .995, s<sub>X</sub> = 3.16, s<sub>Y</sub> = 2.70, M<sub>X</sub> = 6, M<sub>Y</sub> = 7.4.</li><li>b = .995(2.70/3.16) = <strong>0.85</strong>.</li><li>a = 7.4 − 0.85(6) = <strong>2.30</strong>.</li><li>So Ŷ = 2.30 + 0.85X.</li><li>A student studying 7 hours is predicted to score 2.30 + 5.95 = <strong>8.25</strong>.</li></ol></div>
+<div class="bx b"><p class="bh">Standard error of estimate</p><p class="fm"><strong>S<sub>Y.X</sub> = s<sub>Y</sub>√(1 − r²)</strong></p><ul><li>This is the standard deviation of the residuals: the typical size of a prediction error, in the units of Y.</li><li>When r = 0 it equals s<sub>Y</sub> (you predict the mean and do no better than chance); when r = ±1 it is zero (perfect prediction).</li><li>It is the single most useful number for saying how good a regression actually is.</li></ul></div>
+<h3 id="facts-about-the-regression-line-worth-memorising">Facts about the regression line worth memorising</h3>
+<div class="bx s"><p class="bh">Properties of the line</p><ul><li>The line <strong>always passes through the point (M<sub>X</sub>, M<sub>Y</sub>)</strong>.</li><li>There are <strong>two</strong> regression lines: Y on X (for predicting Y) and X on Y (for predicting X).</li><li>They coincide only when r = ±1 and are perpendicular when r = 0.</li><li><strong>r is the geometric mean of the two slopes:</strong> r = √(b<sub>YX</sub> · b<sub>XY</sub>).</li><li>The residuals sum to zero and are uncorrelated with X.</li><li><strong>Regression towards the mean</strong> (Francis Galton's original discovery): unless r = 1, extreme scores on X are followed by less extreme predicted scores on Y.</li><li>This is a statistical necessity, not a psychological finding, and it is the reason uncontrolled pre-post designs appear to show improvement in the most severe cases.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Very extreme scorers tend to look less extreme next time, even with no treatment. A group picked for being very unwell may seem to improve on their own.</li></ul></div>
+<h2 id="132-assumptions-of-regression-the-line-acronym">13.2 Assumptions of regression (the LINE acronym)</h2>
+<div class="bx s"><p class="bh">L, I, N and E</p><table class="bt wide k1"><thead><tr><th></th><th>Assumption</th><th>Check</th><th>If violated</th></tr></thead><tbody><tr><td data-h=""><strong>L</strong></td><td data-h="Assumption"><strong>Linearity</strong> of the X-Y relation</td><td data-h="Check">Scatterplot; residuals vs fitted plot</td><td data-h="If violated">Transform, or add polynomial terms</td></tr><tr><td data-h=""><strong>I</strong></td><td data-h="Assumption"><strong>Independence</strong> of residuals</td><td data-h="Check"><strong>Durbin-Watson</strong> statistic (about 2.0 is fine, under 1 or over 3 is a problem)</td><td data-h="If violated">Time-series or multilevel models</td></tr><tr><td data-h=""><strong>N</strong></td><td data-h="Assumption"><strong>Normality</strong> of residuals</td><td data-h="Check">Histogram or Q-Q plot of residuals</td><td data-h="If violated">Transform; large n gives robustness</td></tr><tr><td data-h=""><strong>E</strong></td><td data-h="Assumption"><strong>Equal variance</strong> of residuals (homoscedasticity)</td><td data-h="Check">Residual plot: an even band, not a fan</td><td data-h="If violated">Transform Y, or use robust standard errors / weighted least squares</td></tr></tbody></table></div>
 <figure class="dia">
 <svg viewBox="0 0 900 250" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <rect x="40" y="26" width="235" height="140" fill="none" stroke="var(--border)" stroke-width="1"/>
@@ -283,33 +260,15 @@ So Y&#770; = 2.30 + 0.85X. A student studying 7 hours is predicted to score 2.30
 <text x="450.0" y="238.0" font-size="11" fill="var(--muted)" text-anchor="middle" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Residuals (Y &#8722; Y&#770;) plotted against predicted Y. A shapeless even band is what you want; any pattern means an assumption is broken.</text>
 </svg>
 <figcaption>Reading a residual plot: the homoscedasticity check.</figcaption></figure>
-
-
-<h3>13.3 Multiple regression</h3>
-
-<p><b>Y&#770; = a + b&#8321;X&#8321; + b&#8322;X&#8322; + &hellip; + b<sub>k</sub>X<sub>k</sub></b>. Two or more predictors, one continuous criterion.</p>
-
-<table class="t">
-<tr><th>Statistic</th><th>Meaning</th></tr>
-<tr><td><b>R (multiple correlation)</b></td><td>The correlation between the observed Y and the predicted Y&#770;. Always positive, ranges 0 to 1</td></tr>
-<tr><td><b>R&sup2; (coefficient of multiple determination)</b></td><td>The proportion of variance in Y explained by <b>all</b> the predictors together</td></tr>
-<tr><td><b>Adjusted R&sup2;</b></td><td>R&sup2; penalised for the number of predictors and the sample size. Always &le; R&sup2;. <b>Report this one</b>, because R&sup2; mechanically rises every time you add any predictor, even a useless one</td></tr>
-<tr><td><b>b (unstandardised coefficient)</b></td><td>The change in Y per one-unit change in that X, holding the others constant. In the original units, so it cannot be compared across predictors</td></tr>
-<tr><td><b>&beta; (beta weight, standardised coefficient)</b></td><td>The same thing in z-score units. <b>These are comparable across predictors</b>, so the largest |&beta;| identifies the strongest unique predictor</td></tr>
-<tr><td><b>sr&sup2; (squared semi-partial)</b></td><td>The unique proportion of Y's variance that this predictor explains and no other does. The honest measure of a predictor's contribution</td></tr>
-<tr><td><b>F test of the model</b></td><td>Tests whether R&sup2; differs from zero overall. Individual predictors are tested by t</td></tr>
-</table>
-
-<h4>Methods of entry</h4>
-<table class="t">
-<tr><th>Method</th><th>How it works</th><th>Use when</th></tr>
-<tr><td><b>Simultaneous / enter / standard</b></td><td>All predictors entered at once; each is evaluated for its unique contribution</td><td>No theoretical ordering; the default and safest choice</td></tr>
-<tr><td><b>Hierarchical / blockwise</b></td><td>Predictors entered in blocks in an order the <b>researcher</b> chooses, with the change in R&sup2; (&Delta;R&sup2;) tested at each step</td><td><b>Theory-driven</b>: enter demographics first, then the variable of real interest, to show it predicts over and above them. The preferred method in psychology</td></tr>
-<tr><td><b>Stepwise (forward, backward, or both)</b></td><td>The <b>software</b> selects predictors by statistical criteria alone</td><td><b>Discouraged.</b> It capitalises on chance, is unstable across samples, and produces results that rarely replicate. Purely exploratory use only</td></tr>
-</table>
-
-<h3>13.4 Multicollinearity</h3>
-
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Check the leftovers, not just the line. If the errors fan out, bend or follow each other in time, the line's own error figures cannot be trusted.</li></ul></div>
+<h2 id="133-multiple-regression">13.3 Multiple regression</h2>
+<div class="bx c k1"><p class="bh">Several predictors, one outcome</p><p class="fm"><strong>Ŷ = a + b₁X₁ + b₂X₂ + … + b<sub>k</sub>X<sub>k</sub></strong></p><ul><li>Two or more predictors, one continuous criterion.</li></ul></div>
+<div class="bx s"><p class="bh">The statistics it reports</p><table class="bt"><thead><tr><th>Statistic</th><th>Meaning</th></tr></thead><tbody><tr><td data-h="Statistic"><strong>R (multiple correlation)</strong></td><td data-h="Meaning">The correlation between the observed Y and the predicted Ŷ. Always positive, ranges 0 to 1</td></tr><tr><td data-h="Statistic"><strong>R² (coefficient of multiple determination)</strong></td><td data-h="Meaning">The proportion of variance in Y explained by <strong>all</strong> the predictors together</td></tr><tr><td data-h="Statistic"><strong>Adjusted R²</strong></td><td data-h="Meaning">R² penalised for the number of predictors and the sample size. Always ≤ R². <strong>Report this one</strong>, because R² mechanically rises every time you add any predictor, even a useless one</td></tr><tr><td data-h="Statistic"><strong>b (unstandardised coefficient)</strong></td><td data-h="Meaning">The change in Y per one-unit change in that X, holding the others constant. In the original units, so it cannot be compared across predictors</td></tr><tr><td data-h="Statistic"><strong>β (beta weight, standardised coefficient)</strong></td><td data-h="Meaning">The same thing in z-score units. <strong>These are comparable across predictors</strong>, so the largest |β| identifies the strongest unique predictor</td></tr><tr><td data-h="Statistic"><strong>sr² (squared semi-partial)</strong></td><td data-h="Meaning">The unique proportion of Y's variance that this predictor explains and no other does. The honest measure of a predictor's contribution</td></tr><tr><td data-h="Statistic"><strong>F test of the model</strong></td><td data-h="Meaning">Tests whether R² differs from zero overall. Individual predictors are tested by t</td></tr></tbody></table></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Multiple regression asks what each predictor adds once the others are already counted. Adjusted R² stops you feeling pleased just for adding more variables.</li></ul></div>
+<h3 id="methods-of-entry">Methods of entry</h3>
+<div class="bx h"><p class="bh">Three ways to enter predictors</p><table class="bt wide k1"><thead><tr><th>Method</th><th>How it works</th><th>Use when</th></tr></thead><tbody><tr><td data-h="Method"><strong>Simultaneous / enter / standard</strong></td><td data-h="How it works">All predictors entered at once; each is evaluated for its unique contribution</td><td data-h="Use when">No theoretical ordering; the default and safest choice</td></tr><tr><td data-h="Method"><strong>Hierarchical / blockwise</strong></td><td data-h="How it works">Predictors entered in blocks in an order the <strong>researcher</strong> chooses, with the change in R² (ΔR²) tested at each step</td><td data-h="Use when"><strong>Theory-driven</strong>: enter demographics first, then the variable of real interest, to show it predicts over and above them. The preferred method in psychology</td></tr><tr><td data-h="Method"><strong>Stepwise (forward, backward, or both)</strong></td><td data-h="How it works">The <strong>software</strong> selects predictors by statistical criteria alone</td><td data-h="Use when"><strong>Discouraged.</strong> It capitalises on chance, is unstable across samples, and produces results that rarely replicate. Purely exploratory use only</td></tr></tbody></table></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Let theory decide the order of entry. Software that picks predictors by itself can latch on to flukes in one sample.</li></ul></div>
+<h2 id="134-multicollinearity">13.4 Multicollinearity</h2>
 <figure class="dia">
 <svg viewBox="0 0 1081 268" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <circle cx="130" cy="80" r="52" fill="var(--accent)" fill-opacity="0.13" stroke="var(--accent)" stroke-width="1.7"/>
@@ -338,21 +297,12 @@ So Y&#770; = 2.30 + 0.85X. A student studying 7 hours is predicted to score 2.30
 <text x="640.0" y="187.0" font-size="11.3" fill="var(--text)" text-anchor="start" font-weight="normal" font-family="var(--sans),system-ui,sans-serif">Fix it: drop one, combine them into a composite, or use ridge/PCA regression.</text>
 </svg>
 <figcaption>Multicollinearity in multiple regression.</figcaption></figure>
-
-
-<p><b>Definition:</b> predictors that are highly correlated with each other, so they carry largely the same information.</p>
-
-<ul class="tight">
-  <li><b>Consequences:</b> R&sup2; stays high, but the individual b and &beta; weights become unstable, their standard errors inflate, real predictors test non-significant, and coefficients can flip sign between samples. You lose the ability to say <i>which</i> predictor matters.</li>
-  <li><b>Detection:</b> <b>VIF (variance inflation factor) above 10</b> (strict: above 5); <b>tolerance</b> (= 1/VIF) <b>below .10</b>; bivariate r above .80 between predictors; a condition index above 30. <b>Singularity</b> is the extreme case, where one predictor is a perfect linear combination of others (for example, entering all subscales <i>and</i> the total score).</li>
-  <li><b>Remedies:</b> drop one of the pair, combine them into a composite or factor score, centre the variables when the collinearity comes from interaction terms, or use ridge regression or principal-components regression.</li>
-  <li><b>Suppressor variable:</b> a predictor that correlates near zero with Y but nevertheless <b>increases</b> R&sup2; by removing irrelevant variance from another predictor. Counter-intuitive, and a favourite distractor.</li>
-</ul>
-
-<div class="rule"><b>Sample size rules of thumb for multiple regression:</b> Tabachnick and Fidell suggest <b>N &ge; 50 + 8k</b> for testing the overall model and <b>N &ge; 104 + k</b> for testing individual predictors, where k is the number of predictors. A cruder and very quotable rule is <b>at least 10 to 15 cases per predictor</b>.</div>
-
-<h3>13.5 Logistic regression</h3>
-
+<div class="bx c k1"><p class="bh">Definition of multicollinearity</p><ul><li>Predictors that are highly correlated with each other, so they carry largely the same information.</li><li><strong>Consequences:</strong> R² stays high, but the individual b and β weights become unstable, their standard errors inflate, real predictors test non-significant, and coefficients can flip sign between samples.</li><li>You lose the ability to say <em>which</em> predictor matters.</li></ul></div>
+<div class="bx b k1"><p class="bh">Detection</p><ul><li><strong>VIF (variance inflation factor) above 10</strong> (strict: above 5).</li><li><strong>Tolerance</strong> (= 1/VIF) <strong>below .10</strong>.</li><li>Bivariate r above .80 between predictors.</li><li>A condition index above 30.</li></ul></div>
+<div class="bx t"><p class="bh">Singularity, remedies and suppressors</p><ul><li><strong>Singularity</strong> is the extreme case, where one predictor is a perfect linear combination of others (for example, entering all subscales <em>and</em> the total score).</li><li><strong>Remedies:</strong> drop one of the pair, combine them into a composite or factor score, centre the variables when the collinearity comes from interaction terms, or use ridge regression or principal-components regression.</li><li><strong>Suppressor variable:</strong> a predictor that correlates near zero with Y but nevertheless <strong>increases</strong> R² by removing irrelevant variance from another predictor.</li><li>Counter-intuitive.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Two predictors that say nearly the same thing fight over the credit. The model as a whole may predict well while neither one looks important.</li></ul></div>
+<div class="bx b k1"><p class="bh">Sample size rules of thumb: multiple regression</p><ul><li>Tabachnick and Fidell suggest <strong>N ≥ 50 + 8k</strong> for testing the overall model and <strong>N ≥ 104 + k</strong> for testing individual predictors, where k is the number of predictors.</li><li>A cruder and very quotable rule is <strong>at least 10 to 15 cases per predictor</strong>.</li></ul></div>
+<h2 id="135-logistic-regression">13.5 Logistic regression</h2>
 <figure class="dia">
 <svg viewBox="0 0 874 300" width="100%" preserveAspectRatio="xMidYMid meet" role="img" xmlns="http://www.w3.org/2000/svg">
 <line x1="80.0" y1="230.0" x2="520.0" y2="230.0" stroke="var(--muted)" stroke-width="1.4"/>
@@ -378,38 +328,13 @@ So Y&#770; = 2.30 + 0.85X. A student studying 7 hours is predicted to score 2.30
 <text x="566.0" y="32.0" font-size="12.5" fill="var(--accent)" text-anchor="start" font-weight="700" font-family="var(--sans),system-ui,sans-serif">Logistic regression</text>
 </svg>
 <figcaption>Why a binary outcome needs a logistic curve, not a straight line.</figcaption></figure>
-
-
-<p><b>Used when the dependent variable is categorical</b>, most often binary (relapsed / did not relapse, admitted / not admitted). Ordinary regression cannot be used because it would predict impossible values below 0 and above 1, and because the residuals could not possibly be normal or homoscedastic.</p>
-
-<div class="rule"><b>The chain of transformations.</b><br>
-Probability P &rarr; <b>odds</b> = P / (1 &minus; P) &rarr; <b>logit</b> = ln(odds), which is unbounded and can be modelled linearly:<br>
-<b>ln[P / (1 &minus; P)] = a + b&#8321;X&#8321; + b&#8322;X&#8322; + &hellip;</b><br>
-Exponentiating a coefficient gives the <b>odds ratio</b>: <b>OR = e<sup>b</sup></b>, printed by SPSS as Exp(B). OR &gt; 1 means the predictor raises the odds of the outcome, OR &lt; 1 lowers them, OR = 1 means no effect.</div>
-
-<table class="t">
-<tr><th>Feature</th><th>Linear (OLS) regression</th><th>Logistic regression</th></tr>
-<tr><td>DV</td><td>Continuous</td><td>Categorical (binary, or multinomial / ordinal)</td></tr>
-<tr><td>Estimation</td><td><b>Ordinary least squares</b></td><td><b>Maximum likelihood</b></td></tr>
-<tr><td>Coefficient test</td><td>t test</td><td><b>Wald statistic</b> (or the likelihood-ratio test, which is better with small n)</td></tr>
-<tr><td>Model fit</td><td>R&sup2;, F test</td><td>&minus;2 log likelihood, <b>Cox &amp; Snell R&sup2;</b>, <b>Nagelkerke R&sup2;</b> (a "pseudo R&sup2;" rescaled to reach 1.0), classification accuracy table</td></tr>
-<tr><td>Goodness of fit test</td><td>&#8211;</td><td><b>Hosmer&#8211;Lemeshow</b>: a <b>non-significant</b> result means good fit</td></tr>
-<tr><td>Assumptions</td><td>Linearity, normality, homoscedasticity of residuals</td><td>No normality or homoscedasticity required. Needs a linear relation between predictors and the <b>logit</b>, independence, no multicollinearity, and a decent number of cases per predictor (at least 10 in the smaller outcome category)</td></tr>
-</table>
-
-<div class="focus"><b>Where you meet it clinically:</b> predicting diagnosis from symptom scores, predicting dropout from therapy, predicting readmission, predicting suicide attempt from risk factors. Logistic regression has largely replaced discriminant function analysis for these problems, because it makes far weaker distributional assumptions and its odds ratios are directly interpretable to clinicians.</div>
-
-<h3>13.6 The rest of the multivariate family, in one glance</h3>
-<table class="t">
-<tr><th>Technique</th><th>Question</th></tr>
-<tr><td><b>Discriminant function analysis</b></td><td>Which combination of continuous variables best predicts membership of known groups? (MANOVA reversed)</td></tr>
-<tr><td><b>Canonical correlation</b></td><td>What is the relationship between a <b>set</b> of predictors and a <b>set</b> of criteria? The most general of the linear models</td></tr>
-<tr><td><b>Path analysis</b></td><td>Does this specified pattern of directional relationships among measured variables fit the data?</td></tr>
-<tr><td><b>Structural equation modelling (SEM)</b></td><td>Path analysis with <b>latent</b> (unmeasured) variables. Combines a measurement model (confirmatory factor analysis) with a structural model</td></tr>
-<tr><td><b>Multilevel / hierarchical linear modelling</b></td><td>How do you analyse data that is nested (pupils within classes, patients within therapists) and therefore not independent?</td></tr>
-<tr><td><b>Cluster analysis</b></td><td>Do the <b>cases</b> fall into natural groups? (Factor analysis groups variables; cluster analysis groups people)</td></tr>
-<tr><td><b>Survival analysis / Cox regression</b></td><td>How long until an event occurs, and what predicts the timing? Handles censored data (people who never relapse during the study)</td></tr>
-</table>
-
-<div class="recap">Recap of sections 12 and 13: a correlation is a standardised covariance running from &minus;1 to +1, whose sign is direction and absolute value is strength, and whose square is shared variance. Pearson's r needs interval data, linearity, bivariate normality and homoscedasticity, and it is distorted by curvilinearity, outliers, restriction of range, pooled subgroups and unreliability. Choose the coefficient by the scales: Spearman for ranks, point-biserial for a real dichotomy, biserial for an artificial one, phi for two real dichotomies, tetrachoric for two artificial ones, Cram&eacute;r's V for nominal tables. Partial correlation removes a third variable from both X and Y, semi-partial from X only, and sr&sup2; is a predictor's unique contribution. Regression fits Y&#770; = a + bX by least squares, where b = r(s<sub>Y</sub>/s<sub>X</sub>), the residual SD is the standard error of estimate, and the line always passes through the two means. Multiple regression adds predictors, reports adjusted R&sup2; and comparable beta weights, prefers hierarchical over stepwise entry, and is undermined by multicollinearity (VIF over 10). Logistic regression models a categorical outcome through the logit, estimates by maximum likelihood, and reports odds ratios.</div>
+<div class="bx c k1"><p class="bh">When the outcome is categorical</p><ul><li><strong>Used when the dependent variable is categorical</strong>, most often binary (relapsed / did not relapse, admitted / not admitted).</li><li>Ordinary regression cannot be used because it would predict impossible values below 0 and above 1, and because the residuals could not possibly be normal or homoscedastic.</li></ul></div>
+<div class="bx h"><p class="bh">From probability to odds to logit</p><ul><li><strong>The chain of transformations:</strong> probability P → <strong>odds</strong> = P / (1 − P) → <strong>logit</strong> = ln(odds).</li><li>The logit is unbounded and can be modelled linearly:</li></ul><p class="fm"><strong>ln[P / (1 − P)] = a + b₁X₁ + b₂X₂ + …</strong></p><ul><li>Exponentiating a coefficient gives the <strong>odds ratio</strong>, printed by SPSS as Exp(B):</li></ul><p class="fm"><strong>OR = e<sup>b</sup></strong></p><ul><li>OR &gt; 1 means the predictor raises the odds of the outcome, OR &lt; 1 lowers them, OR = 1 means no effect.</li></ul></div>
+<div class="bx s"><p class="bh">Linear against logistic</p><table class="bt wide"><thead><tr><th>Feature</th><th>Linear (OLS) regression</th><th>Logistic regression</th></tr></thead><tbody><tr><td data-h="Feature"><strong>DV</strong></td><td data-h="Linear (OLS) regression">Continuous</td><td data-h="Logistic regression">Categorical (binary, or multinomial / ordinal)</td></tr><tr><td data-h="Feature"><strong>Estimation</strong></td><td data-h="Linear (OLS) regression"><strong>Ordinary least squares</strong></td><td data-h="Logistic regression"><strong>Maximum likelihood</strong></td></tr><tr><td data-h="Feature"><strong>Coefficient test</strong></td><td data-h="Linear (OLS) regression">t test</td><td data-h="Logistic regression"><strong>Wald statistic</strong> (or the likelihood-ratio test, which is better with small n)</td></tr><tr><td data-h="Feature"><strong>Model fit</strong></td><td data-h="Linear (OLS) regression">R², F test</td><td data-h="Logistic regression">−2 log likelihood, <strong>Cox &amp; Snell R²</strong>, <strong>Nagelkerke R²</strong> (a "pseudo R²" rescaled to reach 1.0), classification accuracy table</td></tr><tr><td data-h="Feature"><strong>Goodness of fit test</strong></td><td data-h="Linear (OLS) regression">-</td><td data-h="Logistic regression"><strong>Hosmer-Lemeshow</strong>: a <strong>non-significant</strong> result means good fit</td></tr><tr><td data-h="Feature"><strong>Assumptions</strong></td><td data-h="Linear (OLS) regression">Linearity, normality, homoscedasticity of residuals</td><td data-h="Logistic regression">No normality or homoscedasticity required. Needs a linear relation between predictors and the <strong>logit</strong>, independence, no multicollinearity, and a decent number of cases per predictor (at least 10 in the smaller outcome category)</td></tr></tbody></table></div>
+<div class="bx i k1"><p class="bh">Where you meet it clinically</p><ul><li>Predicting diagnosis from symptom scores, predicting dropout from therapy, predicting readmission, predicting suicide attempt from risk factors.</li><li>Logistic regression has largely replaced discriminant function analysis for these problems, because it makes far weaker distributional assumptions and its odds ratios are directly interpretable to clinicians.</li></ul></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Use this when the answer is yes or no, such as relapsed or not. It reports how the odds change, which is not the same as how the probability changes.</li></ul></div>
+<h2 id="136-the-rest-of-the-multivariate-family-in-one-glance">13.6 The rest of the multivariate family, in one glance</h2>
+<div class="bx s"><p class="bh">Seven techniques and their questions</p><table class="bt"><thead><tr><th>Technique</th><th>Question</th></tr></thead><tbody><tr><td data-h="Technique"><strong>Discriminant function analysis</strong></td><td data-h="Question">Which combination of continuous variables best predicts membership of known groups? (MANOVA reversed)</td></tr><tr><td data-h="Technique"><strong>Canonical correlation</strong></td><td data-h="Question">What is the relationship between a <strong>set</strong> of predictors and a <strong>set</strong> of criteria? The most general of the linear models</td></tr><tr><td data-h="Technique"><strong>Path analysis</strong></td><td data-h="Question">Does this specified pattern of directional relationships among measured variables fit the data?</td></tr><tr><td data-h="Technique"><strong>Structural equation modelling (SEM)</strong></td><td data-h="Question">Path analysis with <strong>latent</strong> (unmeasured) variables. Combines a measurement model (confirmatory factor analysis) with a structural model</td></tr><tr><td data-h="Technique"><strong>Multilevel / hierarchical linear modelling</strong></td><td data-h="Question">How do you analyse data that is nested (pupils within classes, patients within therapists) and therefore not independent?</td></tr><tr><td data-h="Technique"><strong>Cluster analysis</strong></td><td data-h="Question">Do the <strong>cases</strong> fall into natural groups? (Factor analysis groups variables; cluster analysis groups people)</td></tr><tr><td data-h="Technique"><strong>Survival analysis / Cox regression</strong></td><td data-h="Question">How long until an event occurs, and what predicts the timing? Handles censored data (people who never relapse during the study)</td></tr></tbody></table></div>
+<div class="bx m k1"><p class="bh">In simple words</p><ul><li>Each of these answers its own shape of question. Name what you want to know first, such as groups of people or time until relapse, and the method follows.</li></ul></div>
+<div class="bx e"><p class="bh">Recap of sections 12 and 13</p><ul><li>A correlation is a standardised covariance running from −1 to +1, whose sign is direction and absolute value is strength, and whose square is shared variance.</li><li>Pearson's r needs interval data, linearity, bivariate normality and homoscedasticity, and it is distorted by curvilinearity, outliers, restriction of range, pooled subgroups and unreliability.</li><li>Choose the coefficient by the scales: Spearman for ranks, point-biserial for a real dichotomy, biserial for an artificial one, phi for two real dichotomies, tetrachoric for two artificial ones, Cramér's V for nominal tables.</li><li>Partial correlation removes a third variable from both X and Y, semi-partial from X only, and sr² is a predictor's unique contribution.</li><li>Regression fits Ŷ = a + bX by least squares, where b = r(s<sub>Y</sub>/s<sub>X</sub>), the residual SD is the standard error of estimate, and the line always passes through the two means.</li><li>Multiple regression adds predictors, reports adjusted R² and comparable beta weights, prefers hierarchical over stepwise entry, and is undermined by multicollinearity (VIF over 10).</li><li>Logistic regression models a categorical outcome through the logit, estimates by maximum likelihood, and reports odds ratios.</li></ul></div>
 </div>
