@@ -277,6 +277,49 @@ html[data-theme="dark"] .nb{--good:#6fcf8f;--bad:#f2867b;--c-why:#e8a85a;--c-fou
 .nb .pd-off a{display:none}
 .nb .pd-off figcaption{margin-top:0}
 .nb .pd-off figcaption::after{content:"This diagram loads the first time you open it with internet, then it stays offline.";display:block;margin-top:4px;color:var(--muted)}
+/* ---- our own notes in coloured boxes (28 Dec 2026, kit ~/sihan-fx/tbox): same colours as the Notes app ---- */
+.bxs{--cB:#1f6fd6;--cO:#b35f00;--cP:#7d3fc4;--cG:#1b8a43;--cR:#cc3b34;--cY:#6b6b72;--cT:#0b7f86;--cK:#c2347f;--cA:#8a6d00;--mix:6%;--band:13%;--edge:24%}
+html[data-theme="dark"] .bxs{--cB:#6cb2ff;--cO:#ffb04d;--cP:#c79bff;--cG:#5fd98a;--cR:#ff8a82;--cY:#b4b4bc;--cT:#4fd0d6;--cK:#ff8cc3;--cA:#e6c84a;--mix:9%;--band:20%;--edge:32%}
+.bxs .bx{--c:var(--cY);margin:0 0 16px;padding:14px 16px 15px;border-radius:14px;border:1px solid color-mix(in srgb,var(--c) var(--edge),transparent);
+  background:color-mix(in srgb,var(--c) var(--mix),transparent);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.bxs .c{--c:var(--cB)}.bxs .d{--c:var(--cO)}.bxs .s{--c:var(--cP)}.bxs .h{--c:var(--cG)}.bxs .x{--c:var(--cR)}.bxs .b{--c:var(--cT)}.bxs .t{--c:var(--cK)}.bxs .i{--c:var(--cA)}
+html .reader .bxs h4,html .openbook .art .bxs h4{font-size:1.1em;margin:1.5em 0 .7em;color:var(--ink-strong);break-after:avoid}
+.bxs .bx.e{background:none;border-style:dashed}
+.bxs .bx .bh{margin:-14px -16px 13px;padding:9px 16px;border-radius:13px 13px 0 0;background:color-mix(in srgb,var(--c) var(--band),transparent);font-family:var(--sans);font-weight:700;font-size:.94em;line-height:1.3;color:var(--c);break-after:avoid}
+.bxs .sh{margin:14px 0 6px;font-weight:700;line-height:1.4;color:var(--ink-strong);break-after:avoid}
+.bxs .bh+.sh{margin-top:0}
+.bxs .bx :is(ul,ol){margin:0;padding-left:20px}
+.bxs .bx li{margin:0 0 7px;line-height:1.5;break-inside:avoid}
+html .bxs.bxs.bxs li::marker{color:var(--c)!important}
+.bxs .bx :is(li,p){overflow-wrap:anywhere}
+.bxs .bx p{margin:0 0 8px;line-height:1.5}
+.bxs .bx>:last-child,.bxs .bx li:last-child{margin-bottom:0}
+.bxs .bx .rw{display:grid;grid-template-columns:min(50%,max(33%,var(--w,0em))) minmax(0,1fr);gap:4px 14px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--c) var(--edge),transparent);line-height:1.45;break-inside:avoid}
+.bxs .bx .rw>*{min-width:0;overflow-wrap:break-word}
+.bxs .bx .rw>:first-child{font-weight:700;color:var(--ink-strong)}
+.bxs .bx :is(.bh,.sh)+.rw{border-top:0;padding-top:0}
+.bxs .bx .rw:last-child,.bxs .bx .rw:has(+ul,+.sh,+p){padding-bottom:0}
+.bxs .bx .rw+:is(ul,.sh,p,table),.bxs .bx ul+:is(.rw,.flow,p){margin-top:14px}
+.bxs .bg,.bxs .pp{color:var(--muted);font-size:.86em}
+.bxs .pp{margin:-4px 0 14px;line-height:1.5}
+.bxs .bx:is(.m,.k1){break-inside:avoid}
+.bxs .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 20px}
+.bxs .key .bx{margin:0;break-inside:avoid}
+.bxs .key .bx p:not(.bh){font-size:.88em}
+.bxs .flow div{padding:8px 12px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);border-radius:10px;line-height:1.4;text-align:center;break-inside:avoid}
+.bxs .flow span{display:block;text-align:center;line-height:1.5;color:var(--muted);break-after:avoid}
+html .reader .bxs table.bt.bt,html .openbook .art .bxs table.bt.bt{display:table;table-layout:fixed;width:100%;margin:0 0 4px;font-size:.88em;line-height:1.45;overflow:visible;word-break:normal;overflow-wrap:break-word}
+.bxs .bx table.bt+*{margin-top:14px}html .bxs.bxs.bxs .bx :not(.bh)+table.bt.bt.bt.bt{margin-top:14px}
+.bxs .bt tr,.bxs .bt.k1{break-inside:avoid}
+html .bxs .bt.bt.bt :is(th,td){position:static;overflow-wrap:break-word;padding:8px 10px;text-align:left}
+html .bxs .bt.bt.bt th{text-transform:none;letter-spacing:0}
+@media(max-width:600px){ /* three columns or more: one card per row, each cell with its heading */
+  html .reader .bxs table.bt.wide.wide,.bxs .bt.wide :is(tbody,tr,td){display:block;width:auto}
+  .bxs .bt.wide thead{display:none}
+  html .bxs .bt.bt.wide td{border:0!important;padding:4px 12px}
+  .bxs .bt.wide tr{padding:7px 0}.bxs .bt.wide tr+tr{border-top:1px solid var(--hair,var(--line2))}
+  .bxs .bt.wide td:not(:first-child)::before{content:attr(data-h);display:block;font:600 12.5px/1.4 var(--sans);color:var(--muted)}
+}
 /* ---- the real CDDR text (import_cddr_text.py, wrapped in .cd): WHO's words, only laid out here ---- */
 .cd p,.cd li{overflow-wrap:anywhere}
 .cd .cd-row>span{min-width:0}

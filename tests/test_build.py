@@ -73,6 +73,11 @@ if (DOCS / "sw.js").exists():
     check("sw caches index.html", "index.html" in sw)
     check("sw has fetch handler", "addEventListener('fetch'" in sw)
 
+# our own notes in coloured boxes (kit ~/sihan-fx/tbox): every chapter of a finished book, each with its endings kept
+for book in ("fish-psychopathology",):
+    hs = [f.read_text() for f in (NOTES / book).glob("ch*.html")]
+    check(f"{book} is in boxes", len(hs) == EXPECT[book] and all(h.count('class="bx ') > 20 and all(f">{e}</h2>" in h for e in ("Key terms", "Traps and look-alikes", "Exam angles")) for h in hs))
+
 # the Pinel rewrite still covers every topic in Pinel's contents (scripts/pinel_coverage.py)
 sys.path.insert(0, str(ROOT / "scripts"))
 import pinel_coverage
