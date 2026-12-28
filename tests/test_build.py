@@ -74,7 +74,7 @@ if (DOCS / "sw.js").exists():
     check("sw has fetch handler", "addEventListener('fetch'" in sw)
 
 # our own notes in coloured boxes (kit ~/sihan-fx/tbox): every chapter of a finished book, each with its endings kept
-BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": 18}  # icd11-cddr so far: 4 to 21
+BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": EXPECT["icd11-cddr"]}
 for book, want in BOXED.items():
     hs = [f.read_text() for f in (NOTES / book).glob("ch*.html")]
     check(f"{book} is in boxes ({want} chapters)", len(hs) == want and all(h.count('class="bx ') > 20 and all(f">{e}</h2>" in h for e in ("Key terms", "Traps and look-alikes", "Exam angles")) for h in hs))
