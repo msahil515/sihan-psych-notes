@@ -21,7 +21,7 @@ A topic counts as covered when either
   (b) scripts/pinel_coverage_verified.json gives a passage for it and that
       passage really is in the chapter text (checked here, word for word).
 """
-import json, math, re, sys
+import html, json, math, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -102,12 +102,17 @@ def best_section(starts, line_of, topic):
 
 
 def chapter_file(ch, chapters):
-    return next(chapters.glob(f"ch{ch:02d}-*.md"))
+    return next(chapters.glob(f"ch{ch:02d}-*.*"))
 
 
 def chapter_body(ch, chapters):
     """Chapter text without the YAML front matter (its tags list is not coverage)."""
-    text = chapter_file(ch, chapters).read_text()
+    f = chapter_file(ch, chapters)
+    text = f.read_text()
+    if f.suffix == ".html":  # the coloured boxes: one block per line, sections as "## "
+        text = re.sub(r"<h2[^>]*>", "\n## ", text)
+        text = re.sub(r"</(?:h\d|p|li|t[dhr]|div|figcaption)>|<br>", "\n", text)
+        return html.unescape(re.sub(r"<[^>]+>", "", text))
     return text.split("---", 2)[2] if text.startswith("---") else text
 
 
