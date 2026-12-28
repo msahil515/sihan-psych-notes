@@ -513,7 +513,7 @@
     imprint(ctx, X0, 1160, hex(cream, 0.5));
     roundel(ctx, 664, 1092, 60, ed, peach, green);
   }; }
-  B["counselling-sharf"] = sharfCover("#1d5c41", "#07190f", "#123f2c", "#f7ecd8", "#ffb27a", "Concepts and Cases", "6th");
+  B["counselling-sharf"] = sharfCover("#1d5c41", "#07190f", "#123f2c", "#f7ecd8", "#ffb27a", "Concepts and Cases", "5th");
   // the real book: the same two circles on plum
   B["sharf-text"] = sharfCover("#5a2350", "#170713", "#3d1536", "#f7ecd8", "#7fd6c2", "The full text, word for word", "5th");
 
