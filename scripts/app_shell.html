@@ -780,14 +780,14 @@ body.pn-paged #reopen{display:none !important}
 .openbook{position:relative;z-index:2;flex:1;min-width:0;width:100%;height:100%;background:var(--panel);overflow:hidden}
 /* the article is a multi-column flow whose columns ARE the printed pages.
    The shell sets --pg-colw so exactly N columns sit across the frame (2 in a
-   landscape spread, 1 in a portrait page) and pages by sliding --pg-x. */
+   landscape spread, 1 in a portrait page) and pages by moving it sideways. */
 .openbook .art{box-sizing:border-box;height:100%;width:100%;max-width:none;margin:0;
   padding:var(--pg-pv,3rem) var(--pg-ph,2.4rem);
   font-family:var(--serif);font-size:var(--pn-fs,18px);line-height:1.78;color:var(--ink);
   column-width:var(--pg-colw,18rem);-webkit-column-width:var(--pg-colw,18rem);
   column-gap:var(--pg-gap,5rem);-webkit-column-gap:var(--pg-gap,5rem);
   column-fill:auto;-webkit-column-fill:auto;
-  overflow:visible;transform:translateX(calc(-1 * var(--pg-x,0px)));
+  overflow:visible;   /* the shell sets the transform itself: as a custom property it restyled the whole chapter on every turn */
   transition:transform .36s cubic-bezier(.22,.61,.36,1);will-change:transform;
   background:none !important;border:0 !important;box-shadow:none !important;border-radius:0 !important}
 .openbook .art::before{display:none !important}
@@ -815,6 +815,23 @@ body.pn-paged #reopen{display:none !important}
 .openbook .gutter-l,.openbook .gutter-r{position:absolute;top:0;bottom:0;width:28px;z-index:3;pointer-events:none}
 .openbook .gutter-l{left:calc(50% - 28px);background:linear-gradient(90deg,transparent,rgba(0,0,0,.07))}
 .openbook .gutter-r{left:50%;background:linear-gradient(270deg,transparent,rgba(0,0,0,.07))}
+/* real page turning (flip.js): copies of the open pages lie over the real one while a page turns, under the spine */
+html.pf-can .desk{touch-action:pan-y pinch-zoom}   /* sideways pulls go to the page, not the browser */
+.pf{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none;contain:strict}
+.pf-half,.pf-in{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.pf-half{overflow:hidden}
+.pf-leaf{position:absolute;top:0;overflow:hidden;background:var(--bg)}
+.pf-face{position:absolute;left:0;top:0;overflow:hidden;background:var(--bg);will-change:transform}
+.pf-ghost{opacity:.09}
+.pf-paper{background:color-mix(in srgb,var(--bg) 95%,#6b5020)}   /* the back of a single page */
+html[data-theme="dark"] .pf-paper{background:#121215}
+.pf-drop{position:absolute;top:0;box-shadow:0 0 46px 8px rgba(40,28,8,.42);will-change:opacity}
+.pf-strip{position:absolute;left:0;top:0;width:64px;height:8px;transform-origin:0 0;will-change:transform}
+.pf-back{background:linear-gradient(90deg,rgba(50,36,14,.30) 0,rgba(50,36,14,.10) 9%,rgba(255,255,255,.42) 30%,rgba(255,255,255,.12) 52%,rgba(50,36,14,.09) 78%,rgba(50,36,14,0) 100%)}
+.pf-under{background:linear-gradient(90deg,rgba(40,28,8,.46) 0,rgba(40,28,8,.18) 30%,rgba(40,28,8,0) 100%)}
+html[data-theme="dark"] .pf-drop{box-shadow:0 0 0 1px rgba(255,255,255,.10),0 0 46px 10px rgba(0,0,0,.9)}
+html[data-theme="dark"] .pf-back{background:linear-gradient(90deg,rgba(255,255,255,.05) 0,rgba(255,255,255,.13) 12%,rgba(255,255,255,.26) 30%,rgba(255,255,255,.09) 60%,rgba(255,255,255,0) 100%)}
+html[data-theme="dark"] .pf-under{background:linear-gradient(90deg,rgba(0,0,0,.85) 0,rgba(0,0,0,.4) 35%,rgba(0,0,0,0) 100%)}
 body.reading-1up .openbook .spine,body.reading-1up .openbook .gutter-l,body.reading-1up .openbook .gutter-r{display:none}
 
 .pageturn-hint{position:absolute;left:50%;bottom:18px;transform:translate(-50%,8px);z-index:6;pointer-events:none;
@@ -1294,8 +1311,8 @@ html.dash body.marking.pn-scrollread #toast{bottom:calc(var(--tab) + 72px)}
   .mk-c b{width:18px;height:18px}
   .mkbar i{margin:0 2px}
 }
-html.up .bookbar .bb-pen{width:48px;height:46px}
-html.up .bookbar .bb-pen.on,html.up #topbar .mk-btn.on{background:#ff7b47;color:#000}
+html.up .bookbar :is(.bb-pen,.bb-flip){width:48px;height:46px}
+html.up .bookbar :is(.bb-pen,.bb-flip).on,html.up #topbar .mk-btn.on{background:#ff7b47;color:#000}
 @media(max-width:380px){html.up body.pn-scrollread .tbt{display:none}}
 /* the list of marks, over the page from the right */
 #mkPanel{position:fixed;inset:0;z-index:75;background:rgba(0,0,0,.55);font-family:var(--sans)}
@@ -1379,6 +1396,8 @@ b.firstChild.innerHTML='<img src="covers/'+m[1]+'.webp" alt="" onerror="this.rem
 <div id="mkPanel" hidden><div class="mk-sheet" role="dialog" aria-label="Your marks"><div class="mk-head">Your marks<button type="button" class="mk-x" id="mkClose" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="pMarks"></div></div></div>
 <script>
 __MARKS__</script>
+<script>
+__FLIP__</script>
 <div id="glosspop" role="dialog" aria-modal="false" aria-label="Definition"></div>
 <script>
 const DATA = __PAYLOAD__;
@@ -2045,6 +2064,7 @@ function colsForViewport(){
   return 0;
 }
 function clearReaderMode(keepFs){
+  PageFlip.drop();
   document.body.classList.remove('pn-paged','reading-1up','reading-2up','nav-open','pn-scrollread');
   // never strand the user in fullscreen when they leave the reader (the next chapter keeps it)
   if(!keepFs){document.body.classList.remove('pn-immersive','pn-fs');exitFs();}
@@ -2098,6 +2118,7 @@ function scrollFrac(){const mx=main.scrollHeight-main.clientHeight;return mx>0?m
 
 // ---- book reader (tablet / desktop): 2-up spread or 1-up page -----------
 function renderBookReader(d,cols){
+  PageFlip.drop();
   const m=meta(d.book);const {prev,next}=siblings(d);
   document.body.classList.add('pn-paged');
   document.body.classList.remove('nav-open','pn-scrollread');
@@ -2115,6 +2136,7 @@ function renderBookReader(d,cols){
         +'<button id="fsUp" aria-label="Larger text">A&#43;</button>'
         +(UP?'<button id="bbTheme" aria-label="Day or night page">'+SVG(curTheme()==='light'?IC.moon:IC.sun)+'</button>':'')+'</div>'
       +'<button class="bb-ic bb-pen mk-btn" type="button" title="Mark with the S Pen" aria-label="Mark with the S Pen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.6L16.4 4.2a1.9 1.9 0 0 1 2.7 0l.7.7a1.9 1.9 0 0 1 0 2.7L8.6 18.8z"/><path d="M14.5 6.1l3.4 3.4"/></svg></button>'
+      +'<button class="bb-ic bb-flip" id="bookFlip" type="button" title="Real page turning" aria-label="Real page turning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v9l-7 7H5z"/><path d="M19 13h-7v7"/></svg></button>'
       +'<button class="bb-ic bb-fs" id="bookFs" title="Fullscreen" aria-label="Fullscreen">&#9974;</button>'
     +'</div>'
     +'<div class="desk" id="desk">'
@@ -2137,6 +2159,11 @@ function renderBookReader(d,cols){
   view.querySelector('#bookToc').onclick=()=>document.body.classList.toggle('nav-open');
   if(prev)view.querySelector('#prevCh').onclick=()=>openDoc(prev);
   if(next)view.querySelector('#nextCh').onclick=()=>openDoc(next);
+  view.querySelector('#bookFlip').onclick=()=>{
+    try{localStorage.setItem(FLIP_KEY,flipOn()?'0':'1');}catch(e){}
+    paintFlip();toast(flipOn()?'Real page turning is on. Hold the edge of the page and pull it over.':'Real page turning is off.');
+  };
+  paintFlip();
   view.querySelector('#fsUp').onclick=()=>bumpFont(1);
   view.querySelector('#fsDown').onclick=()=>bumpFont(-1);
   if(UP){
@@ -2159,6 +2186,7 @@ function layoutPaged(cols){
   const frame=document.getElementById('openbook');
   const art=view.querySelector('.art');
   if(!frame||!art)return;
+  PageFlip.drop();
   const W=frame.clientWidth, H=frame.clientHeight;
   if(W<4||H<4){requestAnimationFrame(()=>layoutPaged(cols));return;}
   NCOLS=(cols===1)?1:2;
@@ -2180,7 +2208,8 @@ function layoutPaged(cols){
   // to fit one leaf instead of overflowing (images can't split across columns)
   art.style.setProperty('--pg-imgmax',Math.max(160,H-2*pv-96)+'px');
   art.style.transition='none';
-  art.style.setProperty('--pg-x','0px');
+  art.style.transform='translateX(0px)';
+  art.style.width=W+'px';   // whole pixels: a tab's real width can be a fraction, and each page slid a little further off its place
   void art.offsetWidth;
 
   SPREAD_W=W;PAD_H=ph;
@@ -2230,6 +2259,7 @@ function scheduleRemeasurePaged(){
   clearTimeout(_remTimer);
   _remTimer=setTimeout(()=>{
     if(!PAGED)return;
+    if(PageFlip.on()){scheduleRemeasurePaged();return;}   // a page is in the air
     const art=view.querySelector('.art');if(!art)return;
     const before=NSPREADS;
     measurePaged(art);
@@ -2299,9 +2329,10 @@ view.addEventListener('toggle',()=>{if(current)Marks.layout();},true);
 if(document.fonts)document.fonts.ready.then(()=>{if(current)Marks.layout();});
 
 function applyPaged(){
+  if(PageFlip.on())PageFlip.drop();   // a jump while a page is in the air
   const art=view.querySelector('.art');if(!art)return;
   const step=SPREAD_PITCH||SPREAD_W;
-  art.style.setProperty('--pg-x',(CUR*step)+'px');
+  art.style.transform='translateX('+(-CUR*step)+'px)';
   const leftPg=CUR*NCOLS+1, totalP=NSPREADS*NCOLS;
   const lab=document.getElementById('pageLabel');
   if(lab&&NCOLS===1) lab.textContent=NSPREADS>1?('Page '+leftPg+' of '+totalP):' ';
@@ -2316,6 +2347,8 @@ function applyPaged(){
 
 function turnPageBook(dir){
   if(!PAGED)return;
+  PageFlip.stop();
+  if(canFlip(dir)&&PageFlip.auto(flipBook(dir)))return;
   if(dir>0){
     if(CUR<NSPREADS-1){CUR++;applyPaged();}
     else if(RNEXT){openDoc(RNEXT);}
@@ -2323,6 +2356,30 @@ function turnPageBook(dir){
     if(CUR>0){CUR--;applyPaged();}
     else if(RPREV){pendingOpenLast=true;openDoc(RPREV);}
   }
+}
+
+// ---- real page turning (scripts/flip.js, from Notes). Off until he turns it on with the page button in the bar ----
+const FLIP_KEY='tb:flip';
+function flipOn(){return localStorage.getItem(FLIP_KEY)==='1';}
+function canFlip(dir){return PAGED&&flipOn()&&(dir>0?CUR<NSPREADS-1:CUR>0);}
+function paintFlip(){
+  const b=document.getElementById('bookFlip'),on=flipOn();
+  if(b){b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);}
+  document.documentElement.classList.toggle('pf-can',on);
+}
+// what flip.js needs to know about the open pages
+function flipBook(dir){
+  const box=document.getElementById('openbook'),art=view.querySelector('.art');
+  return {doc:document,win:window,box,art,W:SPREAD_W,H:box.clientHeight,n:NCOLS,dir,
+    col:CUR*NCOLS,pitch:COL_PITCH,pad:PAD_H,lo:0,hi:art.children.length-1,
+    heads:()=>[],
+    done(turned){
+      if(!turned)return;
+      art.style.transition='none';
+      CUR+=dir;applyPaged();
+      requestAnimationFrame(()=>{art.style.transition='';});
+    },
+    clear(){}};
 }
 
 function d_key(d){return d?d.book+'/'+d.num:'';}
@@ -2457,20 +2514,58 @@ function gestureTurn(dir){_lastGestureTurn=Date.now();turnPageBook(dir);}
 function attachGestures(target,win,fracFn){
   let sx=0,sy=0,st=0,moved=false,tracking=false;
   const SWIPE=42,TAP_MOVE=12,TAP_MS=450,EDGE=0.32;
+  // real page turning, the same as in Notes: a sideways pull anywhere takes hold of the page and it follows the finger.
+  // Holding still at the edge lifts it, and there the long press must not start selecting words.
+  let pull=0,atEdge=false,holdT=null,vx=0,lx=0,lt=0;
+  const at=(x,y)=>{const r=target.getBoundingClientRect();return [x-r.left,y-r.top];};
+  const edgeDir=x=>{const e=Math.max(PAD_H,target.clientWidth*0.09);x=at(x,0)[0];return x<e?-1:x>target.clientWidth-e?1:0;};
+  const grab=dir=>{
+    if(!canFlip(dir)||!PageFlip.start(flipBook(dir),...at(sx,sy)))return false;
+    pull=dir;return true;
+  };
+  const letGo=ok=>{
+    clearTimeout(holdT);
+    setTimeout(()=>{if(!tracking)atEdge=false;},60);
+    if(pull){pull=0;PageFlip.release(ok);}
+  };
+  ['contextmenu','selectstart'].forEach(t=>target.addEventListener(t,ev=>{if(atEdge)ev.preventDefault();}));
+  target.addEventListener('touchcancel',()=>{tracking=false;letGo(false);},{passive:true});
   target.addEventListener('touchstart',ev=>{
-    if(!ev.touches||ev.touches.length!==1){tracking=false;return;}
+    if(!ev.touches||ev.touches.length!==1){tracking=false;letGo(false);return;}
     const t=ev.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();moved=false;tracking=true;
+    atEdge=false;
+    if(!PAGED||!flipOn())return;
+    PageFlip.stop();   // a page still landing lands now
+    vx=0;lx=sx;lt=ev.timeStamp;
+    const dir=edgeDir(sx);
+    if(dir&&canFlip(dir)&&!hasSelection(win)){
+      atEdge=true;
+      holdT=setTimeout(()=>{if(tracking&&!moved&&grab(dir))PageFlip.peek();},170);
+    }
   },{passive:true});
   target.addEventListener('touchmove',ev=>{
     if(!tracking||!ev.touches||!ev.touches.length)return;
     const t=ev.touches[0];
     if(Math.abs(t.clientX-sx)>TAP_MOVE||Math.abs(t.clientY-sy)>TAP_MOVE)moved=true;
+    if(!PAGED||!flipOn())return;
+    if(ev.timeStamp>lt){vx=0.6*(t.clientX-lx)/(ev.timeStamp-lt)+0.4*vx;lx=t.clientX;lt=ev.timeStamp;}
+    const ax=Math.abs(t.clientX-sx);
+    if(moved&&!pull&&ax>TAP_MOVE&&ax>Math.abs(t.clientY-sy)*1.3&&!hasSelection(win))grab(t.clientX<sx?1:-1);
+    if(pull&&moved)PageFlip.move(...at(t.clientX,t.clientY));
   },{passive:true});
   target.addEventListener('touchend',ev=>{
     if(!tracking)return;tracking=false;
-    if(!PAGED)return;
-    const t=ev.changedTouches&&ev.changedTouches[0];if(!t)return;
+    if(!PAGED){letGo(false);return;}
+    const t=ev.changedTouches&&ev.changedTouches[0];if(!t){letGo(false);return;}
     const dx=t.clientX-sx,dy=t.clientY-sy,dt=Date.now()-st;
+    if(pull){
+      // let go: far enough, or flicked, and it turns; a short pull falls back, and a flick back cancels
+      const go=-dx*pull,v=ev.timeStamp-lt>90?0:-vx*pull;
+      _lastGestureTurn=Date.now();
+      letGo(moved?v>-0.25&&(go>target.clientWidth/NCOLS*0.36||(go>SWIPE&&(v>0.3||dt<400))):dt<TAP_MS);
+      dismissTurnHint();return;
+    }
+    letGo(false);
     if(hasSelection(win))return;
     if(Math.abs(dx)>SWIPE&&Math.abs(dx)>Math.abs(dy)*1.3){gestureTurn(dx<0?1:-1);dismissTurnHint();return;}
     if(!moved&&Math.abs(dx)<TAP_MOVE&&Math.abs(dy)<TAP_MOVE&&dt<TAP_MS){

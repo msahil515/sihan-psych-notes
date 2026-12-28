@@ -77,7 +77,8 @@ def main():
 
     shell = (ROOT / "scripts" / "app_shell.html").read_text()
     marks = (ROOT / "scripts" / "marks.js").read_text()  # S Pen marking, the same file as notes-app/marks.js on the prep site
-    (DOCS / "index.html").write_text(shell.replace("__MARKS__", marks).replace("__PAYLOAD__", payload))
+    flip = (ROOT / "scripts" / "flip.js").read_text()  # real page turning, from notes-app/flip.js
+    (DOCS / "index.html").write_text(shell.replace("__MARKS__", marks).replace("__FLIP__", flip).replace("__PAYLOAD__", payload))
 
     manifest = {
         "name": "Textbooks", "short_name": "Textbooks",
