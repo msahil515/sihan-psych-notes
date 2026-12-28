@@ -74,7 +74,7 @@ if (DOCS / "sw.js").exists():
     check("sw has fetch handler", "addEventListener('fetch'" in sw)
 
 # our own notes in coloured boxes (kit ~/sihan-fx/tbox): every chapter of a finished book, each with its endings kept
-BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": EXPECT["icd11-cddr"], "kaplan-sadock-pocket": 33}
+BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": EXPECT["icd11-cddr"], "kaplan-sadock-pocket": 33, "india-mental-health": 6}
 # the glossary chapter (it has "apperception") never had Key terms or Exam angles
 for book, want in BOXED.items():
     hs = [f.read_text() for f in (NOTES / book).glob("ch*.html")]
