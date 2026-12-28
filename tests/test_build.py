@@ -74,11 +74,15 @@ if (DOCS / "sw.js").exists():
     check("sw has fetch handler", "addEventListener('fetch'" in sw)
 
 # our own notes in coloured boxes (kit ~/sihan-fx/tbox): every chapter of a finished book, each with its endings kept
-BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": EXPECT["icd11-cddr"], "kaplan-sadock-pocket": 33, "india-mental-health": 10, "key-acts-law": 11}
+BOXED = {"fish-psychopathology": EXPECT["fish-psychopathology"], "sims-symptoms": EXPECT["sims-symptoms"], "icd11-cddr": EXPECT["icd11-cddr"], "kaplan-sadock-pocket": 33, "india-mental-health": 10, "key-acts-law": 11, "who-prevention": 8}
 # the glossary chapter (it has "apperception") never had Key terms or Exam angles
 for book, want in BOXED.items():
     hs = [f.read_text() for f in (NOTES / book).glob("ch*.html")]
     check(f"{book} is in boxes ({want} chapters)", len(hs) == want and all(h.count('class="bx ') > 20 and all(f">{e}</h2>" in h for e in ("Key terms", "Traps and look-alikes", "Exam angles") if e[0] == "T" or "apperception</div>" not in h.lower()) for h in hs))
+# the DSM exam cut has no such endings: 81 disorder cards, each with its criteria, course and changes in boxes
+dsm = "".join(f.read_text() for f in (NOTES / "dsm5tr-exam-cut").glob("ch*.html"))
+check("dsm5tr-exam-cut is in boxes (81 disorders)", 'class="dx"' not in dsm and dsm.count('<p class="bh">Criteria</p>') == 82  # one of them is the colour key
+        and dsm.count('<p class="bh">Course</p>') == 81 and dsm.count("What DSM-5 and DSM-5-TR changed</p>") == 81)
 
 # the Pinel rewrite still covers every topic in Pinel's contents (scripts/pinel_coverage.py)
 sys.path.insert(0, str(ROOT / "scripts"))
