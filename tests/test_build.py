@@ -74,13 +74,9 @@ if (DOCS / "sw.js").exists():
     check("sw has fetch handler", "addEventListener('fetch'" in sw)
 
 # our own notes in coloured boxes (kit ~/sihan-fx/tbox): every chapter of a finished book, each with its endings kept
-for book in ("fish-psychopathology",):
+for book in ("fish-psychopathology", "sims-symptoms"):
     hs = [f.read_text() for f in (NOTES / book).glob("ch*.html")]
     check(f"{book} is in boxes", len(hs) == EXPECT[book] and all(h.count('class="bx ') > 20 and all(f">{e}</h2>" in h for e in ("Key terms", "Traps and look-alikes", "Exam angles")) for h in hs))
-
-# Sims: part of the book so far; the other chapters are still the full text
-sims = sorted(f.name[2:4] for f in (NOTES / "sims-symptoms").glob("ch*.html"))
-check("sims-symptoms boxed chapters", sims == ["01", "02", "03", "04", "08", "09", "14", "15"] and all(f.read_text().count('class="bx ') > 20 and ">Exam angles</h2>" in f.read_text() for f in (NOTES / "sims-symptoms").glob("ch*.html")), str(sims))
 
 # the Pinel rewrite still covers every topic in Pinel's contents (scripts/pinel_coverage.py)
 sys.path.insert(0, str(ROOT / "scripts"))
