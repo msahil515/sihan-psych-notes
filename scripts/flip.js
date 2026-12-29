@@ -1,6 +1,6 @@
 /* flip.js: real page turning in the reader (Sihan, 27 Dec 2026: "like the hold the paper and turn kind").
 
-   The same file as notes-app/flip.js on the prep site, except X.box and two fixes in take(): split headings and a first child's margin. The reader calls start() when a finger begins to pull a page, then move() and release(); auto() turns a page by itself
+   The same file as notes-app/flip.js on the prep site, except X.box. The reader calls start() when a finger begins to pull a page, then move() and release(); auto() turns a page by itself
    after a tap. The page folds along the line halfway between where its edge was and where the edge is now, so the edge
    stays under the finger, and it can never pull away from the spine.
 
@@ -49,19 +49,20 @@ window.PageFlip = (function () {
           if (cut) c.style.cssText += ";margin-top:0!important;padding-top:0!important;border-top:0!important";
           else {
             first = colAt(f.left); top = true;
-            el("", out, "height:" + Math.max(0, f.top - top0) + "px;margin:0;padding:0");
+            el("", out, "height:" + Math.max(0, f.top - top0) + "px;margin:0;padding:0;break-after:avoid");   /* the page kept it here, so the copy must */
             c.style.setProperty("margin-top", "0", "important");
+            c.style.setProperty("break-before", "auto", "important");   /* it is on its page already */
           }
         }
         /* a run of headings too long to stay together: the browser split one that says never to, so the copy may too */
-        if (!open && k.getClientRects().length > 1 && X.win.getComputedStyle(k).breakInside !== "auto") c.style.cssText += ";break-inside:auto!important;orphans:1;widows:1";
+        if (!open && k.getClientRects().length > 1 && X.win.getComputedStyle(k).breakInside !== "auto") c.style.cssText += ";break-inside:auto!important" + (/^H\d$/.test(k.nodeName) ? ";orphans:1;widows:1" : "");
         c.classList.remove("nfe-far");
         if (out.nodeName === "OL" && !out.querySelector("li")) out.start = box.start + i;   /* a list cut in the middle keeps its numbers */
         out.appendChild(c);
         if (open) take(k, c, 0, k.children.length - 1);
         else pairs.push([k, c]);
         /* its first child's top margin (a picture's) reaches out through it and would push the page down */
-        if (top) for (var ko = k, co = c; (ko = ko.firstElementChild) && (co = co.firstElementChild) && Math.abs(ko.getBoundingClientRect().top - f.top) < 0.5;) co.style.setProperty("margin-top", "0", "important");
+        if (top) for (var ko = k, co = c; (ko = ko.firstElementChild) && (co = co.firstElementChild) && (ko.getBoundingClientRect().top - f.top) < 0.5;) co.style.setProperty("margin-top", "0", "important");
       }
     }
     take(art, a, X.lo, X.hi);
