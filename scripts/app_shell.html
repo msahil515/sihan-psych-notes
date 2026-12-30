@@ -2389,10 +2389,13 @@ function flipBook(dir){
 function d_key(d){return d?d.book+'/'+d.num:'';}
 function persistSpread(){
   if(!current)return;
-  try{const sp=JSON.parse(localStorage.getItem(SPREAD_KEY)||'{}');sp[d_key(current)]=CUR;localStorage.setItem(SPREAD_KEY,JSON.stringify(sp));}catch(e){}
+  try{const sp=JSON.parse(localStorage.getItem(SPREAD_KEY)||'{}');sp[d_key(current)]=CUR;localStorage.setItem(SPREAD_KEY,JSON.stringify(sp));
+    const at=JSON.parse(localStorage.getItem('pn-at')||'{}');at[d_key(current)]=[CUR,NSPREADS];localStorage.setItem('pn-at',JSON.stringify(at));}catch(e){}
 }
 function restoredSpread(k){
-  try{const sp=JSON.parse(localStorage.getItem(SPREAD_KEY)||'{}');return sp[k]||0;}catch(e){return 0;}
+  // pn-at: [spread, of how many]. With another page count (the other device, another font size), the same part of the chapter.
+  try{const at=(JSON.parse(localStorage.getItem('pn-at')||'{}')||{})[k];if(at)return at[1]===NSPREADS?at[0]:Math.round(at[0]/at[1]*NSPREADS);
+    const sp=JSON.parse(localStorage.getItem(SPREAD_KEY)||'{}');return sp[k]||0;}catch(e){return 0;}
 }
 
 // ---- font size (book mode) ----
@@ -2618,7 +2621,9 @@ window.addEventListener('resize',()=>{
 const LAST_KEY='pn-last';
 function saveLast(){
   if(!current)return;
-  try{localStorage.setItem(LAST_KEY,JSON.stringify({book:current.book,num:current.num,y:Math.round(main.scrollTop),b:current.subject,t:cleanTitle(current.title),at:Date.now()}));}catch(e){}
+  try{localStorage.setItem(LAST_KEY,JSON.stringify({book:current.book,num:current.num,y:Math.round(main.scrollTop),m:main.scrollHeight-main.clientHeight,b:current.subject,t:cleanTitle(current.title),at:Date.now()}));
+    // scrolling: the same record as a page (pn-at), in thousandths of the chapter, for the other device
+    if(!PAGED&&main.scrollTop>0){const at=JSON.parse(localStorage.getItem('pn-at')||'{}');at[d_key(current)]=[Math.round(scrollFrac()*1000),1000];localStorage.setItem('pn-at',JSON.stringify(at));}}catch(e){}
 }
 let lastSaveT=0;
 function saveLastThrottled(){const n=performance.now();if(n-lastSaveT<400)return;lastSaveT=n;saveLast();}
@@ -2629,14 +2634,15 @@ function resumeLast(){
   const d=DATA.docs.find(x=>x.book===last.book&&String(x.num)===String(last.num));
   if(!d)return false;
   if(d.html==null&&LK_BUSY){LK_BUSY.then(()=>d.html==null?openDoc(d):resumeLast());return true;}
+  let at=null;try{at=(JSON.parse(localStorage.getItem('pn-at')||'{}')||{})[d_key(d)];}catch(e){}
   openDoc(d);
   if(!current)return true;
   const y=+last.y||0;
-  if(y>0){
+  if(!PAGED&&(y>0||at)){
     // wait for layout (figures/tables) to settle before restoring scroll
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      main.scrollTop=y;syncTOC();
       const max=main.scrollHeight-main.clientHeight;
+      main.scrollTop=at&&last.m!==max?at[0]/at[1]*max:y;syncTOC();
       progress.style.width=(max>0?Math.min(100,main.scrollTop/max*100):0)+'%';
     }));
   }
@@ -2884,4 +2890,4 @@ try{
     if(location.search) history.replaceState(null,'',location.pathname);
   }
 }catch(e){}
-</script></body></html>
+</script><script defer src="/sihan-met-flashcards/course/drive-sync.js"></script></body></html>
