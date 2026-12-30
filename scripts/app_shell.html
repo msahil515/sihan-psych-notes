@@ -2362,9 +2362,9 @@ function turnPageBook(dir){
   }
 }
 
-// ---- real page turning (scripts/flip.js, from Notes). Off until he turns it on with the page button in the bar ----
+// ---- real page turning (scripts/flip.js, from Notes). On unless he turns it off with the page button in the bar ----
 const FLIP_KEY='tb:flip';
-function flipOn(){return localStorage.getItem(FLIP_KEY)==='1';}
+function flipOn(){return localStorage.getItem(FLIP_KEY)!=='0';}
 function canFlip(dir){return PAGED&&flipOn()&&(dir>0?CUR<NSPREADS-1:CUR>0);}
 function paintFlip(){
   const b=document.getElementById('bookFlip'),on=flipOn();
