@@ -302,6 +302,10 @@ html .bxs.bxs.bxs li::marker{color:var(--c)!important}
 .bxs .bx .rw+:is(ul,.sh,p,table),.bxs .bx ul+:is(.rw,.flow,p){margin-top:14px}
 .bxs .bg,.bxs .pp{color:var(--muted);font-size:.86em}
 .bxs .pp{margin:-4px 0 14px;line-height:1.5}
+.bxs .bx .eg{margin:6px 0 2px;padding:1px 0 1px 11px;border-left:3px solid color-mix(in srgb,var(--cG) 55%,transparent);line-height:1.5;font-weight:400;break-inside:avoid}
+.bxs .bx .eg b{color:var(--cG);font-weight:650}
+.bxs .bx :is(table,.eg)+.eg{margin-top:8px}
+.bxs .bx .rw>.eg{grid-column:1/-1;margin:2px 0 0}
 .bxs .bx:is(.m,.k1){break-inside:avoid}
 .bxs .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:0 0 20px}
 .bxs .key .bx{margin:0;break-inside:avoid}
